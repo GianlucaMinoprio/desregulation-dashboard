@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-09-10",
+  "retrieved_at": "2026-11-05",
   "coverage_start": "2023-12-10",
   "source_url": "https://www.argentina.gob.ar/desregulacion",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1bqAJutlK3cdJH9sFX8ht6DAAYdu-iETcHLwrFrT-NiE/edit",
@@ -207,38 +207,144 @@
       "normas": 770,
       "normativas": 2841,
       "articulos": 17115
+    },
+    {
+      "month": "2026-09",
+      "normas": 807,
+      "normativas": 2891,
+      "articulos": 17606
+    },
+    {
+      "month": "2026-10",
+      "normas": 842,
+      "normativas": 2937,
+      "articulos": 18001
     }
   ],
   "reconciliation": [
     {
       "metric": "normas",
+      "report_edition": "2026-08",
+      "report_label": "informe de agosto de 2026",
+      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_agosto.pdf",
+      "status": "unreconciled",
+      "kind": "delta",
       "month": "2026-07",
+      "observation_month": "2026-08",
       "series_previous": 719,
       "series_delta": 51,
       "report_delta": 36,
-      "report_previous": null,
-      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_agosto.pdf",
-      "status": "unreconciled"
+      "report_previous": null
     },
     {
       "metric": "normativas",
+      "report_edition": "2026-08",
+      "report_label": "informe de agosto de 2026",
+      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_agosto.pdf",
+      "status": "unreconciled",
+      "kind": "delta",
       "month": "2026-07",
+      "observation_month": "2026-08",
       "series_previous": 2803,
       "series_delta": 38,
       "report_delta": 32,
-      "report_previous": null,
-      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_agosto.pdf",
-      "status": "unreconciled"
+      "report_previous": null
     },
     {
       "metric": "articulos",
+      "report_edition": "2026-08",
+      "report_label": "informe de agosto de 2026",
+      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_agosto.pdf",
+      "status": "unreconciled",
+      "kind": "delta",
       "month": "2026-07",
+      "observation_month": "2026-08",
       "series_previous": 16771,
       "series_delta": 344,
       "report_delta": 267,
-      "report_previous": 16848,
+      "report_previous": 16848
+    },
+    {
+      "metric": "articulos",
+      "report_edition": "2026-08",
+      "report_label": "informe de agosto de 2026",
       "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_agosto.pdf",
-      "status": "unreconciled"
+      "status": "unreconciled",
+      "kind": "value",
+      "month": "2026-07",
+      "series_previous": 16771,
+      "report_previous": 16848,
+      "series_delta": null,
+      "report_delta": null
+    },
+    {
+      "metric": "articulos",
+      "report_edition": "2026-08",
+      "report_label": "informe de agosto de 2026",
+      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_agosto.pdf",
+      "status": "unreconciled",
+      "kind": "delta",
+      "month": "2026-06",
+      "observation_month": "2026-07",
+      "series_previous": 16178,
+      "series_delta": 593,
+      "report_delta": 670,
+      "report_previous": 16178
+    },
+    {
+      "metric": "articulos",
+      "report_edition": "2026-09",
+      "report_label": "informe de septiembre de 2026",
+      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf",
+      "status": "unreconciled",
+      "kind": "value",
+      "month": "2026-07",
+      "series_previous": 16771,
+      "report_previous": 16848,
+      "series_delta": null,
+      "report_delta": null
+    },
+    {
+      "metric": "articulos",
+      "report_edition": "2026-09",
+      "report_label": "informe de septiembre de 2026",
+      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf",
+      "status": "unreconciled",
+      "kind": "delta",
+      "month": "2026-06",
+      "observation_month": "2026-07",
+      "series_previous": 16178,
+      "series_delta": 593,
+      "report_delta": 670,
+      "report_previous": null
+    },
+    {
+      "metric": "articulos",
+      "report_edition": "2026-09",
+      "report_label": "informe de septiembre de 2026",
+      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf",
+      "status": "unreconciled",
+      "kind": "delta",
+      "month": "2026-07",
+      "observation_month": "2026-08",
+      "series_previous": 16771,
+      "series_delta": 344,
+      "report_delta": 267,
+      "report_previous": 16848
+    },
+    {
+      "metric": "articulos",
+      "report_edition": "2026-10",
+      "report_label": "informe de octubre de 2026",
+      "report_url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf",
+      "status": "unreconciled",
+      "kind": "delta",
+      "month": "2026-07",
+      "observation_month": "2026-08",
+      "series_previous": 16771,
+      "series_delta": 344,
+      "report_delta": 267,
+      "report_previous": null
     }
   ]
 }

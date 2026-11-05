@@ -1,6 +1,6 @@
 # Official participation forms
 
-Reviewed in the live forms on **September 10, 2026**. This records the visible labels, browser constraints, upload help, and conditional behavior used in `prompts/participacion.md`. No personal information, uploads, or submissions were sent. Required status below reflects the form's labels and client behavior; server validation was not exercised.
+Reviewed in the live forms on **September 10, 2026**, with field structure reconfirmed **November 5, 2026**. This records the visible labels, browser constraints, upload help, and conditional behavior used in `prompts/participacion.md`. No personal information, uploads, or submissions were sent. Required status below reflects the form's labels and client behavior; server validation was not exercised.
 
 ## Reportá una norma
 
@@ -17,11 +17,11 @@ Reviewed in the live forms on **September 10, 2026**. This records the visible l
 | CUIT (sólo números) | Required and visible only for organization = Sí |
 | DNI (sólo números) | Required and visible only for organization = No |
 | Carácter | Required; Nacional / Provincial / Municipal |
-| Provincia | Required and visible for Provincial or Municipal; dynamically populated province selector |
+| Provincia | Required and visible for Provincial or Municipal; native text field (128 characters) enhanced client-side by Poncho `ponchoUbicacion` from `geoprovincias.json` into a province selector |
 | Municipio | Required and visible only for Municipal; 128 characters |
 | Tipo | Required; options below |
 | Número | Required; 128 characters |
-| Año | Optional for Ley; required for all other types |
+| Año | Optional for Ley; required for all other types (Drupal conditional: require inverted when tipo = ley) |
 | Organismo que dictó la norma | Required and visible only for Resolución, Resolución conjunta, Disposición, or Circular; 128 characters |
 | Título | Required; 128 characters |
 | Desarrollo | Required textarea; no client `maxlength` or published length limit observed |
@@ -33,13 +33,13 @@ The eleven **Tipo** options are Ley; Decreto; Decreto de necesidad y urgencia; D
 
 The Desarrollo field sits under a heading asking why the regulation obstructs economic activity. The prompt therefore prepares a specific account of the activity, legal requirement, obstacle, and evidence, followed by a distinct proposed solution. It recommends completing the two optional solution fields but does not call them required. Working on one regulation per draft is editorial guidance based on the single regulation input group.
 
-Verification exercised both organization answers, all three jurisdictions, all eleven types, and both change alternatives. Browser-visible changes also matched the form's public Drupal conditional configuration. In particular, Comunicación does **not** display the issuer field, and Ley makes Año optional. Hidden anti-spam controls are excluded from the prompt.
+Verification exercised the published Drupal conditional configuration embedded in the page (November 5, 2026). In particular, Comunicación does **not** display the issuer field, and Ley makes Año optional. Hidden anti-spam controls are excluded from the prompt. No substantive field/option/limit change versus September 10.
 
 ## IGJ consultation
 
 [Official form](https://www.argentina.gob.ar/formularios/consulta-publica-modificacion-de-la-rg-igj-152024) · [Official call and deadline](https://www.argentina.gob.ar/justicia/igj/consulta-publica).
 
-The call concerns Resolución General IGJ 15/2024. Rechecked September 30, 2026: the [IGJ homepage](https://www.argentina.gob.ar/justicia/igj) explicitly announces the consultation open until **October 28, 2026**, replacing the September 28 deadline previously recorded here. The prompt instructs the assistant to recheck the active call and deadline before recommending submission. It also points to the [September 22 changes under Resolución General 11/2026](https://www.argentina.gob.ar/noticias/igj-simplifica-el-regimen-de-constitucion-de-sociedades-y-flexibiliza-el-objeto-social), so proposals account for requirements already simplified or removed. The September 30 review confirmed the published field labels and upload requirements; the detailed conditional-field checks below remain from September 10.
+The call concerns Resolución General IGJ 15/2024. Rechecked **November 5, 2026**: the [consultation page](https://www.argentina.gob.ar/justicia/igj/consulta-publica) and the [IGJ homepage](https://www.argentina.gob.ar/justicia/igj) explicitly announce the consultation open until **30 November 2026** («Prorrogamos la fecha hasta el 30/11/2026» / «Consulta Abierta hasta 30/11/2026»), replacing the October 28 deadline previously recorded here. The prompt instructs the assistant to recheck the active call and deadline before recommending submission. It also points to later modifications of RG 15/2024 so proposals account for requirements already simplified or replaced: [RG 11/2026 (22 September)](https://www.argentina.gob.ar/noticias/igj-simplifica-el-regimen-de-constitucion-de-sociedades-y-flexibiliza-el-objeto-social), [RG 12/2026 (4 November, Libro XI / PLA)](https://www.argentina.gob.ar/noticias/igj-moderniza-su-sistema-de-prevencion-del-lavado-de-activos-con-un-enfoque-basado-en), and [RG 13/2026 (4 November, sociedades extranjeras)](https://www.argentina.gob.ar/noticias/igj-simplifica-la-documentacion-requerida-para-inscribir-sociedades-constituidas-en-el). The November 5 review confirmed the published field labels and upload requirements; detailed conditional checks for the general report form remain as above.
 
 | Field | Requirement and observed constraint |
 | --- | --- |
@@ -47,11 +47,11 @@ The call concerns Resolución General IGJ 15/2024. Rechecked September 30, 2026:
 | Correo electrónico | Required; email input |
 | Carácter en que se presenta | Required; eight options below |
 | Seleccioná la opción que corresponda según la temática/aspecto sobre la que enviarás la propuesta | Required; Sociedades comerciales / Entidades civiles / Otra |
-| Adjuntá documentación | Required according to its label; files smaller than 100 MB: pdf, doc, docx |
+| Adjuntá documentación | Required according to its label (`form-required` asterisk); files smaller than 100 MB: pdf, doc, docx |
 
 The eight **Carácter en que se presenta** options are Particular interesado (persona humana); Profesional; Representante de consejo profesional; Institución académica; Sociedad inscripta en IGJ; Entidad civil inscripta en IGJ; Cámaras; Otro.
 
-All eight roles and all three topics were selected during review. None exposed additional fields. There is no proposal textarea: the substantive proposal must be prepared as an attachment. The upload widget's native file input has `required=false`, while the enclosing form label marks the document required; the prompt follows the visible requirement.
+All eight roles and all three topics remain available; none expose additional fields. There is no proposal textarea: the substantive proposal must be prepared as an attachment. The upload widget's native file input has `required=false`, while the enclosing form label marks the document required; the prompt follows the visible requirement. No Drupal conditional rule groups are present on this form.
 
 The form introduction asks concrete proposals to identify the affected articles and specifies one form per topic. It does not publish a proposal template, word limit, or page limit. The prompt's six-part document structure and proposed wording are clearly labeled as drafting guidance, not official requirements. Multiple topics get separate drafts.
 

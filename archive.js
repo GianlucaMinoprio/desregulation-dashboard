@@ -34,7 +34,7 @@
     const visible = entries.slice(start, start + pageSize);
     byId('archive-count').textContent = entries.length ? `${fmt(entries.length)} documentos · Mostrando ${start + 1}–${start + visible.length}` : '0 documentos encontrados';
     byId('archive-list').innerHTML = visible.map((entry) => {
-      const example = citizenData?.entries.find(c => c.archive_id === entry.id)?.id || entry.local_example;
+      const example = citizenData?.entries.find(c => c.archive_id === entry.id)?.id;
       return `<li class="archive-entry"><div class="archive-entry-meta"><span class="archive-kind">${kindLabels[entry.kind]}</span><time datetime="${entry.date}">${dateLabel(entry.date)}</time></div><h3><a href="${escapeHtml(entry.url)}" target="_blank" rel="noopener">${escapeHtml(entry.title)} <span aria-hidden="true">↗</span><span class="visually-hidden">(fuente oficial, nueva pestaña)</span></a></h3>${entry.norma ? `<p class="archive-norma">${escapeHtml(entry.norma)}</p>` : ''}<p class="archive-description">${escapeHtml(entry.description)}</p><div class="archive-entry-footer"><span>${escapeHtml(entry.source)}</span>${example ? `<a href="${escapeHtml(Site.homeHref(`#cambio-${example}`))}">Ver explicación en simple <span aria-hidden="true">↑</span></a>` : ''}</div></li>`; }).join('');
     byId('archive-empty').hidden = entries.length > 0;
     byId('archive-pagination').hidden = entries.length <= pageSize;
@@ -60,7 +60,7 @@
       const years = [...new Set(archiveData.entries.map((entry) => entry.date.slice(0, 4)))].sort().reverse();
       byId('archive-year').innerHTML = '<option value="todos">Todos los años</option>' + years.map((year) => `<option value="${year}">${year}</option>`).join('');
       const countKind = (kind) => archiveData.entries.filter((entry) => entry.kind === kind).length;
-      byId('archive-coverage').textContent = `${archiveData.news_count} comunicados del Ministerio, ${archiveData.report_count} informes mensuales, ${countKind('norma')} normas de referencia y ${countKind('medida')} medidas destacadas desde diciembre de 2023. El inventario individual de las 770 normas está en construcción.`;
+      byId('archive-coverage').textContent = `${archiveData.news_count} comunicados del Ministerio, ${archiveData.report_count} informes mensuales, ${countKind('norma')} normas de referencia y ${countKind('medida')} medidas destacadas desde diciembre de 2023. ${archiveData.coverage_note}`;
       byId('archive-controls').hidden = false;
       readUrl();
       renderArchive();

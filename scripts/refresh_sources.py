@@ -2,6 +2,11 @@
 
 Requires beautifulsoup4 and curl. Fetches public sources only; never submits forms.
 The document index is not represented as the ministry's itemized normative ledger.
+
+Selects the newest retained monthly report JSON under data/ as the featured edition.
+Preserves older report files and merges archive records by stable id so upstream
+pagination drops do not erase local history. Historical CSV/PDF discrepancies stay
+keyed to the report edition that published them.
 """
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
@@ -13,10 +18,18 @@ import io
 import json
 import re
 import subprocess
+import sys
 import tempfile
-from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'scripts'))
+from report_lib import (  # noqa: E402
+    load_all_reports,
+    load_current_report,
+    month_label_es,
+    month_name_es,
+)
+
 BASE = 'https://www.argentina.gob.ar'
 MINISTRY = BASE + '/desregulacion'
 NEWS = MINISTRY + '/noticias'
@@ -24,7 +37,12 @@ REPORTS = MINISTRY + '/desregulacion-en-numeros'
 CUTOFF = '2023-12-10'
 CACHE = Path(tempfile.gettempdir()) / 'desregulacion-public-sources'
 CACHE.mkdir(exist_ok=True)
-MONTHS = {name: i + 1 for i, name in enumerate(['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'])}
+MONTHS = {name: i + 1 for i, name in enumerate(['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'])}
+METRIC_KEYS = [
+    ('normas', 'normas_desregulacion'),
+    ('normativas', 'normas_modificadas_o_eliminadas'),
+    ('articulos', 'articulos_modificados_o_eliminados'),
+]
 
 
 def fetch(url):
@@ -32,7 +50,11 @@ def fetch(url):
     key = hashlib.sha256((date.today().isoformat() + url).encode()).hexdigest()
     target = CACHE / key
     if not target.exists():
-        result = subprocess.run(['curl', '-L', '--fail', '--silent', '--show-error', '--retry', '2', '--max-time', '40', '-A', 'Mozilla/5.0', url], capture_output=True, check=True)
+        result = subprocess.run(
+            ['curl', '-L', '--fail', '--silent', '--show-error', '--retry', '2', '--max-time', '40', '-A', 'Mozilla/5.0', url],
+            capture_output=True,
+            check=True,
+        )
         target.write_bytes(result.stdout)
     return target.read_text(encoding='utf-8-sig')
 
@@ -42,6 +64,7 @@ def clean(text):
 
 
 def parse_news(url):
+    from bs4 import BeautifulSoup
     soup = BeautifulSoup(fetch(url), 'html.parser')
     records = []
     for card in soup.select('a.panel'):
@@ -57,10 +80,13 @@ def parse_news(url):
         description = card.select_one('.text-muted')
         records.append({
             'id': 'comunicado-' + hashlib.sha256(link.encode()).hexdigest()[:12],
-            'kind': 'comunicado', 'date': published, 'date_precision': 'day',
+            'kind': 'comunicado',
+            'date': published,
+            'date_precision': 'day',
             'title': clean(heading.get_text(' ')),
             'description': clean(description.get_text(' ')) if description else '',
-            'url': link, 'source': 'Ministerio de Desregulación y Transformación del Estado',
+            'url': link,
+            'source': 'Ministerio de Desregulación y Transformación del Estado',
             'index_url': url,
         })
     if not records:
@@ -68,7 +94,69 @@ def parse_news(url):
     return records
 
 
+def previous_month(month: str) -> str:
+    year, mon = map(int, month.split('-'))
+    mon -= 1
+    if mon == 0:
+        year -= 1
+        mon = 12
+    return f'{year:04d}-{mon:02d}'
+
+
+def build_reconciliation(history_rows, reports):
+    """Compare each PDF observation with the same CSV month, without mixing delta windows."""
+    by_month = {row['month']: row for row in history_rows}
+    notes = {}
+    for edition in sorted(reports, key=lambda item: item['as_of']):
+        inset = {item['month']: item for item in edition['articulos_ultimos_3_meses']}
+        observations = [(metric, edition['as_of'], edition['totals'][key]['value'],
+                         edition['totals'][key]['delta_month']) for metric, key in METRIC_KEYS]
+        observations.extend(('articulos', item['month'], item['value'], item['delta'])
+                            for item in edition['articulos_ultimos_3_meses'])
+        for metric, month, value, delta in observations:
+            if month not in by_month:
+                continue
+            common = {
+                'metric': metric, 'report_edition': edition['as_of'],
+                'report_label': f"informe de {month_label_es(edition['as_of'])}",
+                'report_url': edition['source']['official_pdf'], 'status': 'unreconciled',
+            }
+            if by_month[month][metric] != value:
+                notes[(edition['as_of'], metric, month, 'value')] = {
+                    **common, 'kind': 'value', 'month': month,
+                    'series_previous': by_month[month][metric], 'report_previous': value,
+                    'series_delta': None, 'report_delta': None,
+                }
+            prev = previous_month(month)
+            if prev not in by_month:
+                continue
+            series_delta = by_month[month][metric] - by_month[prev][metric]
+            if series_delta != delta:
+                notes[(edition['as_of'], metric, month, 'delta')] = {
+                    **common, 'kind': 'delta', 'month': prev, 'observation_month': month,
+                    'series_previous': by_month[prev][metric],
+                    'series_delta': series_delta, 'report_delta': delta,
+                    'report_previous': inset.get(prev, {}).get('value') if metric == 'articulos' else None,
+                }
+    return list(notes.values())
+
+
+def merge_archive_entries(existing_entries, fresh_entries):
+    """Stable-id merge: keep local records dropped by upstream pagination, prefer fresh on conflict."""
+    merged = {}
+    for entry in existing_entries:
+        merged[entry['id']] = entry
+    for entry in fresh_entries:
+        merged[entry['id']] = entry
+    return sorted(merged.values(), key=lambda e: (e['date'], e['id']), reverse=True)
+
+
 def main():
+    from bs4 import BeautifulSoup
+    report_path, snapshot = load_current_report()
+    reports = [data for _, data in load_all_reports()]
+    expected = snapshot['totals']
+
     page = fetch(MINISTRY)
     sheet_ids = re.findall(r'"idSpread"\s*:\s*"([^"]+)"', page)
     if not sheet_ids:
@@ -92,27 +180,35 @@ def main():
     if any(sorted(s['values']) != months for s in series.values()):
         raise ValueError('Monthly series do not cover the same dates')
     history = [{'month': month, **{key: series[key]['values'][month] for key in series}} for month in months]
-    snapshot = json.loads((ROOT / 'data/august-2026.json').read_text())
-    expected = snapshot['totals']
+
     if months[-1] != snapshot['as_of']:
-        raise ValueError('A new edition is available; update the featured report before refreshing the historical cutoff')
-    aug = next(row for row in history if row['month'] == '2026-08')
-    for metric, key in [('normas','normas_desregulacion'), ('normativas','normas_modificadas_o_eliminadas'), ('articulos','articulos_modificados_o_eliminados')]:
-        if aug[metric] != expected[key]['value']:
-            raise ValueError(f'Source revision detected for August {metric}; review before publishing')
-    reconciliation = []
-    for metric, key in [('normas','normas_desregulacion'), ('normativas','normas_modificadas_o_eliminadas'), ('articulos','articulos_modificados_o_eliminados')]:
-        series_delta = history[-1][metric] - history[-2][metric]
-        report_delta = expected[key]['delta_month']
-        if series_delta != report_delta:
-            previous_report = next((item['value'] for item in snapshot['articulos_ultimos_3_meses'] if item['month'] == history[-2]['month']), None) if metric == 'articulos' else None
-            reconciliation.append({'metric': metric, 'month': history[-2]['month'], 'series_previous': history[-2][metric], 'series_delta': series_delta, 'report_delta': report_delta, 'report_previous': previous_report, 'report_url': snapshot['source']['official_pdf'], 'status': 'unreconciled'})
+        raise ValueError(
+            f'A new spreadsheet month {months[-1]} is available; add/update the featured report '
+            f'(currently {snapshot["as_of"]} in {report_path.name}) before refreshing the historical cutoff'
+        )
+
+    # Never silently accept revisions of retained report headline months.
+    for edition in reports:
+        if edition['as_of'] not in {row['month'] for row in history}:
+            continue
+        row = next(r for r in history if r['month'] == edition['as_of'])
+        for metric, key in METRIC_KEYS:
+            if row[metric] != edition['totals'][key]['value']:
+                raise ValueError(
+                    f'Source revision detected for {edition["as_of"]} {metric}: '
+                    f'series {row[metric]} vs report {edition["totals"][key]["value"]}; review before publishing'
+                )
+
+    reconciliation = build_reconciliation(history, reports)
     history_data = {
-        'retrieved_at': date.today().isoformat(), 'coverage_start': CUTOFF,
-        'source_url': MINISTRY, 'spreadsheet_url': f'https://docs.google.com/spreadsheets/d/{sheet_id}/edit',
+        'retrieved_at': date.today().isoformat(),
+        'coverage_start': CUTOFF,
+        'source_url': MINISTRY,
+        'spreadsheet_url': f'https://docs.google.com/spreadsheets/d/{sheet_id}/edit',
         'source_sheets': {key: value['url'] for key, value in series.items()},
         'description': 'Serie acumulada publicada en los gráficos del Ministerio. Los valores se conservan tal como los publica la fuente y pueden incorporar revisiones metodológicas.',
-        'months': history, 'reconciliation': reconciliation,
+        'months': history,
+        'reconciliation': reconciliation,
     }
 
     first = BeautifulSoup(fetch(NEWS), 'html.parser')
@@ -142,30 +238,75 @@ def main():
         names = [name for name in MONTHS if name in title.lower()]
         if not year or not names:
             raise ValueError(f'Cannot date report: {title}')
+        # Prefer the most specific month token; combined dic/enero titles keep enero via year match.
         month = 'enero' if 'enero' in names else names[0]
         period = f'{year[0]}-{MONTHS[month]:02d}'
-        records.append({'id': 'informe-' + period, 'kind': 'informe', 'date': period, 'date_precision': 'month', 'title': re.sub(r'\s*\(pdf,.*', '', title, flags=re.I), 'description': 'Informe mensual de la Unidad de Evaluación de Impacto. El período identifica la edición, no su fecha de publicación.', 'url': href, 'source': 'Unidad de Evaluación de Impacto', 'index_url': REPORTS})
+        records.append({
+            'id': 'informe-' + period,
+            'kind': 'informe',
+            'date': period,
+            'date_precision': 'month',
+            'title': re.sub(r'\s*\(pdf,.*', '', title, flags=re.I),
+            'description': 'Informe mensual de la Unidad de Evaluación de Impacto. El período identifica la edición, no su fecha de publicación.',
+            'url': href,
+            'source': 'Unidad de Evaluación de Impacto',
+            'index_url': REPORTS,
+        })
         report_count += 1
     if report_count == 0:
         raise ValueError('No monthly reports found')
 
-    # Curated official legal references establish the start of the process.
     records.extend(json.loads((ROOT / 'data/archive-foundations.json').read_text()))
-    monthly = json.loads((ROOT / 'data/august-2026.json').read_text())
-    for entry in monthly['ejemplos_destacados']:
-        records.append({'id': f'medida-2026-08-{entry["n"]}', 'kind': 'medida', 'date': '2026-08', 'date_precision': 'month', 'title': entry['titulo'], 'description': entry['detalle'], 'norma': entry['norma'], 'url': monthly['source']['official_pdf'] + '#page=3', 'source': 'Destacados del informe de agosto de 2026', 'local_example': entry['n']})
+    # Index destacados from every retained local report edition.
+    for edition in reports:
+        label = month_label_es(edition['as_of'])
+        for entry in edition['ejemplos_destacados']:
+            records.append({
+                'id': f'medida-{edition["as_of"]}-{entry["n"]}',
+                'kind': 'medida',
+                'date': edition['as_of'],
+                'date_precision': 'month',
+                'title': entry['titulo'],
+                'description': entry['detalle'],
+                'norma': entry['norma'],
+                'url': edition['source']['official_pdf'] + '#page=3',
+                'source': f'Destacados del informe de {label}',
+                'local_example': entry['n'],
+            })
+
+    existing_archive = []
+    archive_path = ROOT / 'data/archive.json'
+    if archive_path.exists():
+        existing_archive = json.loads(archive_path.read_text()).get('entries', [])
+
+    merged_entries = merge_archive_entries(existing_archive, records)
+    news_count = sum(1 for e in merged_entries if e['kind'] == 'comunicado')
+    merged_report_count = sum(1 for e in merged_entries if e['kind'] == 'informe')
+    normas_total = snapshot['totals']['normas_desregulacion']['value']
     archive_data = {
-        'retrieved_at': date.today().isoformat(), 'coverage_start': CUTOFF,
+        'retrieved_at': date.today().isoformat(),
+        'coverage_start': CUTOFF,
         'coverage': 'partial',
-        'coverage_note': 'Este archivo reúne publicaciones desde diciembre de 2023. Un documento puede incluir varias medidas y una medida puede aparecer en más de una publicación. El inventario individual de las 770 normas está en construcción.',
-        'sources': [NEWS, REPORTS], 'news_pages_indexed': len(urls),
-        'news_count': len(by_url), 'report_count': report_count,
-        'entries': sorted(records, key=lambda e: (e['date'], e['id']), reverse=True),
+        'coverage_note': (
+            f'Este archivo reúne publicaciones desde diciembre de 2023. Un documento puede incluir varias medidas '
+            f'y una medida puede aparecer en más de una publicación. El inventario individual de las {normas_total} '
+            f'normas está en construcción.'
+        ),
+        'sources': [NEWS, REPORTS],
+        'news_pages_indexed': len(urls),
+        'news_count': news_count,
+        'report_count': merged_report_count,
+        'entries': merged_entries,
     }
+
     # Write only after every required source was read and validated.
     for filename, data in [('history.json', history_data), ('archive.json', archive_data)]:
         (ROOT / 'data' / filename).write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
-    print(f'Saved {len(history)} months and {len(records)} archive records ({len(by_url)} news, {report_count} reports).')
+    print(
+        f'Saved {len(history)} months and {len(merged_entries)} archive records '
+        f'({news_count} news, {merged_report_count} reports). Featured report: {report_path.name}.'
+    )
+
 
 if __name__ == '__main__':
     main()

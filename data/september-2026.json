@@ -1,0 +1,139 @@
+{
+  "source": {
+    "author": "Unidad de Evaluación de Impacto",
+    "unit": "Unidad de Evaluación de Impacto · Análisis de la desregulación implementada",
+    "official_portal": "https://www.argentina.gob.ar/desregulacion/desregulacion-en-numeros",
+    "official_pdf": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf"
+  },
+  "as_of": "2026-09",
+  "totals": {
+    "normas_desregulacion": {
+      "value": 807,
+      "delta_month": 37
+    },
+    "normas_modificadas_o_eliminadas": {
+      "value": 2891,
+      "delta_month": 50
+    },
+    "articulos_modificados_o_eliminados": {
+      "value": 17606,
+      "delta_month": 491
+    }
+  },
+  "articulos_ultimos_3_meses": [
+    {
+      "month": "2026-07",
+      "label": "Julio",
+      "value": 16848,
+      "delta": 670
+    },
+    {
+      "month": "2026-08",
+      "label": "Agosto",
+      "value": 17115,
+      "delta": 267
+    },
+    {
+      "month": "2026-09",
+      "label": "Septiembre",
+      "value": 17606,
+      "delta": 491
+    }
+  ],
+  "sectores": [
+    {
+      "name": "Agroindustria",
+      "normas": 129
+    },
+    {
+      "name": "Finanzas y Mercado de Capitales",
+      "normas": 127
+    },
+    {
+      "name": "Comercio Exterior",
+      "normas": 120
+    },
+    {
+      "name": "Transporte",
+      "normas": 106
+    },
+    {
+      "name": "Producción Nacional",
+      "normas": 104
+    },
+    {
+      "name": "Bienestar Ciudadano",
+      "normas": 68
+    },
+    {
+      "name": "Salud",
+      "normas": 43
+    },
+    {
+      "name": "Energía",
+      "normas": 34
+    },
+    {
+      "name": "Cultura, Turismo y Deporte",
+      "normas": 32
+    },
+    {
+      "name": "Empleo y Regulación Laboral",
+      "normas": 27
+    },
+    {
+      "name": "Sector Inmobiliario",
+      "normas": 17
+    }
+  ],
+  "ejemplos_destacados": [
+    {
+      "n": 1,
+      "norma": "Resolución General 1164/2026 – CNV",
+      "titulo": "Se simplifica el régimen de las calificadoras de riesgo",
+      "detalle": "Eliminó la autorización previa de la CNV para las reuniones de consejo de las calificadoras y reemplazó sus informes periódicos obligatorios por un monitoreo continuo."
+    },
+    {
+      "n": 2,
+      "norma": "Resolución General 5900/2026 – ARCA",
+      "titulo": "Destruir documentación aduanera sin pedir permiso",
+      "detalle": "Permitió al depositario fiel destruir la documentación aduanera una vez prescripta la acción del Fisco, sin autorización ni notificación previa."
+    },
+    {
+      "n": 3,
+      "norma": "Resolución 508/2026 – Secretaría de Trabajo, Empleo y Seguridad Social",
+      "titulo": "La AUH se acredita sin presentar la Libreta",
+      "detalle": "Sustituyó el régimen de acreditación de las condicionalidades de salud y educación de la AUH por una verificación automática entre organismos, de modo que los titulares dejan de presentar documentación para cobrar el veinte por ciento reservado."
+    },
+    {
+      "n": 4,
+      "norma": "Ley 27819 – Acuerdo MERCOSUR–Singapur",
+      "titulo": "Primer acuerdo de libre comercio con un país del sudeste asiático",
+      "detalle": "Aprobó el Acuerdo de Libre Comercio entre el MERCOSUR y Singapur, que reduce barreras arancelarias y facilita el acceso recíproco a mercados."
+    },
+    {
+      "n": 5,
+      "norma": "Resolución General 11/2026 – Inspección General de Justicia",
+      "titulo": "Constituir una sociedad sin dictamen de precalificación",
+      "detalle": "Suprimió el dictamen de precalificación para constituir sociedades, la limitación del objeto social y la exigencia de adecuar el capital al objeto."
+    },
+    {
+      "n": 6,
+      "norma": "Resolución 73/2026 – Secretaría de Minería",
+      "titulo": "El beneficio de importación minera deja de tramitarse en papel",
+      "detalle": "Reemplazó la solicitud previa, los circuitos de firmas y los trámites presenciales del beneficio de importación minera por un procedimiento digital con declaración jurada."
+    },
+    {
+      "n": 7,
+      "norma": "Resolución 870/2026 – SENASA",
+      "titulo": "La uva fresca viaja sin tratamiento cuarentenario",
+      "detalle": "Habilitó el movimiento de uva fresca mediante un sistema de mitigación de riesgo en reemplazo del tratamiento cuarentenario y eliminó el vencimiento de la inscripción de cosechadoras de vid."
+    },
+    {
+      "n": 8,
+      "norma": "Disposición 1204/2026 – Prefectura Naval Argentina",
+      "titulo": "Matricular y certificar un buque con menos trámites",
+      "detalle": "Aprobó la Ordenanza 7-26, que simplifica la matriculación de buques nuevos y la certificación de los ya inscriptos cuando interviene una Organización Reconocida."
+    }
+  ]
+}

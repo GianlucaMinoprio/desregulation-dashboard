@@ -25,10 +25,10 @@ https://www.argentina.gob.ar/formularios/reportar-normativa
 
 Este canal recibe propuestas sobre normas que obstaculizan la actividad económica, el comercio o la competencia. Verificá que mi caso encaje. Para ordenar el aporte, trabajemos sobre una norma por presentación.
 
-Campos y condiciones comprobados el 10 de septiembre de 2026; revisalos si el formulario cambió. Entregá solamente los campos aplicables, en este orden:
+Campos y condiciones comprobados el 10 de septiembre de 2026 y reconfirmados el 5 de noviembre de 2026; revisalos si el formulario cambió. Entregá solamente los campos aplicables, en este orden:
 
 **Datos de la norma para seleccionar o copiar**
-- **Carácter** (obligatorio): Nacional, Provincial o Municipal, según quién dictó la norma, no según dónde vivo. Provincial exige **Provincia**; Municipal exige **Provincia** y **Municipio**. Nacional no muestra esos campos. Municipio admite 128 caracteres.
+- **Carácter** (obligatorio): Nacional, Provincial o Municipal, según quién dictó la norma, no según dónde vivo. Provincial exige **Provincia**; Municipal exige **Provincia** y **Municipio**. Nacional no muestra esos campos. Municipio admite 128 caracteres. Provincia se completa con el selector de provincias del sitio (hasta 128 caracteres).
 - **Tipo** (obligatorio): Ley; Decreto; Decreto de necesidad y urgencia; Decreto/Ley; Resolución; Resolución conjunta; Disposición; Decisión Administrativa; Ordenanza; Circular; Comunicación. Elegí la opción que corresponde a la fuente oficial.
 - **Número** (obligatorio, hasta 128 caracteres) y **Año**: separados. Año es opcional para Ley y obligatorio para los otros tipos; incluilo si está verificado.
 - **Organismo que dictó la norma**: se muestra y es obligatorio para Resolución, Resolución conjunta, Disposición y Circular; admite 128 caracteres. No agregues este campo para los otros tipos.
@@ -57,8 +57,10 @@ https://www.argentina.gob.ar/justicia/igj
 El formulario observado corresponde a modificaciones de la RG IGJ 15/2024:
 https://www.argentina.gob.ar/formularios/consulta-publica-modificacion-de-la-rg-igj-152024
 
-Confirmá que el caso corresponde a esa resolución y a la IGJ. Al 30 de septiembre de 2026, la IGJ anuncia la consulta abierta hasta el 28 de octubre de 2026: verificá su estado antes de recomendar el envío. Si cerró o cambió, buscá el canal vigente. Comprobá también las modificaciones posteriores de la norma: la Resolución General 11/2026, publicada el 22 de septiembre, ya simplificó la constitución de sociedades y flexibilizó el objeto social. No propongas eliminar una exigencia que ya fue derogada. Fuente oficial:
+Confirmá que el caso corresponde a esa resolución y a la IGJ. Al 5 de noviembre de 2026, la IGJ anuncia la consulta abierta hasta el 30 de noviembre de 2026: verificá su estado antes de recomendar el envío. Si cerró o cambió, buscá el canal vigente. Comprobá también las modificaciones posteriores de la norma antes de proponer un cambio: la Resolución General 11/2026 (22 de septiembre) simplificó la constitución de sociedades y flexibilizó el objeto social; la Resolución General 12/2026 (publicada el 4 de noviembre) aprobó el reemplazo del Libro XI sobre prevención de lavado de activos, con vigencia a los 30 días corridos de la publicación; la Resolución General 13/2026 (publicada el 4 de noviembre) simplifica la documentación para inscribir sociedades extranjeras y rige desde el día siguiente. Distinguí las reglas ya vigentes de las aprobadas que aún no entraron en vigor. No propongas eliminar una exigencia que ya fue derogada o reemplazada. Fuentes oficiales:
 https://www.argentina.gob.ar/noticias/igj-simplifica-el-regimen-de-constitucion-de-sociedades-y-flexibiliza-el-objeto-social
+https://www.argentina.gob.ar/noticias/igj-moderniza-su-sistema-de-prevencion-del-lavado-de-activos-con-un-enfoque-basado-en
+https://www.argentina.gob.ar/noticias/igj-simplifica-la-documentacion-requerida-para-inscribir-sociedades-constituidas-en-el
 
 El formulario requiere estos cinco elementos; no tiene un campo de texto para desarrollar la propuesta. Las opciones revisadas no habilitan preguntas adicionales.
 
@@ -91,4 +93,4 @@ Generá un PDF o DOCX si tenés esa capacidad; si no, entregá el texto completo
 - Si el navegador no permite copiar automáticamente, se muestra el texto seleccionable. El export portátil incluye ambos mensajes y los controles de copia; abrir una IA externa requiere conexión.
 - El generador `scripts/build_prompts.py` produce `data/participation-prompts.json` a partir de las tres secciones anteriores. Se carga al abrir el primer asistente y queda disponible para ambos canales.
 - El relevamiento de campos obligatorios, opciones, límites y preguntas condicionales está en [docs/participation-forms.md](../docs/participation-forms.md). Se probaron ambas respuestas de representación, los tres niveles de jurisdicción, los once tipos de norma y ambas alternativas de cambio; en IGJ, los ocho caracteres de presentación y las tres temáticas.
-- Los formularios y fuentes se consultaron el 10 de septiembre de 2026. Se verificaron los destinos y mensajes de los enlaces, la copia, la recuperación ante errores y el export portátil. No se enviaron conversaciones de prueba a cuentas de IA ni presentaciones a los organismos.
+- Los formularios y fuentes se consultaron el 10 de septiembre de 2026 y se reconfirmó el plazo IGJ, los campos y Hojarasca el 5 de noviembre de 2026. Se verificaron los destinos y mensajes de los enlaces. No se enviaron conversaciones de prueba a cuentas de IA ni presentaciones a los organismos.

@@ -3,7 +3,21 @@
   const byId = (id) => document.getElementById(id);
   const fmt = (n) => n.toLocaleString('es-AR');
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
+  const months = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
   let downloadUrl;
+
+  function periodLabel(asOf, { capitalize = false } = {}) {
+    const [year, month] = asOf.split('-');
+    const name = months[Number(month) - 1];
+    const label = `${name} de ${year}`;
+    return capitalize ? label.charAt(0).toUpperCase() + label.slice(1) : label;
+  }
+
+  function reportFileName(asOf) {
+    const en = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+    const [year, month] = asOf.split('-');
+    return `${en[Number(month) - 1]}-${year}.json`;
+  }
 
   function renderKpis(totals) {
     const items = [
@@ -20,6 +34,30 @@
     const sorted = [...sectors].sort((a, b) => b.normas - a.normas);
     const max = Math.max(...sorted.map((sector) => sector.normas));
     byId('sectors').innerHTML = sorted.map((sector, index) => `<li class="sector" data-sector="${escapeHtml(sector.name)}" ${index >= 5 && byId('show-sectors').getAttribute('aria-expanded') !== 'true' ? 'hidden' : ''}><span class="sector-rank" aria-hidden="true">${String(index + 1).padStart(2, '0')}</span><div><span class="sector-name">${escapeHtml(sector.name)}</span><div class="sector-track" aria-hidden="true"><div class="sector-fill" style="width:${sector.normas / max * 100}%"></div></div></div><span class="sector-n">${fmt(sector.normas)}<span class="visually-hidden"> normas</span></span></li>`).join('');
+  }
+
+  function applyReportLabels(data) {
+    const label = periodLabel(data.as_of);
+    const labelCap = periodLabel(data.as_of, { capitalize: true });
+    const footnote = byId('hero-footnote') || document.querySelector('.hero-footnote');
+    if (footnote) footnote.textContent = `Desde diciembre de 2023 · Datos a ${label}`;
+    const overline = document.querySelector('.overview .section-overline span');
+    if (overline) overline.textContent = `Acumulado a ${label}`;
+    const sectorLead = document.querySelector('#sectores .panel-heading p');
+    if (sectorLead) sectorLead.textContent = `Normas de desregulación por sector · ${labelCap}`;
+    const pdfLink = byId('pdf-link');
+    if (pdfLink) {
+      pdfLink.href = data.source.official_pdf;
+      const strong = pdfLink.querySelector('strong');
+      if (strong) strong.textContent = `Informe oficial · ${labelCap}`;
+    }
+    const download = byId('download-data');
+    if (download) {
+      download.setAttribute('download', `desregulacion-${months[Number(data.as_of.slice(5)) - 1]}-${data.as_of.slice(0, 4)}.json`);
+      if (!download.dataset.objectUrl) download.setAttribute('href', `data/${reportFileName(data.as_of)}`);
+      const strong = download.querySelector('strong');
+      if (strong) strong.textContent = `Descargar cifras de ${label}`;
+    }
   }
 
   byId('show-sectors').addEventListener('click', () => {
@@ -43,17 +81,23 @@
       let data;
       if (embedded) data = JSON.parse(embedded.textContent);
       else {
-        const response = await fetch('data/august-2026.json', { signal: AbortSignal.timeout(10000) });
+        const pointerResponse = await fetch('data/current-report.json', { signal: AbortSignal.timeout(10000) });
+        if (!pointerResponse.ok) throw new Error(`Current report pointer failed: ${pointerResponse.status}`);
+        const pointer = await pointerResponse.json();
+        const response = await fetch(`data/${pointer.file}`, { signal: AbortSignal.timeout(10000) });
         if (!response.ok) throw new Error(`Report request failed: ${response.status}`);
         data = await response.json();
       }
       renderKpis(data.totals);
       renderSectors(data.sectores);
+      applyReportLabels(data);
       byId('show-sectors').hidden = false;
       byId('pdf-link').href = data.source.official_pdf;
       if (downloadUrl) URL.revokeObjectURL(downloadUrl);
       downloadUrl = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2) + '\n'], { type: 'application/json' }));
-      byId('download-data').href = downloadUrl;
+      const download = byId('download-data');
+      download.href = downloadUrl;
+      download.dataset.objectUrl = '1';
       status.hidden = true;
       if (retry) byId('kpis').querySelector('a').focus();
     } catch (error) {

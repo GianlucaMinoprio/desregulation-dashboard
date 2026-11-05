@@ -1,16 +1,263 @@
 {
-  "retrieved_at": "2026-09-10",
+  "retrieved_at": "2026-11-05",
   "coverage_start": "2023-12-10",
   "coverage": "partial",
-  "coverage_note": "Este archivo reúne publicaciones desde diciembre de 2023. Un documento puede incluir varias medidas y una medida puede aparecer en más de una publicación. El inventario individual de las 770 normas está en construcción.",
+  "coverage_note": "Este archivo reúne publicaciones desde diciembre de 2023. Un documento puede incluir varias medidas y una medida puede aparecer en más de una publicación. El inventario individual de las 842 normas está en construcción.",
   "sources": [
     "https://www.argentina.gob.ar/desregulacion/noticias",
     "https://www.argentina.gob.ar/desregulacion/desregulacion-en-numeros"
   ],
   "news_pages_indexed": 15,
-  "news_count": 233,
-  "report_count": 14,
+  "news_count": 236,
+  "report_count": 16,
   "entries": [
+    {
+      "id": "comunicado-3d8ff645d3c8",
+      "kind": "comunicado",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "title": "Más flexibilidad para exportar minerales",
+      "description": "El Gobierno nacional elimina una restricción burocrática que obligaba a trasladar minerales refinados a la provincia de origen para exportarlos.",
+      "url": "https://www.argentina.gob.ar/noticias/mas-flexibilidad-para-exportar-minerales",
+      "source": "Ministerio de Desregulación y Transformación del Estado",
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias"
+    },
+    {
+      "id": "medida-2026-10-8",
+      "kind": "medida",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Ampliación de la distribución de caravanas electrónicas",
+      "description": "Habilitó a los entes sanitarios que vacunan contra la aftosa a comprar, vender, colocar y leer las caravanas electrónicas oficiales del ganado.",
+      "norma": "Resolución 898/2026 – SENASA",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf#page=3",
+      "source": "Destacados del informe de octubre de 2026",
+      "local_example": 8
+    },
+    {
+      "id": "medida-2026-10-7",
+      "kind": "medida",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Acreditación automática de controles de la Asignación por Embarazo",
+      "description": "Dispuso que los controles de salud se acrediten en forma automática por cruce de datos con el Ministerio de Salud, sin presentar documentación.",
+      "norma": "Resolución 297/2026 – ANSES",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf#page=3",
+      "source": "Destacados del informe de octubre de 2026",
+      "local_example": 7
+    },
+    {
+      "id": "medida-2026-10-6",
+      "kind": "medida",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Apertura de la administración del examen de idoneidad",
+      "description": "Habilitó a entidades públicas o privadas reconocidas a tomar el examen de idoneidad del mercado de capitales, antes exclusivo de la CNV.",
+      "norma": "Resolución General 1173/2026 – CNV",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf#page=3",
+      "source": "Destacados del informe de octubre de 2026",
+      "local_example": 6
+    },
+    {
+      "id": "medida-2026-10-5",
+      "kind": "medida",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Libre elección del veterinario para la vacunación oficial",
+      "description": "Permitió que el productor elija un veterinario privado acreditado para las vacunaciones oficiales contra la aftosa y la brucelosis.",
+      "norma": "Disposición 27/2026 – SENASA",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf#page=3",
+      "source": "Destacados del informe de octubre de 2026",
+      "local_example": 5
+    },
+    {
+      "id": "medida-2026-10-4",
+      "kind": "medida",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Simplificación de la donación renal cruzada",
+      "description": "Redujo los estudios exigidos al donante: menos marcadores genéticos, sin conservación de ADN y una sola prueba de compatibilidad.",
+      "norma": "Resolución 375/2026 – INCUCAI",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf#page=3",
+      "source": "Destacados del informe de octubre de 2026",
+      "local_example": 4
+    },
+    {
+      "id": "medida-2026-10-3",
+      "kind": "medida",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Unificación normativa para embalajes de madera importados",
+      "description": "Unificó cuatro regulaciones sobre embalajes de madera importados y concentró las inspecciones en las operaciones de mayor riesgo.",
+      "norma": "Resolución 873/2026 – SENASA",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf#page=3",
+      "source": "Destacados del informe de octubre de 2026",
+      "local_example": 3
+    },
+    {
+      "id": "medida-2026-10-2",
+      "kind": "medida",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Eliminación de la retención de contribuciones en servicios eventuales",
+      "description": "Eliminó la obligación de las empresas usuarias de retener las contribuciones patronales del personal de servicios eventuales.",
+      "norma": "Resolución General 5913/2026 – ARCA",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf#page=3",
+      "source": "Destacados del informe de octubre de 2026",
+      "local_example": 2
+    },
+    {
+      "id": "medida-2026-10-1",
+      "kind": "medida",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Facilitación aduanera para la exportación de minerales",
+      "description": "Permitió exportar por cualquier aduana habilitada los minerales fundidos y refinados fuera de la región del yacimiento.",
+      "norma": "Resolución General 5917/2026 – ARCA",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf#page=3",
+      "source": "Destacados del informe de octubre de 2026",
+      "local_example": 1
+    },
+    {
+      "id": "informe-2026-10",
+      "kind": "informe",
+      "date": "2026-10",
+      "date_precision": "month",
+      "title": "Informe Análisis de la Desregulación Implementada Octubre 2026",
+      "description": "Informe mensual de la Unidad de Evaluación de Impacto. El período identifica la edición, no su fecha de publicación.",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf",
+      "source": "Unidad de Evaluación de Impacto",
+      "index_url": "https://www.argentina.gob.ar/desregulacion/desregulacion-en-numeros"
+    },
+    {
+      "id": "comunicado-2b373bba811e",
+      "kind": "comunicado",
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "title": "El Gobierno actualiza los trámites para embarcaciones y buques",
+      "description": "Las nuevas normas agilizan la matriculación, incorporan declaraciones juradas y amplían la participación de Organizaciones Reconocidas.",
+      "url": "https://www.argentina.gob.ar/noticias/el-gobierno-actualiza-los-tramites-para-embarcaciones-y-buques",
+      "source": "Ministerio de Desregulación y Transformación del Estado",
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias"
+    },
+    {
+      "id": "comunicado-87533250dd2c",
+      "kind": "comunicado",
+      "date": "2026-09-24",
+      "date_precision": "day",
+      "title": "El Gobierno simplifica el régimen de “Depositario Fiel” y reduce cargas para el comercio exterior",
+      "description": "Se eliminan trámites y costos asociados al archivo y destrucción de documentación aduanera.",
+      "url": "https://www.argentina.gob.ar/noticias/el-gobierno-simplifica-el-regimen-de-depositario-fiel-y-reduce-cargas-para-el-comercio",
+      "source": "Ministerio de Desregulación y Transformación del Estado",
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias"
+    },
+    {
+      "id": "medida-2026-09-8",
+      "kind": "medida",
+      "date": "2026-09",
+      "date_precision": "month",
+      "title": "Matricular y certificar un buque con menos trámites",
+      "description": "Aprobó la Ordenanza 7-26, que simplifica la matriculación de buques nuevos y la certificación de los ya inscriptos cuando interviene una Organización Reconocida.",
+      "norma": "Disposición 1204/2026 – Prefectura Naval Argentina",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf#page=3",
+      "source": "Destacados del informe de septiembre de 2026",
+      "local_example": 8
+    },
+    {
+      "id": "medida-2026-09-7",
+      "kind": "medida",
+      "date": "2026-09",
+      "date_precision": "month",
+      "title": "La uva fresca viaja sin tratamiento cuarentenario",
+      "description": "Habilitó el movimiento de uva fresca mediante un sistema de mitigación de riesgo en reemplazo del tratamiento cuarentenario y eliminó el vencimiento de la inscripción de cosechadoras de vid.",
+      "norma": "Resolución 870/2026 – SENASA",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf#page=3",
+      "source": "Destacados del informe de septiembre de 2026",
+      "local_example": 7
+    },
+    {
+      "id": "medida-2026-09-6",
+      "kind": "medida",
+      "date": "2026-09",
+      "date_precision": "month",
+      "title": "El beneficio de importación minera deja de tramitarse en papel",
+      "description": "Reemplazó la solicitud previa, los circuitos de firmas y los trámites presenciales del beneficio de importación minera por un procedimiento digital con declaración jurada.",
+      "norma": "Resolución 73/2026 – Secretaría de Minería",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf#page=3",
+      "source": "Destacados del informe de septiembre de 2026",
+      "local_example": 6
+    },
+    {
+      "id": "medida-2026-09-5",
+      "kind": "medida",
+      "date": "2026-09",
+      "date_precision": "month",
+      "title": "Constituir una sociedad sin dictamen de precalificación",
+      "description": "Suprimió el dictamen de precalificación para constituir sociedades, la limitación del objeto social y la exigencia de adecuar el capital al objeto.",
+      "norma": "Resolución General 11/2026 – Inspección General de Justicia",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf#page=3",
+      "source": "Destacados del informe de septiembre de 2026",
+      "local_example": 5
+    },
+    {
+      "id": "medida-2026-09-4",
+      "kind": "medida",
+      "date": "2026-09",
+      "date_precision": "month",
+      "title": "Primer acuerdo de libre comercio con un país del sudeste asiático",
+      "description": "Aprobó el Acuerdo de Libre Comercio entre el MERCOSUR y Singapur, que reduce barreras arancelarias y facilita el acceso recíproco a mercados.",
+      "norma": "Ley 27819 – Acuerdo MERCOSUR–Singapur",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf#page=3",
+      "source": "Destacados del informe de septiembre de 2026",
+      "local_example": 4
+    },
+    {
+      "id": "medida-2026-09-3",
+      "kind": "medida",
+      "date": "2026-09",
+      "date_precision": "month",
+      "title": "La AUH se acredita sin presentar la Libreta",
+      "description": "Sustituyó el régimen de acreditación de las condicionalidades de salud y educación de la AUH por una verificación automática entre organismos, de modo que los titulares dejan de presentar documentación para cobrar el veinte por ciento reservado.",
+      "norma": "Resolución 508/2026 – Secretaría de Trabajo, Empleo y Seguridad Social",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf#page=3",
+      "source": "Destacados del informe de septiembre de 2026",
+      "local_example": 3
+    },
+    {
+      "id": "medida-2026-09-2",
+      "kind": "medida",
+      "date": "2026-09",
+      "date_precision": "month",
+      "title": "Destruir documentación aduanera sin pedir permiso",
+      "description": "Permitió al depositario fiel destruir la documentación aduanera una vez prescripta la acción del Fisco, sin autorización ni notificación previa.",
+      "norma": "Resolución General 5900/2026 – ARCA",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf#page=3",
+      "source": "Destacados del informe de septiembre de 2026",
+      "local_example": 2
+    },
+    {
+      "id": "medida-2026-09-1",
+      "kind": "medida",
+      "date": "2026-09",
+      "date_precision": "month",
+      "title": "Se simplifica el régimen de las calificadoras de riesgo",
+      "description": "Eliminó la autorización previa de la CNV para las reuniones de consejo de las calificadoras y reemplazó sus informes periódicos obligatorios por un monitoreo continuo.",
+      "norma": "Resolución General 1164/2026 – CNV",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf#page=3",
+      "source": "Destacados del informe de septiembre de 2026",
+      "local_example": 1
+    },
+    {
+      "id": "informe-2026-09",
+      "kind": "informe",
+      "date": "2026-09",
+      "date_precision": "month",
+      "title": "Informe Análisis de la Desregulación Implementada Septiembre 2026",
+      "description": "Informe mensual de la Unidad de Evaluación de Impacto. El período identifica la edición, no su fecha de publicación.",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_septiembre_0.pdf",
+      "source": "Unidad de Evaluación de Impacto",
+      "index_url": "https://www.argentina.gob.ar/desregulacion/desregulacion-en-numeros"
+    },
     {
       "id": "comunicado-ea7d7ef57194",
       "kind": "comunicado",
@@ -259,7 +506,7 @@
       "description": "SENASA actualizó una normativa con más de cinco décadas de vigencia para adecuarla al actual sistema de control sanitario, basado en fiscalización oficial y responsabilidad de los operadores.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-elimina-obligaciones-redundantes-para-establecimientos-que-elaboran-productos",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=1"
     },
     {
       "id": "comunicado-62a97f8d66ff",
@@ -281,7 +528,7 @@
       "description": "Se reducen los trámites y se adecúa la normativa a los estándares sanitarios y comerciales actuales.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-simplifica-el-sistema-de-habilitacion-para-exportar-productos-de-origen-animal",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=1"
     },
     {
       "id": "informe-2026-07",
@@ -303,7 +550,7 @@
       "description": "La medida busca reducir cargas burocráticas, agilizar procedimientos, fortalecer la seguridad jurídica para atraer inversiones y potenciar el desarrollo de la actividad minera en todo el país.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-moderniza-el-regimen-de-inversiones-mineras-y-simplifica-los-tramites-para-el",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=1"
     },
     {
       "id": "comunicado-c561b7685c22",
@@ -468,7 +715,7 @@
       "description": "El Gobierno busca optimizar los procesos manteniendo los niveles de seguridad.",
       "url": "https://www.argentina.gob.ar/noticias/se-simplificaron-requisitos-para-estaciones-de-carga-de-gnc-que-abastecen-transporte-pesado",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=1"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=2"
     },
     {
       "id": "comunicado-cc0351f85db6",
@@ -479,7 +726,7 @@
       "description": "Se dio por finalizado el PEVI 2020, tras dar por cumplido el plazo original del plan.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-elimina-aportes-obligatorios-que-debian-pagar-establecimientos-vitivinicolas",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=1"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=2"
     },
     {
       "id": "comunicado-5e6ec1174ba9",
@@ -490,7 +737,7 @@
       "description": "La medida ofrece una alternativa ágil sin afectar el resguardo fiscal.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-agiliza-tramites-aduaneros-y-admite-declaraciones-juradas-como-garantias-para",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=1"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=2"
     },
     {
       "id": "informe-2026-05",
@@ -688,7 +935,7 @@
       "description": "Se avanza en un ordenamiento normativo sobre sanidad animal y vegetal.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-actualiza-normas-historicas-y-libera-restricciones-para-impulsar-la-produccion",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=2"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=3"
     },
     {
       "id": "comunicado-45026aa77f2e",
@@ -699,7 +946,7 @@
       "description": "Se crea la figura de “Barraca de Campo” y se simplifican los procesos sanitarios para el acopio y la exportación.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-habilita-la-exportacion-directa-de-lana-sucia-y-fortalece-la-competitividad-del",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=2"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=3"
     },
     {
       "id": "comunicado-a2cdf740d9e2",
@@ -710,7 +957,7 @@
       "description": "Se actualiza una normativa clave, incorpora estándares internacionales y habilita nuevas alternativas sanitarias para la producción ganadera.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-moderniza-el-marco-regulatorio-de-las-vacunas-bovinas-y-amplia-las-opciones",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=2"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=3"
     },
     {
       "id": "comunicado-24a19c90e782",
@@ -875,7 +1122,7 @@
       "description": "La normativa busca evitar intervenciones distorsivas y asegurar un mercado más transparente, competitivo y enfocado en controles de calidad.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-moderniza-el-inym-para-garantizar-competencia-y-calidad-en-el-mercado-de-la",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=3"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=4"
     },
     {
       "id": "comunicado-4ad21f16ac00",
@@ -886,7 +1133,7 @@
       "description": "La medida moderniza trámites, elimina regulaciones obsoletas y fortalece la gestión sostenible del turismo en la naturaleza.",
       "url": "https://www.argentina.gob.ar/noticias/entra-en-vigencia-el-nuevo-reglamento-de-permisos-turisticos-en-parques-nacionales",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=3"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=4"
     },
     {
       "id": "comunicado-94e6a52b4a53",
@@ -897,7 +1144,7 @@
       "description": "La Comisión Nacional de Valores simplifica normas, unifica procedimientos y fortalece la transparencia en la negociación de cheques, pagarés, facturas y otros instrumentos clave para el...",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-actualiza-el-regimen-de-valores-de-emision-individual-para-impulsar-el-credito",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=3"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=4"
     },
     {
       "id": "comunicado-ba24f6527c52",
@@ -1073,7 +1320,7 @@
       "description": "Se busca promover la libre competencia, agilizar trámites y reducir costos",
       "url": "https://www.argentina.gob.ar/noticias/senasa-actualiza-controles-para-vacunas-e-insumos-veterinarios",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=4"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=5"
     },
     {
       "id": "comunicado-41b1874aabef",
@@ -1084,7 +1331,7 @@
       "description": "La medida busca transparentar las operaciones comerciales, fortalecer la trazabilidad de los pagos y avanzar en la modernización del sistema tributario.",
       "url": "https://www.argentina.gob.ar/noticias/arca-moderniza-el-regimen-de-facturacion-y-elimina-las-facturas-clase-m",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=4"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=5"
     },
     {
       "id": "comunicado-f8ade728c4d7",
@@ -1095,7 +1342,7 @@
       "description": "La medida se suma a más de 170 derogaciones previas para transparentar el comercio interno y promover la libre competencia.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-avanza-en-la-simplificacion-normativa-para-comercio-e-industria",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=4"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=5"
     },
     {
       "id": "comunicado-86dd73964d62",
@@ -1260,7 +1507,7 @@
       "description": "El Gobierno promueve una gestión más ágil y eficiente en el control de alimentos, adaptada a la dinámica actual de producción y comercio.",
       "url": "https://www.argentina.gob.ar/noticias/menos-trabas-y-burocracia-para-la-industria-alimenticia",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=5"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=6"
     },
     {
       "id": "comunicado-34a19350d84a",
@@ -1271,7 +1518,7 @@
       "description": "Las operaciones de constitución, transferencia y cancelación de derechos reales sobre bienes registrables serán más simples.",
       "url": "https://www.argentina.gob.ar/noticias/se-elimina-el-tramite-para-transferencias-de-embarcaciones-y-maquinarias",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=5"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=6"
     },
     {
       "id": "comunicado-0fd587ef3aba",
@@ -1282,7 +1529,7 @@
       "description": "Es un sistema 100% digital para la gestión, control y trazabilidad de autopartes, con el objetivo de combatir el mercado ilegal y agilizar los procesos.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-digitaliza-el-tramite-de-baja-y-desarme-de-automotores",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=5"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=6"
     },
     {
       "id": "informe-2025-08",
@@ -1447,7 +1694,7 @@
       "description": "Se eliminan trámites innecesarios para emisores frecuentes y permite actualizar información clave con documentos más simples.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-simplifica-el-acceso-al-mercado-de-capitales-para-empresas-y-pymes",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=6"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=7"
     },
     {
       "id": "comunicado-36bde5b15895",
@@ -1458,7 +1705,7 @@
       "description": "Se eliminan autorizaciones previas, se agilizan registros y se permite libre importación y exportación.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-libera-el-mercado-de-gas-licuado-de-petroleo",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=6"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=7"
     },
     {
       "id": "comunicado-caca825d81f9",
@@ -1469,7 +1716,7 @@
       "description": "Se simplifican los trámites para obtener la Licencia de Configuración de Modelo (LCM), facilitando el ingreso y patentamiento de vehículos.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-libero-la-importacion-de-vehiculos-nuevos-para-particulares",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=6"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=7"
     },
     {
       "id": "comunicado-68f109538a11",
@@ -1623,7 +1870,7 @@
       "description": "Se derogan regímenes de promoción para las actividades ovina, caprina, bubalina y otras.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-elimina-programas-ganaderos-por-baja-efectividad-y-alto-costo-burocratico",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=7"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=8"
     },
     {
       "id": "comunicado-8d9b1ce9ff03",
@@ -1645,7 +1892,7 @@
       "description": "Se eliminaron regulaciones que resultaban injustificadas y anacrónicas",
       "url": "https://www.argentina.gob.ar/noticias/menos-burocracia-para-viveros-y-comerciantes-de-plantas",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=7"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=8"
     },
     {
       "id": "comunicado-3d81985a0bb1",
@@ -1656,7 +1903,7 @@
       "description": "Se busca mayor eficiencia en el marco de la emergencia pública establecida por la Ley de Bases.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-reestructura-organismos-clave-vinculados-al-agua-sismos-y-geologia",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=7"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=8"
     },
     {
       "id": "comunicado-a76f6da65885",
@@ -1821,7 +2068,7 @@
       "description": "La Secretaría de Educación sólo intervendrá en función del presupuesto disponible.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-redefine-su-rol-en-la-paritaria-docente-nacional",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=8"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=9"
     },
     {
       "id": "comunicado-d0e65a681e34",
@@ -1832,7 +2079,7 @@
       "description": "La norma permite que buques extranjeros operen como naves locales.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-aprueba-un-regimen-de-excepcion-para-reactivar-la-marina-mercante-nacional",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=8"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=9"
     },
     {
       "id": "comunicado-c91099a3e80f",
@@ -1843,7 +2090,7 @@
       "description": "La medida busca promover la competitividad, reducir precios y facilitar el acceso a tecnología.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-reduce-aranceles-tecnologicos-y-lanza-un-regimen-simplificado-para-pequenos",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=8"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=9"
     },
     {
       "id": "comunicado-9b37e6b1f89c",
@@ -1997,7 +2244,7 @@
       "description": "Durante su exposición, explicó el proceso de desregulación en Argentina y respondió preguntas de los estudiantes.",
       "url": "https://www.argentina.gob.ar/noticias/el-ministro-sturzenegger-en-la-universidad-de-harvard-milei-es-el-primer-desafio-real-al",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=9"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=10"
     },
     {
       "id": "comunicado-e94f027fc5f3",
@@ -2008,7 +2255,7 @@
       "description": "Se busca garantizar un entorno regulatorio más claro para fortalecer el sector.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-elimina-el-registro-de-operadores-de-gas-natural-licuado",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=9"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=10"
     },
     {
       "id": "comunicado-98dc1130e779",
@@ -2019,7 +2266,7 @@
       "description": "Una nueva resolución permite a los productores de cine presentar documentación alternativa a los certificados sindicales, agilizando el acceso a los beneficios de la Ley de Fomento.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-flexibiliza-los-requisitos-para-acceder-los-subsidios-cinematograficos",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=9"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=10"
     },
     {
       "id": "comunicado-11db42e39c8b",
@@ -2173,7 +2420,7 @@
       "description": "Es una nueva herramienta para que los ciudadanos puedan comparar valores libremente.",
       "url": "https://www.argentina.gob.ar/noticias/farmacias-deberan-exhibir-un-codigo-qr-con-la-lista-de-precios-de-todos-sus-medicamentos",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=10"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=11"
     },
     {
       "id": "comunicado-b73d9806118c",
@@ -2184,7 +2431,7 @@
       "description": "Considerando los números de febrero de 2025, este recorte genera un ahorro anual de 1.635 millones de dólares.",
       "url": "https://www.argentina.gob.ar/noticias/motosierra-se-redujeron-42034-puestos-de-trabajo-en-el-sector-publico-en-15-meses",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=10"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=11"
     },
     {
       "id": "comunicado-564a9f3b14d5",
@@ -2195,7 +2442,7 @@
       "description": "La medida introduce modificaciones claves en el control metrológico y la certificación de instrumentos de medición, buscando agilizar los trámites y fortalecer la confianza en las relaciones...",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-simplifica-el-sistema-metrico-legal-argentino",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=10"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=11"
     },
     {
       "id": "comunicado-7a5a308e8397",
@@ -2338,7 +2585,7 @@
       "description": "Se podrán utilizar plataformas electrónicas privadas y tomar precios de referencia del mercado para subastas.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-optimizo-el-proceso-de-venta-de-bienes-muebles-del-estado-en-desuso",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=11"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=12"
     },
     {
       "id": "comunicado-12eca8550a92",
@@ -2360,7 +2607,7 @@
       "description": "Se modificó el informe técnico para obtener el certificado de seguridad vehicular.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-vuelve-abrir-el-mercado-para-pequenos-productores-de-trailers-y-casas-rodantes",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=11"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=12"
     },
     {
       "id": "comunicado-afc6d9547a54",
@@ -2371,7 +2618,7 @@
       "description": "Más establecimientos podrán utilizarse como depósitos fiscales",
       "url": "https://www.argentina.gob.ar/noticias/nueva-medida-para-simplificar-los-procesos-de-exportacion-y-reducir-costos-logisticos",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=11"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=12"
     },
     {
       "id": "comunicado-a63633aaa5fc",
@@ -2514,7 +2761,7 @@
       "description": "Se libera la distribución de estos insumos claves para el sector agroindustrial.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-nacional-actualiza-la-normativa-para-incentivar-la-comercializacion-de",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=12"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=13"
     },
     {
       "id": "comunicado-af4108c64aa1",
@@ -2525,7 +2772,7 @@
       "description": "La medida instruye a todos los ministerios a presentar en 30 días todas las leyes, DNUs, decretos delegados y decretos que a su criterio requieran revisión, derogación o simplificación.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-avanza-en-su-plan-de-desregulacion-se-firmo-el-decreto-burocracia-cero",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=12"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=13"
     },
     {
       "id": "comunicado-8fb40eba2f12",
@@ -2547,7 +2794,7 @@
       "description": "El Gobierno busca impulsar una mayor competencia entre empresas y consultoras que contratan con el Estado.",
       "url": "https://www.argentina.gob.ar/noticias/se-transparento-y-agilizo-el-sistema-de-contratacion-con-la-administracion-publica-nacional",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=12"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=13"
     },
     {
       "id": "comunicado-d87e28c3cd94",
@@ -2701,7 +2948,7 @@
       "description": "El Gobierno simplificó los requisitos para la habilitación de operadores aerocomerciales, lo que permitirá ampliar la oferta de servicios en aeropuertos.",
       "url": "https://www.argentina.gob.ar/noticias/mas-servicios-de-rampa-combustible-transporte-de-pasajeros-y-tripulacion-en-la-plataforma",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=13"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=14"
     },
     {
       "id": "comunicado-c32ef5219217",
@@ -2712,7 +2959,7 @@
       "description": "El Gobierno simplificó y digitalizó el trámite para el Transporte Automotor (RUTA), lo que redundará en un importante ahorro para los trabajadores y empresarios del sector.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-genera-un-ahorro-anual-de-500-millones-para-el-transporte-automotor-con-la-0",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=13"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=14"
     },
     {
       "id": "comunicado-ab2f3f8bef1c",
@@ -2723,7 +2970,7 @@
       "description": "El ministro expuso en el encuentro realizado por el Instituto Argentino de Ejecutivos de Finanzas realizado Mendoza, donde participaron referentes y funcionarios del Gobierno nacional.",
       "url": "https://www.argentina.gob.ar/noticias/federico-sturzenegger-participo-de-la-45deg-convencion-anual-de-iaef",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=13"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=14"
     },
     {
       "id": "comunicado-889e282025af",

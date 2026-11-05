@@ -1,0 +1,139 @@
+{
+  "source": {
+    "author": "Unidad de Evaluación de Impacto",
+    "unit": "Unidad de Evaluación de Impacto · Análisis de la desregulación implementada",
+    "official_portal": "https://www.argentina.gob.ar/desregulacion/desregulacion-en-numeros",
+    "official_pdf": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_octubre_1.pdf"
+  },
+  "as_of": "2026-10",
+  "totals": {
+    "normas_desregulacion": {
+      "value": 842,
+      "delta_month": 35
+    },
+    "normas_modificadas_o_eliminadas": {
+      "value": 2937,
+      "delta_month": 46
+    },
+    "articulos_modificados_o_eliminados": {
+      "value": 18001,
+      "delta_month": 395
+    }
+  },
+  "articulos_ultimos_3_meses": [
+    {
+      "month": "2026-08",
+      "label": "Agosto",
+      "value": 17115,
+      "delta": 267
+    },
+    {
+      "month": "2026-09",
+      "label": "Septiembre",
+      "value": 17606,
+      "delta": 491
+    },
+    {
+      "month": "2026-10",
+      "label": "Octubre",
+      "value": 18001,
+      "delta": 395
+    }
+  ],
+  "sectores": [
+    {
+      "name": "Finanzas y Mercado de Capitales",
+      "normas": 137
+    },
+    {
+      "name": "Agroindustria",
+      "normas": 133
+    },
+    {
+      "name": "Comercio Exterior",
+      "normas": 124
+    },
+    {
+      "name": "Transporte",
+      "normas": 108
+    },
+    {
+      "name": "Producción Nacional",
+      "normas": 106
+    },
+    {
+      "name": "Bienestar Ciudadano",
+      "normas": 69
+    },
+    {
+      "name": "Salud",
+      "normas": 46
+    },
+    {
+      "name": "Energía",
+      "normas": 37
+    },
+    {
+      "name": "Cultura, Turismo y Deporte",
+      "normas": 34
+    },
+    {
+      "name": "Empleo y Regulación Laboral",
+      "normas": 30
+    },
+    {
+      "name": "Sector Inmobiliario",
+      "normas": 18
+    }
+  ],
+  "ejemplos_destacados": [
+    {
+      "n": 1,
+      "norma": "Resolución General 5917/2026 – ARCA",
+      "titulo": "Facilitación aduanera para la exportación de minerales",
+      "detalle": "Permitió exportar por cualquier aduana habilitada los minerales fundidos y refinados fuera de la región del yacimiento."
+    },
+    {
+      "n": 2,
+      "norma": "Resolución General 5913/2026 – ARCA",
+      "titulo": "Eliminación de la retención de contribuciones en servicios eventuales",
+      "detalle": "Eliminó la obligación de las empresas usuarias de retener las contribuciones patronales del personal de servicios eventuales."
+    },
+    {
+      "n": 3,
+      "norma": "Resolución 873/2026 – SENASA",
+      "titulo": "Unificación normativa para embalajes de madera importados",
+      "detalle": "Unificó cuatro regulaciones sobre embalajes de madera importados y concentró las inspecciones en las operaciones de mayor riesgo."
+    },
+    {
+      "n": 4,
+      "norma": "Resolución 375/2026 – INCUCAI",
+      "titulo": "Simplificación de la donación renal cruzada",
+      "detalle": "Redujo los estudios exigidos al donante: menos marcadores genéticos, sin conservación de ADN y una sola prueba de compatibilidad."
+    },
+    {
+      "n": 5,
+      "norma": "Disposición 27/2026 – SENASA",
+      "titulo": "Libre elección del veterinario para la vacunación oficial",
+      "detalle": "Permitió que el productor elija un veterinario privado acreditado para las vacunaciones oficiales contra la aftosa y la brucelosis."
+    },
+    {
+      "n": 6,
+      "norma": "Resolución General 1173/2026 – CNV",
+      "titulo": "Apertura de la administración del examen de idoneidad",
+      "detalle": "Habilitó a entidades públicas o privadas reconocidas a tomar el examen de idoneidad del mercado de capitales, antes exclusivo de la CNV."
+    },
+    {
+      "n": 7,
+      "norma": "Resolución 297/2026 – ANSES",
+      "titulo": "Acreditación automática de controles de la Asignación por Embarazo",
+      "detalle": "Dispuso que los controles de salud se acrediten en forma automática por cruce de datos con el Ministerio de Salud, sin presentar documentación."
+    },
+    {
+      "n": 8,
+      "norma": "Resolución 898/2026 – SENASA",
+      "titulo": "Ampliación de la distribución de caravanas electrónicas",
+      "detalle": "Habilitó a los entes sanitarios que vacunan contra la aftosa a comprar, vender, colocar y leer las caravanas electrónicas oficiales del ganado."
+    }
+  ]
+}

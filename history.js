@@ -17,6 +17,21 @@
     return short ? `${name.slice(0, 3)} ${year.slice(2)}` : `${day ? Number(day) + ' de ' : ''}${name} de ${year}`;
   }
 
+  function shiftMonth(month, delta) {
+    const [year, mon] = month.split('-').map(Number);
+    const ordinal = year * 12 + (mon - 1) + delta;
+    const nextYear = Math.floor(ordinal / 12);
+    const nextMon = (ordinal % 12) + 1;
+    return `${String(nextYear).padStart(4, '0')}-${String(nextMon).padStart(2, '0')}`;
+  }
+
+  function reportEditionLabel(note) {
+    if (note.report_label) return note.report_label;
+    if (note.report_edition) return `informe de ${dateLabel(note.report_edition)}`;
+    const match = String(note.report_url || '').toLowerCase().match(/(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)/);
+    return match ? `informe de ${match[1]}` : 'informe mensual';
+  }
+
   async function readData(name) {
     const embedded = byId(`${name}-data`);
     if (embedded) return JSON.parse(embedded.textContent);
@@ -73,11 +88,23 @@
     byId('history-month').max = String(rows.length - 1);
     byId('history-scrubber').hidden = false;
     updateHistorySelection(selectedMonth ?? rows.length - 1);
-    const discrepancy = historyData.reconciliation?.find((item) => item.metric === metric);
-    byId('history-reconciliation').hidden = !discrepancy;
-    if (discrepancy) {
-      const previous = discrepancy.report_previous == null ? '' : ` Para ${dateLabel(discrepancy.month)}, la planilla registra ${fmt(discrepancy.series_previous)} y el informe de agosto, ${fmt(discrepancy.report_previous)}.`;
-      byId('history-reconciliation').innerHTML = `<summary>Las fuentes difieren en julio de 2026 <span aria-hidden="true">+</span></summary><p>La diferencia entre los acumulados de julio y agosto de esta planilla es +${fmt(discrepancy.series_delta)}. El <a href="${escapeHtml(discrepancy.report_url)}" target="_blank" rel="noopener">informe de agosto<span class="visually-hidden"> (nueva pestaña)</span></a> informa +${fmt(discrepancy.report_delta)}.${previous} Conservamos cada cifra con su fuente; no asumimos el motivo de la diferencia.</p>`;
+    const notes = (historyData.reconciliation || []).filter((item) => item.metric === metric);
+    byId('history-reconciliation').hidden = !notes.length;
+    if (notes.length) {
+      const parts = notes.map((discrepancy) => {
+        const edition = reportEditionLabel(discrepancy);
+        const link = `<a href="${escapeHtml(discrepancy.report_url)}" target="_blank" rel="noopener">${escapeHtml(edition)}<span class="visually-hidden"> (nueva pestaña)</span></a>`;
+        let text;
+        if (discrepancy.kind === 'value') {
+          text = `Para ${dateLabel(discrepancy.month)}, la planilla registra ${fmt(discrepancy.series_previous)} y el ${link}, ${fmt(discrepancy.report_previous)}.`;
+        } else {
+          const next = discrepancy.observation_month || shiftMonth(discrepancy.month, 1);
+          const signed = (n) => `${n >= 0 ? '+' : ''}${fmt(n)}`;
+          text = `La diferencia entre los acumulados de ${dateLabel(discrepancy.month)} y ${dateLabel(next)} de esta planilla es ${signed(discrepancy.series_delta)}. El ${link} informa ${signed(discrepancy.report_delta)}.`;
+        }
+        return `<p>${text} Conservamos cada cifra con su fuente; no asumimos el motivo de la diferencia.</p>`;
+      });
+      byId('history-reconciliation').innerHTML = `<summary>Diferencias entre la planilla y los informes <span aria-hidden="true">+</span></summary>${parts.join('')}`;
     }
     byId('history-table').innerHTML = `<table><caption>Totales acumulados al cierre de cada mes · Fuente: Ministerio de Desregulación</caption><thead><tr><th scope="col">Mes</th><th scope="col">Artículos alcanzados</th><th scope="col">Normas alcanzadas</th><th scope="col">Normas de desregulación</th></tr></thead><tbody>${rows.map((row) => `<tr><th scope="row">${dateLabel(row.month)}</th><td>${fmt(row.articulos)}</td><td>${fmt(row.normativas)}</td><td>${fmt(row.normas)}</td></tr>`).join('')}</tbody></table>`;
   }

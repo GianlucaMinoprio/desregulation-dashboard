@@ -5,6 +5,9 @@ import json
 import sys
 
 root = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(root / 'scripts'))
+from report_lib import load_current_report  # noqa: E402
+
 html = (root / 'index.html').read_text()
 archive = (root / 'archivo/index.html').read_text().split('<main id="archive-view">', 1)[1].split('</main>', 1)[0]
 archive = archive.replace('href="../data/', 'href="data/')
@@ -16,8 +19,17 @@ for image_path in ('assets/desregulacion-emblem-web.png', 'assets/favicon.png'):
     data = base64.b64encode((root / image_path).read_bytes()).decode('ascii')
     html = html.replace(image_path, f'data:image/png;base64,{data}')
 html = html.replace('<link rel="stylesheet" href="styles.css" />', f'<style>\n{(root / "styles.css").read_text()}</style>')
+report_path, _report = load_current_report()
+report_stem = report_path.stem
 embedded = []
-for name, filename in [('report', 'august-2026'), ('history', 'history'), ('citizen', 'citizen'), ('upcoming', 'upcoming'), ('archive', 'archive'), ('participation-prompts', 'participation-prompts')]:
+for name, filename in [
+    ('report', report_stem),
+    ('history', 'history'),
+    ('citizen', 'citizen'),
+    ('upcoming', 'upcoming'),
+    ('archive', 'archive'),
+    ('participation-prompts', 'participation-prompts'),
+]:
     data = json.loads((root / 'data' / f'{filename}.json').read_text())
     payload = json.dumps(data, ensure_ascii=False).replace('<', '\\u003c')
     embedded.append(f'<script id="{name}-data" type="application/json">{payload}</script>')
@@ -31,4 +43,4 @@ if '--check' in sys.argv:
     print('Portable homepage and archive are in sync.')
 else:
     target.write_text(html)
-    print('Generated index.single.html with both views.')
+    print(f'Generated index.single.html with both views (featured report: {report_stem}.json).')

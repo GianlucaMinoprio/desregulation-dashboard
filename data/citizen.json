@@ -449,6 +449,94 @@
       "ahora": "La competencia se concentra en los registros que continúan funcionando.",
       "personas": "Personas que realizan trámites en los registros afectados por la reorganización.",
       "source_title": "Menos oficinas en el registro automotor"
+    },
+    {
+      "id": "minerales-exportacion",
+      "reviewed_at": "2026-11-05",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "norma": "Resolución General ARCA 5917/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/mas-flexibilidad-para-exportar-minerales",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-3d8ff645d3c8",
+      "titulo": "Exportar minerales refinados sin volver a la aduana del yacimiento",
+      "categoria": "Minería y exportación",
+      "icono": "factory",
+      "intereses": [
+        "producir"
+      ],
+      "resumen": "Si el mineral pasó por fundición y refinación en otra jurisdicción aduanera, la exportación puede registrarse en cualquier aduana habilitada.",
+      "beneficio": "Permite registrar la exportación en otra aduana habilitada cuando el producto se fundió y refinó fuera de la jurisdicción del yacimiento.",
+      "antes": "La exportación de ciertos minerales y concentrados debía oficializarse en la aduana de la jurisdicción del yacimiento de origen.",
+      "ahora": "Cuando la mercadería resulta de fundición y refinación en un establecimiento de otra jurisdicción aduanera, la destinación puede registrarse ante cualquier aduana habilitada. Siguen vigentes la toma de muestras y la acreditación de adquisición y origen.",
+      "personas": "Exportadores de minerales y concentrados que procesan el material fuera de la jurisdicción del yacimiento.",
+      "source_title": "Más flexibilidad para exportar minerales"
+    },
+    {
+      "id": "embarcaciones-registro",
+      "reviewed_at": "2026-11-05",
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "norma": "Disposiciones Prefectura Naval 1154/2026 y 1204/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/el-gobierno-actualiza-los-tramites-para-embarcaciones-y-buques",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-2b373bba811e",
+      "titulo": "Matricular embarcaciones con menos papeles y más opciones",
+      "categoria": "Navegación",
+      "icono": "ship",
+      "intereses": [
+        "transporte",
+        "producir"
+      ],
+      "resumen": "Se actualiza el registro de embarcaciones: declaraciones juradas, matrícula digital y mayor intervención de organizaciones reconocidas.",
+      "beneficio": "Simplifica gestiones de registro y habilita más vías para completar trámites de embarcaciones y buques.",
+      "antes": "El régimen registral y de organizaciones reconocidas imponía más pasos y documentación uniforme para matricular e incorporar unidades.",
+      "ahora": "Se admiten declaraciones juradas en trámites determinados, se habilita la intervención de Organizaciones Reconocidas o profesionales matriculados en el régimen simplificado, y las embarcaciones menores de 3 toneladas de arqueo bruto se registran por medios electrónicos en cualquier dependencia del país. El certificado de matrícula pasa a ser único, digital y con código QR. La inscripción de motores fuera de borda es obligatoria desde 85 kW y optativa por debajo. Se mantienen los estándares de seguridad de la navegación.",
+      "personas": "Propietarios y operadores de embarcaciones y buques que tramitan matrícula, inscripción o certificaciones ante Prefectura.",
+      "source_title": "El Gobierno actualiza los trámites para embarcaciones y buques"
+    },
+    {
+      "id": "depositario-fiel",
+      "reviewed_at": "2026-11-05",
+      "date": "2026-09-24",
+      "date_precision": "day",
+      "norma": "Resolución General ARCA 5900/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/el-gobierno-simplifica-el-regimen-de-depositario-fiel-y-reduce-cargas-para-el-comercio",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-87533250dd2c",
+      "titulo": "Archivar documentación aduanera con menos requisitos",
+      "categoria": "Comercio exterior",
+      "icono": "package",
+      "intereses": [
+        "producir"
+      ],
+      "resumen": "Se simplifica el régimen de Depositario Fiel: auto-archivo o prestador elegido libremente, y destrucción sin autorización al vencer el plazo.",
+      "beneficio": "Reduce cargas formales de guarda y disposición de la documentación de operaciones aduaneras.",
+      "antes": "El archivo, la digitalización y la destrucción de legajos aduaneros exigían un esquema con más reglas, notificaciones y controles formales.",
+      "ahora": "El declarante puede archivar por su cuenta o contratar un Prestador de Servicios de Archivo y Digitalización (PSAD) habilitado por ARCA. Cumplido el plazo de conservación hasta la prescripción de la acción del Fisco, puede destruir la documentación sin autorización, notificación previa ni veedores, salvo si hay un procedimiento administrativo o judicial en curso. La norma rige desde su publicación; la puesta en marcha sigue el cronograma del micrositio Depositario Fiel de ARCA.",
+      "personas": "Importadores, exportadores y demás operadores que resguardan documentación aduanera como depositarios fieles.",
+      "source_title": "El Gobierno simplifica el régimen de “Depositario Fiel” y reduce cargas para el comercio exterior"
+    },
+    {
+      "id": "auh-acreditacion",
+      "reviewed_at": "2026-11-05",
+      "date": "2026-09-17",
+      "date_precision": "day",
+      "norma": "Resolución STEYSS 508/2026 · Resolución ANSES 290/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/la-acreditacion-de-salud-y-escolaridad-de-la-auh-se-realizara-de-forma-automatica",
+      "source_label": "Publicación oficial",
+      "titulo": "Cobrar el 20% retenido de la AUH sin llevar la libreta, si los datos cruzan",
+      "categoria": "Asignaciones",
+      "icono": "book",
+      "intereses": [
+        "cotidiana"
+      ],
+      "resumen": "Salud y escolaridad para el 20% reservado de la AUH se acreditan por cruce automático entre organismos; la libreta queda como respaldo.",
+      "beneficio": "Evita el trámite presencial de la libreta cuando Salud y Educación ya informan el cumplimiento a ANSES.",
+      "antes": "La verificación automática de salud y vacunación ya existía para menores de hasta 4 años. Para los demás casos seguía siendo necesaria la acreditación de los requisitos de salud y escolaridad ante ANSES.",
+      "ahora": "El cumplimiento se acredita de forma automática por intercambio seguro entre el Ministerio de Salud, la Secretaría de Educación y ANSES. Si el cruce no verifica los datos o hay un reclamo, la persona titular puede seguir presentando la Libreta Nacional de Seguridad Social, Salud y Educación. La Resolución 290/2026 de ANSES aplica la acreditación automática educativa a los montos reservados puestos al pago desde el 1° de noviembre de 2026.",
+      "personas": "Titulares de la Asignación Universal por Hijo que deben acreditar salud y escolaridad para el 20% reservado.",
+      "source_title": "La acreditación de salud y escolaridad de la AUH se realizará de forma automática"
     }
   ]
 }
