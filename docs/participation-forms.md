@@ -1,6 +1,6 @@
 # Official participation forms
 
-Reviewed in the live forms on **September 10, 2026**, with field structure reconfirmed **November 5, 2026**. This records the visible labels, browser constraints, upload help, and conditional behavior used in `prompts/participacion.md`. No personal information, uploads, or submissions were sent. Required status below reflects the form's labels and client behavior; server validation was not exercised.
+Reviewed in the live forms on **September 10, 2026**, with field structure reconfirmed **November 5, 2026** and again **December 20, 2026**. This records the visible labels, browser constraints, upload help, and conditional behavior used in `prompts/participacion.md`. No personal information, uploads, or submissions were sent. Required status below reflects the form's labels and client behavior; server validation was not exercised. The December 20 recheck found the same fields, options, native `required` flags, upload limits and Drupal conditionals. The IGJ call pages, not this form, now state the deadline as 30 December 2026.
 
 ## Reportá una norma
 

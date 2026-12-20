@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-11-05",
+  "retrieved_at": "2026-12-20",
   "coverage_start": "2023-12-10",
   "source_url": "https://www.argentina.gob.ar/desregulacion",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1bqAJutlK3cdJH9sFX8ht6DAAYdu-iETcHLwrFrT-NiE/edit",
@@ -219,6 +219,12 @@
       "normas": 842,
       "normativas": 2937,
       "articulos": 18001
+    },
+    {
+      "month": "2026-11",
+      "normas": 881,
+      "normativas": 4418,
+      "articulos": 19775
     }
   ],
   "reconciliation": [

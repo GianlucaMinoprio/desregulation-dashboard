@@ -537,6 +537,139 @@
       "ahora": "El cumplimiento se acredita de forma automática por intercambio seguro entre el Ministerio de Salud, la Secretaría de Educación y ANSES. Si el cruce no verifica los datos o hay un reclamo, la persona titular puede seguir presentando la Libreta Nacional de Seguridad Social, Salud y Educación. La Resolución 290/2026 de ANSES aplica la acreditación automática educativa a los montos reservados puestos al pago desde el 1° de noviembre de 2026.",
       "personas": "Titulares de la Asignación Universal por Hijo que deben acreditar salud y escolaridad para el 20% reservado.",
       "source_title": "La acreditación de salud y escolaridad de la AUH se realizará de forma automática"
+    },
+    {
+      "id": "senasa-circulares",
+      "reviewed_at": "2026-12-20",
+      "date": "2026-11-25",
+      "date_precision": "day",
+      "norma": "Disposición SENASA 2/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/el-gobierno-elimino-4346-circulares-del-senasa-para-simplificar-la-normativa",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-e6fa5cf907aa",
+      "titulo": "Menos circulares del SENASA en la cadena animal",
+      "categoria": "Producción agroalimentaria",
+      "icono": "basket",
+      "intereses": [
+        "producir"
+      ],
+      "resumen": "El SENASA dejó sin efecto 4.346 circulares de la cadena productiva animal que estaban desactualizadas, reemplazadas o ya cumplidas.",
+      "beneficio": "Queda un cuerpo de reglas más fácil de consultar, sin borrar autorizaciones ya otorgadas.",
+      "antes": "Había miles de circulares, algunas no publicadas, con instrucciones y criterios operativos sobre la cadena animal regulada por la Resolución 4238.",
+      "ahora": "La Disposición 2/2026, publicada el 25 de noviembre de 2026, deja sin efecto esas 4.346 circulares. No cambia actos, autorizaciones, habilitaciones, certificaciones ni situaciones ya consolidadas, ni los actos particulares dictados sobre esa base.",
+      "personas": "Productores, establecimientos y equipos de inspección de la cadena productiva animal.",
+      "source_title": "El Gobierno eliminó 4.346 circulares del SENASA para simplificar la normativa agroalimentaria"
+    },
+    {
+      "id": "oxigeno-medicinal",
+      "reviewed_at": "2026-12-20",
+      "date": "2026-11-06",
+      "date_precision": "day",
+      "norma": "Disposición ANMAT 7203/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/el-gobierno-elimino-una-regulacion-de-24-anos-que-impedia-producir-oxigeno-medicinal-menor",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-308ae828dcc3",
+      "titulo": "Producir oxígeno medicinal al 93% en el hospital",
+      "categoria": "Salud",
+      "icono": "package",
+      "intereses": [
+        "cotidiana"
+      ],
+      "resumen": "La ANMAT reconoce el oxígeno medicinal al 93%, con una concentración de entre 90% y 96%, compatible con los equipos de producción en el propio centro de salud.",
+      "beneficio": "Hospitales y clínicas pueden producir oxígeno con la tecnología que rinde cerca del 93%, además de comprarlo.",
+      "antes": "Desde 2002 la norma exigía una pureza mínima del 98%. Esa exigencia no coincidía con la producción por adsorción por cambio de presión, que obtiene cerca del 93%.",
+      "ahora": "La Disposición 7203/2026 reconoce el oxígeno medicinal al 93%, entre el 90% y el 96%, en línea con los estándares internacionales y la Farmacopea Argentina.",
+      "personas": "Hospitales, clínicas y centros de salud que abastecen oxígeno medicinal.",
+      "source_title": "El Gobierno eliminó una regulación de 24 años que impedía producir oxígeno medicinal a menor costo"
+    },
+    {
+      "id": "bioequivalencia-medicamentos",
+      "reviewed_at": "2026-12-20",
+      "date": "2026-11-11",
+      "date_precision": "day",
+      "norma": "Disposición ANMAT 7204/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/el-gobierno-unifica-36-normas-y-moderniza-los-requisitos-de-bioequivalencia-de-los",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-54db53e04bfe",
+      "titulo": "Un solo marco para la bioequivalencia, con vigencia diferida",
+      "categoria": "Medicamentos",
+      "icono": "package",
+      "intereses": [
+        "producir"
+      ],
+      "resumen": "La ANMAT unificó 36 normas de bioequivalencia. Para registros nuevos rige a los 120 días de la publicación del 11 de noviembre de 2026.",
+      "beneficio": "Cuando entre en vigencia, evita pedir el producto de referencia en un trámite previo y alinea los estudios con las guías internacionales.",
+      "antes": "Los requisitos estaban repartidos en 36 disposiciones y circulares desde 1999, e incluían un trámite ante una comisión de la ANMAT para definir el producto de referencia.",
+      "ahora": "La Disposición 7204/2026, publicada el 11 de noviembre de 2026, fija el producto de referencia y permite usar el aprobado en el exterior si el original no se comercializa en el país. Acepta estudios de laboratorio, sin pruebas en personas, cuando ese método se usa en Estados Unidos y Europa. Entra en vigencia a los 120 días de su publicación para los registros nuevos. Los registros en trámite o ya terminados tienen cinco años para demostrar la equivalencia.",
+      "personas": "Laboratorios que registran o ya tienen registrados medicamentos de síntesis química.",
+      "source_title": "El Gobierno unifica 36 normas y moderniza los requisitos de bioequivalencia de los medicamentos"
+    },
+    {
+      "id": "direccion-biomedicos",
+      "reviewed_at": "2026-12-20",
+      "date": "2026-11-27",
+      "date_precision": "day",
+      "norma": "Resolución 1742/2026 del Ministerio de Salud",
+      "source_url": "https://www.argentina.gob.ar/noticias/el-gobierno-amplia-los-profesionales-habilitados-para-dirigir-empresas-de-productos",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-fb1e97bef37b",
+      "titulo": "Dirigir una empresa de productos biomédicos sin ser farmacéutico",
+      "categoria": "Productos biomédicos",
+      "icono": "factory",
+      "intereses": [
+        "producir"
+      ],
+      "resumen": "Desde el 28 de noviembre de 2026, la dirección técnica de una empresa de productos biomédicos puede estar a cargo de un profesional universitario con incumbencias acordes al producto.",
+      "beneficio": "Las habilitaciones nuevas ya no reservan ese cargo solo a farmacéuticos.",
+      "antes": "Una resolución de 1994 exigía un director técnico farmacéutico para producir, importar o comercializar productos biomédicos, aunque esa exclusividad no estaba en la ley de medicamentos ni en su decreto reglamentario.",
+      "ahora": "La Resolución 1742/2026 rige desde el 28 de noviembre para las solicitudes nuevas de habilitación. El título tiene que coincidir con la tecnología del producto. La autoridad de aplicación autoriza la designación y cada profesional puede desempeñarse en una sola empresa. Las habilitaciones anteriores siguen válidas.",
+      "personas": "Empresas que fabrican, importan o comercializan productos biomédicos, y profesionales que pueden dirigirlas.",
+      "source_title": "El Gobierno amplía los profesionales habilitados para dirigir empresas de productos biomédicos"
+    },
+    {
+      "id": "certificado-aereo",
+      "reviewed_at": "2026-12-20",
+      "date": "2026-11-24",
+      "date_precision": "day",
+      "norma": "Resolución ANAC 903/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/menos-burocracia-y-mas-competencia-la-desregulacion-aeronautica-impulsa-el-crecimiento-de",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-6721fb80e254",
+      "titulo": "Operar vuelos sin renovar el certificado cada dos años",
+      "categoria": "Aviación",
+      "icono": "truck",
+      "intereses": [
+        "transporte",
+        "producir"
+      ],
+      "resumen": "El certificado de explotador de servicios aéreos deja de vencer a los dos años y sigue vigente mientras la empresa cumpla las condiciones exigidas.",
+      "beneficio": "Evita repetir el trámite de renovación, sin sacar los controles de seguridad.",
+      "antes": "El certificado duraba dos años y había que renovarlo.",
+      "ahora": "La Resolución 903/2026, publicada el 24 de noviembre de 2026, elimina ese vencimiento. La certificación continúa mientras se mantengan las condiciones técnicas, operativas y organizativas. La ANAC sigue haciendo inspecciones, auditorías y fiscalizaciones.",
+      "personas": "Empresas que operan o quieren operar servicios aéreos.",
+      "source_title": "Menos burocracia y más competencia: la desregulación aeronáutica impulsa el crecimiento de nuevas aerolíneas y rutas aéreas"
+    },
+    {
+      "id": "certificacion-gas",
+      "reviewed_at": "2026-12-20",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "norma": "Resolución ENReGE 998/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/el-gobierno-moderniza-y-simplifica-los-procesos-de-certificacion-de-productos-e",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-0a520bac894e",
+      "titulo": "Certificar gas con firma digital y normas del exterior",
+      "categoria": "Energía",
+      "icono": "factory",
+      "intereses": [
+        "producir"
+      ],
+      "resumen": "El ENReGE reemplazó el régimen de organismos que certifican productos e instalaciones de gas, y admite firma digital, normas internacionales y certificaciones extranjeras.",
+      "beneficio": "Reduce repeticiones de ensayos y trámites para productos que ya tienen certificación reconocida.",
+      "antes": "La certificación de productos, artefactos e instalaciones de gas natural y gas licuado seguía las resoluciones ENARGAS 138/1995 y 56/2019.",
+      "ahora": "La Resolución 998/2026 aprueba el nuevo régimen. Incorpora la firma digital, el reconocimiento de certificaciones emitidas en el extranjero, el uso de normas internacionales y la ISO 9001 como respaldo del sistema de calidad. Separa la certificación de las habilitaciones y controles del regulador. Las inscripciones vigentes en el Registro de Organismos de Certificación se mantienen, y esos organismos tienen 12 meses para adecuarse. La comunicación oficial indica que no hace falta volver a ensayar en el país un producto ya certificado en el exterior ni controlar cada embarque importado.",
+      "personas": "Fabricantes, importadores y organismos que certifican productos, artefactos o instalaciones de gas.",
+      "source_title": "El Gobierno moderniza y simplifica los procesos de certificación de productos e instalaciones de gas"
     }
   ]
 }

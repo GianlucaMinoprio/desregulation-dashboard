@@ -1,0 +1,139 @@
+{
+  "source": {
+    "author": "Unidad de Evaluación de Impacto",
+    "unit": "Unidad de Evaluación de Impacto · Análisis de la desregulación implementada",
+    "official_portal": "https://www.argentina.gob.ar/desregulacion/desregulacion-en-numeros",
+    "official_pdf": "https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_noviembre_1.pdf"
+  },
+  "as_of": "2026-11",
+  "totals": {
+    "normas_desregulacion": {
+      "value": 881,
+      "delta_month": 39
+    },
+    "normas_modificadas_o_eliminadas": {
+      "value": 4418,
+      "delta_month": 1481
+    },
+    "articulos_modificados_o_eliminados": {
+      "value": 19775,
+      "delta_month": 1774
+    }
+  },
+  "articulos_ultimos_3_meses": [
+    {
+      "month": "2026-09",
+      "label": "Septiembre",
+      "value": 17606,
+      "delta": 491
+    },
+    {
+      "month": "2026-10",
+      "label": "Octubre",
+      "value": 18001,
+      "delta": 395
+    },
+    {
+      "month": "2026-11",
+      "label": "Noviembre",
+      "value": 19775,
+      "delta": 1774
+    }
+  ],
+  "sectores": [
+    {
+      "name": "Finanzas y Mercado de Capitales",
+      "normas": 143
+    },
+    {
+      "name": "Agroindustria",
+      "normas": 142
+    },
+    {
+      "name": "Comercio Exterior",
+      "normas": 127
+    },
+    {
+      "name": "Transporte",
+      "normas": 115
+    },
+    {
+      "name": "Producción Nacional",
+      "normas": 108
+    },
+    {
+      "name": "Bienestar Ciudadano",
+      "normas": 72
+    },
+    {
+      "name": "Salud",
+      "normas": 49
+    },
+    {
+      "name": "Energía",
+      "normas": 42
+    },
+    {
+      "name": "Cultura, Turismo y Deporte",
+      "normas": 34
+    },
+    {
+      "name": "Empleo y Regulación Laboral",
+      "normas": 31
+    },
+    {
+      "name": "Sector Inmobiliario",
+      "normas": 18
+    }
+  ],
+  "ejemplos_destacados": [
+    {
+      "n": 1,
+      "norma": "Disposición 2/2026 – SENASA",
+      "titulo": "Depuración de circulares del SENASA",
+      "detalle": "Dejó sin efecto más de 4.300 circulares sobre productos de origen animal, de las cuales 1.413 versaban sobre requisitos sanitarios y otros vinculados al comercio exterior."
+    },
+    {
+      "n": 2,
+      "norma": "Resolución 1742/2026 – Ministerio de Salud",
+      "titulo": "Apertura de la dirección técnica de empresas de productos biomédicos",
+      "detalle": "Eliminó la exclusividad de los farmacéuticos para la dirección técnica de empresas de productos biomédicos."
+    },
+    {
+      "n": 3,
+      "norma": "Resolución 903/2026 – ANAC",
+      "titulo": "Certificado de explotador aéreo sin vencimiento",
+      "detalle": "Eliminó la renovación cada dos años del certificado de los explotadores aéreos, que sigue vigente mientras se cumplan los requisitos."
+    },
+    {
+      "n": 4,
+      "norma": "Disposición 7203/2026 – ANMAT",
+      "titulo": "Oxígeno medicinal producido en los hospitales",
+      "detalle": "Reconoce la utilización de oxígeno medicinal con una concentración de entre el 90% y el 96%, en línea con los estándares internacionales, lo que además permite que hospitales y clínicas produzcan su propio oxígeno."
+    },
+    {
+      "n": 5,
+      "norma": "Disposición 7204/2026 – ANMAT",
+      "titulo": "Marco único de bioequivalencia",
+      "detalle": "Reemplazó las 36 disposiciones y circulares dictadas desde 1999 sobre bioequivalencia por un marco único basado en guías internacionales."
+    },
+    {
+      "n": 6,
+      "norma": "Resolución General 13/2026 – IGJ",
+      "titulo": "Simplificación de la inscripción de sociedades constituidas en el extranjero",
+      "detalle": "Permitió presentar el texto ordenado del estatuto vigente en lugar del instrumento constitutivo y toda su cadena de reformas."
+    },
+    {
+      "n": 7,
+      "norma": "Resolución 538/2026 – Ministerio de Justicia",
+      "titulo": "Reorganización de los registros del automotor",
+      "detalle": "Suprimió registros seccionales del automotor y habilitó a cualquier registro a inscribir trámites de autos, motos, maquinaria y prendas."
+    },
+    {
+      "n": 8,
+      "norma": "Comunicación \"A\" 8498/2026 – BCRA",
+      "titulo": "Fondo de Cese Laboral de la construcción",
+      "detalle": "Reemplazó la credencial y la hoja móvil por la constancia de ARCA para retirar el fondo y habilitó su consulta por home banking."
+    }
+  ]
+}
