@@ -670,6 +670,28 @@
       "ahora": "La Resolución 998/2026 aprueba el nuevo régimen. Incorpora la firma digital, el reconocimiento de certificaciones emitidas en el extranjero, el uso de normas internacionales y la ISO 9001 como respaldo del sistema de calidad. Separa la certificación de las habilitaciones y controles del regulador. Las inscripciones vigentes en el Registro de Organismos de Certificación se mantienen, y esos organismos tienen 12 meses para adecuarse. La comunicación oficial indica que no hace falta volver a ensayar en el país un producto ya certificado en el exterior ni controlar cada embarque importado.",
       "personas": "Fabricantes, importadores y organismos que certifican productos, artefactos o instalaciones de gas.",
       "source_title": "El Gobierno moderniza y simplifica los procesos de certificación de productos e instalaciones de gas"
+    },
+    {
+      "id": "senasa-calidad-comercial",
+      "reviewed_at": "2026-12-22",
+      "date": "2026-12-21",
+      "date_precision": "day",
+      "norma": "Decreto 1497/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/el-gobierno-reorganiza-los-organismos-de-control-sanitario-y-amplia-las-competencias-de-la",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-fe359472c30f",
+      "titulo": "Producir y vender alimentos sin un control estatal de tamaño o color",
+      "categoria": "Alimentos",
+      "icono": "basket",
+      "intereses": [
+        "producir"
+      ],
+      "resumen": "El SENASA deja de usar el tamaño, el color o la forma para frenar un alimento que ya cumple las reglas sanitarias.",
+      "beneficio": "Un producto apto en sanidad e inocuidad no queda trabado por un atributo comercial.",
+      "antes": "El control del SENASA podía incluir atributos de calidad comercial, como tamaño, calibre, forma, color o grado de selección.",
+      "ahora": "El Decreto 1497/2026 se publicó el 21 de diciembre de 2026 y rige desde esa fecha. El control público del SENASA se limita a la sanidad, la inocuidad y la calidad higiénico-sanitaria. El tamaño, el calibre, la forma, el color y el grado de selección no pueden usarse para restringir la producción, el tránsito, la venta, la importación o la exportación de un producto que cumple esas exigencias. El SENASA igual puede evaluarlos si el interesado lo pide, o si lo exige un acuerdo comercial o el país de destino. La vigilancia de mercado de cosméticos y productos de higiene sigue a cargo de la ANMAT durante 180 días corridos desde la publicación.",
+      "personas": "Quienes producen, comercializan, importan o exportan alimentos y productos agroalimentarios.",
+      "source_title": "El Gobierno reorganiza los organismos de control sanitario y amplía las competencias de la ANMAT"
     }
   ]
 }

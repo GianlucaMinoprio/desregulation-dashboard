@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-20",
+  "retrieved_at": "2026-12-22",
   "coverage_start": "2023-12-10",
   "coverage": "partial",
   "coverage_note": "Este archivo reúne publicaciones desde diciembre de 2023. Un documento puede incluir varias medidas y una medida puede aparecer en más de una publicación. El inventario individual de las 881 normas está en construcción.",
@@ -8,9 +8,20 @@
     "https://www.argentina.gob.ar/desregulacion/desregulacion-en-numeros"
   ],
   "news_pages_indexed": 16,
-  "news_count": 243,
+  "news_count": 244,
   "report_count": 17,
   "entries": [
+    {
+      "id": "comunicado-fe359472c30f",
+      "kind": "comunicado",
+      "date": "2026-12-21",
+      "date_precision": "day",
+      "title": "El Gobierno reorganiza los organismos de control sanitario y amplía las competencias de la ANMAT",
+      "description": "El organismo concentrará también la evaluación de tecnologías sanitarias, mientras que el SENASA limitará sus controles a cuestiones sanitarias y de inocuidad, sin exigir estándares de calidad...",
+      "url": "https://www.argentina.gob.ar/noticias/el-gobierno-reorganiza-los-organismos-de-control-sanitario-y-amplia-las-competencias-de-la",
+      "source": "Ministerio de Desregulación y Transformación del Estado",
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias"
+    },
     {
       "id": "comunicado-c285331d3e59",
       "kind": "comunicado",
@@ -613,7 +624,7 @@
       "description": "Se igualan las condiciones al régimen de courier, facilitando las compras para uso personal",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-simplifica-la-importacion-por-correo-argentino",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=1"
     },
     {
       "id": "comunicado-3df91c66c838",
@@ -800,7 +811,7 @@
       "description": "Se abre de manera permanente el Registro Nacional de Talleres y se eliminan barreras para ampliar la oferta de servicios de revisión técnica en todo el país.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-desregula-el-sistema-de-revision-tecnica-obligatoria",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=1"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=2"
     },
     {
       "id": "comunicado-7c297da4f3cd",
@@ -1009,7 +1020,7 @@
       "description": "La medida busca aumentar la competencia, bajar costos y mejorar la operatividad de las campañas oficiales.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-habilita-productores-elegir-veterinario-para-campanas-de-vacunacion-contra",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=2"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=3"
     },
     {
       "id": "comunicado-387c5044952b",
@@ -1218,7 +1229,7 @@
       "description": "La medida aprueba un nuevo reglamento con el objetivo de destrabar el ingreso de nuevos prestadores y garantizar la competencia.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-refuerza-la-libertad-de-los-servicios-de-rampa-en-los-aeropuertos",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=3"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=4"
     },
     {
       "id": "comunicado-b5c821627458",
@@ -1405,7 +1416,7 @@
       "description": "El Gobierno nacional simplificó el trámite para habilitar fábricas e importadores de productos cosméticos, de higiene personal, odontológicos, domisanitarios y artículos higiénicos descartables....",
       "url": "https://www.argentina.gob.ar/noticias/mas-facilidades-para-la-produccion-e-importacion-de-cosmeticos-perfumes-y-productos-de",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=4"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=5"
     },
     {
       "id": "comunicado-3577bd75ffec",
@@ -1592,7 +1603,7 @@
       "description": "La medida busca agilizar trámites, eliminar requisitos innecesarios y avanzar hacia un mercado de capitales más dinámico y accesible.",
       "url": "https://www.argentina.gob.ar/noticias/la-comision-nacional-de-valores-simplifica-la-normativa-para-fideicomisos-financieros",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=5"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=6"
     },
     {
       "id": "comunicado-b99d63522ca6",
@@ -1790,7 +1801,7 @@
       "description": "Se aprobó el procedimiento para autorizar el ingreso y egreso de residuos no peligrosos valorizados",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-reglamenta-la-importacion-transito-y-exportacion-de-residuos-valorizados",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=6"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=7"
     },
     {
       "id": "comunicado-373aacd8a620",
@@ -1944,7 +1955,7 @@
       "description": "La nueva normativa busca mayor transparencia, agilidad y estándares internacionales.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-actualiza-el-sistema-de-control-de-productos-fitosanitarios",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=7"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=8"
     },
     {
       "id": "comunicado-baf290da6226",
@@ -2153,7 +2164,7 @@
       "description": "Se actualizan los tiempos de vuelo, descanso y vacaciones del personal aeronáutico.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-desregula-el-regimen-laboral-aeronautico",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=8"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=9"
     },
     {
       "id": "informe-2025-06",
@@ -2340,7 +2351,7 @@
       "description": "La nueva normativa elimina controles obsoletos, simplificando procesos y mejorando la competitividad.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-continua-eliminando-trabas-la-comercializacion-de-hortalizas",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=9"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=10"
     },
     {
       "id": "comunicado-1aadd0922eff",
@@ -2516,7 +2527,7 @@
       "description": "La medida impacta en la competitividad del sector y beneficia tanto a empresas como a usuarios de transporte aéreo.",
       "url": "https://www.argentina.gob.ar/noticias/nueva-empresa-se-suma-prestar-servicios-aeroportuarios-y-de-rampa",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=10"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=11"
     },
     {
       "id": "comunicado-1fe1b691c4be",
@@ -2681,7 +2692,7 @@
       "description": "Además, el número de Unidades Organizativas de la Alta Dirección Pública se achicó un 15%.",
       "url": "https://www.argentina.gob.ar/noticias/el-gobierno-redujo-en-un-35-la-cantidad-de-cargos-superiores-del-estado",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=11"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=12"
     },
     {
       "id": "comunicado-7b01cf671109",
@@ -2868,7 +2879,7 @@
       "description": "El objetivo es eliminar monopolios y habilitar acuerdos particulares, estableciendo reglas de transparencia.",
       "url": "https://www.argentina.gob.ar/noticias/se-desregula-la-actividad-cultural-para-que-el-dinero-lo-cobren-los-artistas-y-no",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=12"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=13"
     },
     {
       "id": "comunicado-356a9cedfe1f",
@@ -3033,7 +3044,7 @@
       "description": "La liberalización del servicio de handling aeroportuario busca aumentar su eficiencia.",
       "url": "https://www.argentina.gob.ar/noticias/se-habilito-la-primera-nueva-empresa-para-la-prestacion-de-servicios-de-rampa-en",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=13"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=14"
     },
     {
       "id": "comunicado-61e169066001",
@@ -3231,7 +3242,7 @@
       "description": "Buscan que los operadores dediquen sus esfuerzos en actividades más productivas, aliviando la carga administrativa y reduciendo costos.",
       "url": "https://www.argentina.gob.ar/noticias/una-nueva-medida-simplifica-y-agiliza-el-reporte-de-precios-bovinos-para-frigorificos",
       "source": "Ministerio de Desregulación y Transformación del Estado",
-      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=14"
+      "index_url": "https://www.argentina.gob.ar/desregulacion/noticias?page=15"
     },
     {
       "id": "comunicado-707e43b6d236",
