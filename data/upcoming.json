@@ -1,16 +1,16 @@
 {
-  "reviewed_at": "2026-12-20",
+  "reviewed_at": "2026-12-23",
   "entries": [
     {
       "id": "hojarasca",
       "category": "Leyes y trámites",
       "title": "Ley Hojarasca: revisar legislación obsoleta",
-      "status": "Aprobada por el Senado",
+      "status": "Sancionada, sin publicación",
       "status_kind": "legislativo",
-      "reference": "CD-1/26 · Orden del Día 135/26",
-      "description": "Propone derogar legislación considerada obsoleta. Diputados dio media sanción el 20 de mayo. El 18 de diciembre de 2026 el Senado registró la sanción como aprobada.",
-      "next_step": "Al 20 de diciembre de 2026, el expediente muestra sanción «aprobó», la orden del día 135/26 en estado aprobada y la nota LEY. No aparece publicada en el Boletín Oficial. Las derogaciones no rigen hasta la promulgación y esa publicación.",
-      "support": "Leé el expediente oficial. No hace falta pedir el tratamiento: el Senado ya lo registró como aprobado. Las normas que el proyecto derogaría siguen vigentes mientras la ley no esté promulgada y publicada.",
+      "reference": "CD-1/26 · Ley 27845 · Orden del Día 135/26",
+      "description": "Propone derogar legislación considerada obsoleta. Diputados dio media sanción el 20 de mayo. El 18 de diciembre de 2026 el Senado registró la sanción como aprobada. El 23 de diciembre el mismo expediente le asigna el número 27845.",
+      "next_step": "Al 23 de diciembre de 2026 el expediente muestra sanción de ley del 18 de diciembre, número 27845, y la orden del día 135/26 en estado aprobada. No menciona la promulgación. No aparece en el Boletín Oficial del 18 al 23 de diciembre ni en InfoLeg. Las derogaciones no se tratan como vigentes.",
+      "support": "Leé el expediente oficial. No hace falta pedir el tratamiento: el Senado ya lo registró como ley 27845. Las normas que el proyecto derogaría siguen vigentes mientras esa ley no esté publicada en el Boletín Oficial.",
       "source_url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1.26/CD/PL",
       "source_label": "Ver expediente y texto",
       "action_url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1.26/CD/PL",
@@ -30,7 +30,7 @@
       "source_label": "Leer la convocatoria",
       "action_url": "https://www.argentina.gob.ar/formularios/consulta-publica-modificacion-de-la-rg-igj-152024",
       "action_label": "Abrir formulario",
-      "deadline": "2026-12-30",
+      "deadline": "2027-01-31",
       "deadline_source_url": "https://www.argentina.gob.ar/justicia/igj",
       "latest_update": {
         "date": "2026-11-04",
