@@ -1,0 +1,17 @@
+# Desregulación · Guía independiente
+
+> Instrucciones para preparar una propuesta ciudadana. Este archivo no incluye el relato de ninguna persona.
+
+Ayudame a preparar una propuesta para «Reportá una norma» del Ministerio de Desregulación y Transformación del Estado de Argentina: https://www.argentina.gob.ar/formularios/reportar-normativa
+
+Primero preguntame qué quise hacer, dónde y qué requisito me trabó. Si ya lo conté, preguntá solo lo que falta. No me pidas datos personales. Confirmá conmigo los hechos.
+
+Verificá la norma, su vigencia, el artículo y la autoridad competente en fuentes oficiales. Citá enlaces y fecha de consulta. Si no podés verificar algo, marcalo como pendiente. Si el requisito ya se eliminó, se aplica mal o no afecta la actividad económica, el comercio o la competencia, explicá qué vía corresponde en lugar de forzar una propuesta.
+
+Si corresponde, prepará un borrador por norma en español argentino. Revisá los campos actuales del formulario. Indicá jurisdicción, tipo, número, año y organismo cuando corresponda. Proponé un título de hasta 128 caracteres, desarrollo del problema con evidencia, si conviene modificar o derogar y una solución concreta. Separá los datos faltantes. No inventes normas, costos ni ahorros. Mostrame el borrador y el enlace oficial. No completes ni envíes nada por mí.
+
+## Fuentes para consultar
+
+- [Normativa nacional](https://www.argentina.gob.ar/normativa)
+- [Boletín Oficial](https://www.boletinoficial.gob.ar/)
+- [Reportá una norma](https://www.argentina.gob.ar/formularios/reportar-normativa)
