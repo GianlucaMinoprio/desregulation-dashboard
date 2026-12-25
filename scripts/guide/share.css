@@ -1,0 +1,69 @@
+html:has(#friend-dialog[open]) { overflow:hidden }
+#friend-dialog {
+  --pad:clamp(14px,4vw,20px);
+  box-sizing:border-box; width:min(calc(100% - 20px),378px); max-width:none;
+  max-height:calc(100dvh - 24px); margin:auto; padding:0 var(--pad) 12px;
+  overflow:auto; overscroll-behavior:contain; scroll-padding-block:72px 16px;
+  border:0; border-radius:26px; background:var(--paper,#fbfaf6); color:var(--ink,#102846);
+  box-shadow:0 2px 8px #10284614,0 22px 80px #10284633;
+  font:500 16px/1.38 Instrument,Arial,sans-serif; letter-spacing:-.018em;
+}
+#friend-dialog::backdrop { background:#10284666 }
+#friend-dialog * { box-sizing:border-box }
+#friend-dialog [hidden] { display:none!important }
+#friend-dialog :is(button,a,input,textarea) {
+  color:inherit; font:inherit; letter-spacing:inherit; touch-action:manipulation;
+  text-decoration:none; min-height:44px; min-width:44px;
+}
+#friend-dialog :focus-visible { outline:3px solid #11579c; outline-offset:2px }
+#friend-dialog button,#friend-dialog .friend-primary {
+  display:flex; align-items:center; justify-content:center; gap:7px;
+  padding:8px 4px; cursor:pointer; border:0; border-radius:24px;
+  font-weight:600; font-size:15px; line-height:1.25; background:transparent;
+}
+#friend-dialog svg { flex:none; width:20px; height:20px }
+#friend-dialog .friend-head {
+  display:flex; align-items:center; gap:4px; position:sticky; top:0; z-index:1;
+  padding:9px 0; margin-inline:-8px; background:var(--paper,#fbfaf6);
+}
+#friend-heading { flex:1; margin:0 0 0 8px; font:650 20px/1.16 Instrument,Arial,sans-serif; letter-spacing:-.035em; text-wrap:balance }
+#friend-back:not([hidden]) + #friend-heading { margin:0; text-align:center }
+#friend-dialog #friend-link,#friend-dialog #friend-result {
+  display:block; background:white; border-radius:15px; overflow:hidden;
+  box-shadow:0 0 0 1px #00000012,0 2px 5px #10284609;
+}
+#friend-preview { display:block; width:100%; height:auto }
+#friend-title { display:block; padding:11px 15px 0; font-size:17px; line-height:1.22; font-weight:650; text-wrap:balance }
+#friend-domain { display:block; padding:6px 15px 11px; color:#52627a; font-size:14px }
+#friend-dialog label { display:block; margin:16px 0 6px; font-weight:600; font-size:15px }
+#friend-dialog :is(textarea,input) {
+  display:block; width:100%; padding:10px 13px; border:1px solid #8593a4;
+  border-radius:14px; background:white; resize:vertical; max-height:13em;
+}
+#friend-dialog p { color:#52627a; font-size:14px; margin:0 }
+#friend-dialog #friend-note { margin:5px 0 14px }
+#friend-dialog .friend-primary { width:100%; min-height:48px; background:var(--gold,#ffd065); font-size:16px }
+#friend-dialog .friend-actions { display:flex; gap:6px; padding:6px 0 }
+#friend-dialog .friend-actions button { flex:1 }
+#friend-status:not(:empty),#friend-manual { margin-bottom:12px }
+#friend-status.friend-quiet { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden }
+#friend-dialog #friend-story { width:100%; padding:14px 0 6px; border-radius:0; border-top:1px solid #10284629 }
+#friend-story svg:last-child { margin-left:auto }
+#friend-result { width:min(100%,calc((100dvh - 186px) * .5625)); min-width:158px; height:auto; margin:0 auto 16px }
+#friend-dialog #friend-download { margin-bottom:6px }
+#friend-dialog :is(button,.friend-primary):active { scale:.96 }
+@media(hover:hover) and (pointer:fine) {
+  #friend-dialog button:not(.friend-primary):hover { background:#1028460a }
+  #friend-dialog .friend-primary:hover { background:#fac14f }
+  #friend-link:hover strong { text-decoration:underline; text-underline-offset:3px }
+}
+@media(max-height:640px) {
+  #friend-dialog .friend-head { padding-block:4px }
+  #friend-dialog label { margin-block:9px 4px }
+  #friend-dialog #friend-note { margin-block:4px 8px }
+}
+@media(max-width:360px) {
+  #friend-dialog .friend-actions button { font-size:14px; gap:4px; padding-inline:0 }
+  #friend-dialog .friend-actions svg { width:17px }
+  #friend-heading { font-size:18px }
+}
