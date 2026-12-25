@@ -18,6 +18,8 @@ Open [the local dashboard](http://127.0.0.1:8766/). The website has no runtime l
 
 For editorial changes to guide stories, update the reviewed selection in `scripts/guide/guide.tmpl` with stable IDs from `data/citizen.json`. Run `uv run scripts/guide/build.py` with Chromium and `rsvg-convert` installed, then rebuild the portable dashboard. This regenerates the guide, the story pages and their cards, the invitation with `scripts/guide/chat.jpg`, `llms.txt` and the icons. Review the generated paths before publishing. Verify the blank invitation, clipboard fallback, exported artwork, monthly figures and legacy links on both desktop and mobile.
 
+`scripts/guide/discovery.json` maps stable story IDs to topics, related reading and public messages. Search runs in the browser (`search.js`). A shared link points to the public story, never to search terms or a visitor’s draft. `/cambios/` lists the stories without JavaScript. Edit the illustrations in `art.js` or the selected JPEGs in `approved/`, not the generated cards. After rebuilding, run `uv run scripts/guide/test_guide.py` to check search, history, sharing, accessibility fallbacks and card metadata.
+
 ## Full dashboard features
 
 - A shorter homepage with the navy-and-gold crest, centered mobile introductions and primary actions, and a compact strip of articles reached, norms reached, and deregulation measures—in that order.

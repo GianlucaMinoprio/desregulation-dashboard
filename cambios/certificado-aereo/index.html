@@ -9,15 +9,276 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="Operar vuelos sin renovar el certificado cada dos años · Aviación">
+<meta property="og:image:alt" content="Un certificado con un símbolo de infinito delante de un avión que despega.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Operar vuelos sin renovar el certificado cada dos años">
 <meta name="twitter:description" content="El certificado de explotador de servicios aéreos deja de vencer a los dos años y sigue vigente mientras la empresa cumpla las condiciones exigidas.">
 <meta name="twitter:image" content="https://desregulacion.com/cambios/certificado-aereo/portada.jpg">
-<meta name="twitter:image:alt" content="Operar vuelos sin renovar el certificado cada dos años">
+<meta name="twitter:image:alt" content="Un certificado con un símbolo de infinito delante de un avión que despega.">
 <meta name="description" content="El certificado de explotador de servicios aéreos deja de vencer a los dos años y sigue vigente mientras la empresa cumpla las condiciones exigidas.">
-<style> @font-face{font-family:Instrument;src:url(../../instrument.woff2) format('woff2');font-weight:400 700;font-display:swap}*{box-sizing:border-box}body{margin:0;background:#fbfaf6;color:#102846;font:500 17px/1.5 Instrument,Arial,sans-serif;letter-spacing:-.015em}a{color:inherit;text-underline-offset:4px}header,main,footer{width:min(100% - 40px,680px);margin:auto}header{padding:24px 0 36px}header a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:26px 'Times New Roman',serif;letter-spacing:-.04em}svg{width:30px}p,h1,h2{margin:0;text-wrap:pretty}h1{font:400 clamp(41px,6vw,65px)/1.02 'Times New Roman',serif;letter-spacing:-.05em;text-wrap:balance;margin:12px 0 18px}small,footer,.ref{font-size:14px;color:#52627a}.intro{font-size:20px;margin-bottom:26px}section{border-top:1px solid #10284628;padding:16px 0}h2{font-size:16px;margin:0 0 6px}.ref a{display:block;margin:6px 0}button,.start{display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:11px 21px;font:600 16px Instrument,sans-serif;letter-spacing:-.02em;border:0;border-radius:30px;background:#facc64;color:inherit;text-decoration:none;cursor:pointer}.start{background:none;text-decoration:underline}nav{display:flex;flex-wrap:wrap;margin-top:26px;gap:10px}footer{text-align:center;padding:52px 0 30px}footer a{color:#102846;font-weight:700;text-decoration:none}:focus-visible{outline:3px solid #11579c;outline-offset:4px}input{width:100%;font-size:16px;padding:8px}#note{font-size:14px}</style><link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48">
+<style>html:has(#friend-dialog[open]) { overflow:hidden }
+#friend-dialog {
+  --pad:clamp(14px,4vw,20px);
+  box-sizing:border-box; width:min(calc(100% - 20px),378px); max-width:none;
+  max-height:calc(100dvh - 24px); margin:auto; padding:0 var(--pad) 12px;
+  overflow:auto; overscroll-behavior:contain; scroll-padding-block:72px 16px;
+  border:0; border-radius:26px; background:var(--paper,#fbfaf6); color:var(--ink,#102846);
+  box-shadow:0 2px 8px #10284614,0 22px 80px #10284633;
+  font:500 16px/1.38 Instrument,Arial,sans-serif; letter-spacing:-.018em;
+}
+#friend-dialog::backdrop { background:#10284666 }
+#friend-dialog * { box-sizing:border-box }
+#friend-dialog [hidden] { display:none!important }
+#friend-dialog :is(button,a,input,textarea) {
+  color:inherit; font:inherit; letter-spacing:inherit; touch-action:manipulation;
+  text-decoration:none; min-height:44px; min-width:44px;
+}
+#friend-dialog :focus-visible { outline:3px solid #11579c; outline-offset:2px }
+#friend-dialog button,#friend-dialog .friend-primary {
+  display:flex; align-items:center; justify-content:center; gap:7px;
+  padding:8px 4px; cursor:pointer; border:0; border-radius:24px;
+  font-weight:600; font-size:15px; line-height:1.25; background:transparent;
+}
+#friend-dialog svg { flex:none; width:20px; height:20px }
+#friend-dialog .friend-head {
+  display:flex; align-items:center; gap:4px; position:sticky; top:0; z-index:1;
+  padding:9px 0; margin-inline:-8px; background:var(--paper,#fbfaf6);
+}
+#friend-heading { flex:1; margin:0 0 0 8px; font:650 20px/1.16 Instrument,Arial,sans-serif; letter-spacing:-.035em; text-wrap:balance }
+#friend-back:not([hidden]) + #friend-heading { margin:0; text-align:center }
+#friend-dialog #friend-link,#friend-dialog #friend-result {
+  display:block; background:white; border-radius:15px; overflow:hidden;
+  box-shadow:0 0 0 1px #00000012,0 2px 5px #10284609;
+}
+#friend-preview { display:block; width:100%; height:auto }
+#friend-title { display:block; padding:11px 15px 0; font-size:17px; line-height:1.22; font-weight:650; text-wrap:balance }
+#friend-domain { display:block; padding:6px 15px 11px; color:#52627a; font-size:14px }
+#friend-dialog label { display:block; margin:16px 0 6px; font-weight:600; font-size:15px }
+#friend-dialog :is(textarea,input) {
+  display:block; width:100%; padding:10px 13px; border:1px solid #8593a4;
+  border-radius:14px; background:white; resize:vertical; max-height:13em;
+}
+#friend-dialog p { color:#52627a; font-size:14px; margin:0 }
+#friend-dialog #friend-note { margin:5px 0 14px }
+#friend-dialog .friend-primary { width:100%; min-height:48px; background:var(--gold,#ffd065); font-size:16px }
+#friend-dialog .friend-actions { display:flex; gap:6px; padding:6px 0 }
+#friend-dialog .friend-actions button { flex:1 }
+#friend-status:not(:empty),#friend-manual { margin-bottom:12px }
+#friend-status.friend-quiet { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden }
+#friend-dialog #friend-story { width:100%; padding:14px 0 6px; border-radius:0; border-top:1px solid #10284629 }
+#friend-story svg:last-child { margin-left:auto }
+#friend-result { width:min(100%,calc((100dvh - 186px) * .5625)); min-width:158px; height:auto; margin:0 auto 16px }
+#friend-dialog #friend-download { margin-bottom:6px }
+#friend-dialog :is(button,.friend-primary):active { scale:.96 }
+@media(hover:hover) and (pointer:fine) {
+  #friend-dialog button:not(.friend-primary):hover { background:#1028460a }
+  #friend-dialog .friend-primary:hover { background:#fac14f }
+  #friend-link:hover strong { text-decoration:underline; text-underline-offset:3px }
+}
+@media(max-height:640px) {
+  #friend-dialog .friend-head { padding-block:4px }
+  #friend-dialog label { margin-block:9px 4px }
+  #friend-dialog #friend-note { margin-block:4px 8px }
+}
+@media(max-width:360px) {
+  #friend-dialog .friend-actions button { font-size:14px; gap:4px; padding-inline:0 }
+  #friend-dialog .friend-actions svg { width:17px }
+  #friend-heading { font-size:18px }
+}
+</style><style> @font-face{font-family:Instrument;src:url(../../instrument.woff2) format('woff2');font-weight:400 700;font-display:swap}*{box-sizing:border-box}body{margin:0;background:#fbfaf6;color:#102846;font:500 17px/1.5 Instrument,Arial,sans-serif;letter-spacing:-.015em}a{color:inherit;text-underline-offset:4px}header,main,footer{width:min(100% - 40px,680px);margin:auto}header{padding:24px 0 36px}header a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:26px 'Times New Roman',serif;letter-spacing:-.04em}svg{width:30px}p,h1,h2{margin:0;text-wrap:pretty}h1{font:400 clamp(41px,6vw,65px)/1.02 'Times New Roman',serif;letter-spacing:-.05em;text-wrap:balance;margin:12px 0 18px}small,footer,.ref{font-size:14px;color:#52627a}.intro{font-size:20px;margin-bottom:26px}section{border-top:1px solid #10284628;padding:16px 0}h2{font-size:16px;margin:0 0 6px}.ref a{display:block;margin:6px 0}#share[hidden]{display:none}#share,.start{display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:11px 21px;font:600 16px Instrument,sans-serif;letter-spacing:-.02em;border:0;border-radius:30px;background:#facc64;color:inherit;text-decoration:none;cursor:pointer}.start{background:none;text-decoration:underline}nav{display:flex;flex-wrap:wrap;margin-top:26px;gap:10px}footer{text-align:center;padding:52px 0 30px}footer a{color:#102846;font-weight:700;text-decoration:none}:focus-visible{outline:3px solid #11579c;outline-offset:4px}header a,footer a,.ref a,.related a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}.ref a,.related a{display:flex;margin:0;padding:6px 0}.related{margin-top:28px}h1{overflow-wrap:anywhere}button,a{touch-action:manipulation}input{width:100%;font-size:16px;padding:8px}#note{font-size:14px}</style><link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png" sizes="180x180">
 <link rel="manifest" href="../../site.webmanifest"></head><body>
-<header><a href="../../"><svg aria-hidden="true" viewBox="0 0 64 64" id="sun"><polygon fill="#e9a921" points="32,1 33.696840498860674,19.111216802140465 38.2116570824605,8.81778016906236 36.97488462074617,19.989566077353274 47.5,5.153212482682399 39.91389857711337,21.68640657621394 48.970562748477136,15.029437251522857 42.31359342378606,24.08610142288663 58.846787517317594,16.499999999999996 44.010433922646726,27.025115379253833 55.18221983093764,25.788342917539502 44.88878319785954,30.303159501139326 63,31.999999999999996 44.88878319785954,33.696840498860674 55.18221983093764,38.2116570824605 44.010433922646726,36.97488462074617 58.8467875173176,47.49999999999999 42.31359342378606,39.91389857711337 48.97056274847714,48.970562748477136 39.91389857711337,42.31359342378606 47.5,58.8467875173176 36.97488462074617,44.010433922646726 38.211657082460505,55.18221983093764 33.696840498860674,44.88878319785954 32.00000000000001,63 30.303159501139326,44.88878319785954 25.788342917539502,55.18221983093764 27.025115379253833,44.010433922646726 16.500000000000007,58.84678751731761 24.08610142288663,42.31359342378606 15.029437251522868,48.97056274847715 21.686406576213948,39.91389857711337 5.1532124826824095,47.500000000000014 19.98956607735327,36.97488462074617 8.81778016906236,38.2116570824605 19.111216802140465,33.696840498860674 1,32.00000000000001 19.11121680214046,30.303159501139334 8.81778016906236,25.788342917539513 19.98956607735327,27.02511537925384 5.153212482682402,16.499999999999996 21.686406576213933,24.086101422886642 15.029437251522857,15.029437251522864 24.086101422886628,21.686406576213948 16.499999999999986,5.1532124826824095 27.025115379253837,19.98956607735327 25.78834291753948,8.817780169062367 30.303159501139326,19.111216802140465"></polygon></svg>Desregulación</a></header><main><small>Aviación · Publicación: Noviembre de 2026</small><h1>Operar vuelos sin renovar el certificado cada dos años</h1><p class="intro">Evita repetir el trámite de renovación, sin sacar los controles de seguridad.</p><section><h2>Antes</h2><p>El certificado duraba dos años y había que renovarlo.</p></section><section><h2>Qué cambió</h2><p>La Resolución 903/2026, publicada el 24 de noviembre de 2026, elimina ese vencimiento. La certificación continúa mientras se mantengan las condiciones técnicas, operativas y organizativas. La ANAC sigue haciendo inspecciones, auditorías y fiscalizaciones.</p></section><section><h2>A quién le sirve</h2><p>Empresas que operan o quieren operar servicios aéreos.</p></section><div class="ref"><a href="https://www.argentina.gob.ar/noticias/menos-burocracia-y-mas-competencia-la-desregulacion-aeronautica-impulsa-el-crecimiento-de">Resolución ANAC 903/2026 ↗</a></div><nav><button id="share">Compartir este cambio</button><a class="start" href="../../">Ver otros cambios</a></nav><p id="note" role="status"></p><input id="copy" readonly hidden aria-label="Enlace para copiar"></main><footer>Guía independiente hecha por <a href="https://x.com/gminoprio" rel="noopener noreferrer" target="_blank">G. Minoprio</a></footer><script>const btn=document.getElementById('share'),note=document.getElementById('note'),box=document.getElementById('copy');if(!navigator.share)btn.textContent='Copiar enlace';btn.onclick=async()=>{const url=new URL('./',location.href).href;try{if(navigator.share)await navigator.share({title:document.querySelector('h1').textContent,url});else{await navigator.clipboard.writeText(url);note.textContent='Enlace copiado.'}}catch(e){if(e.name==='AbortError')return;box.hidden=false;box.value=url;box.select();note.textContent='Copiá el enlace seleccionado.'}}</script></body></html>
+<header><a href="../../"><svg aria-hidden="true" viewBox="0 0 64 64" id="sun"><polygon fill="#e9a921" points="32,1 33.696840498860674,19.111216802140465 38.2116570824605,8.81778016906236 36.97488462074617,19.989566077353274 47.5,5.153212482682399 39.91389857711337,21.68640657621394 48.970562748477136,15.029437251522857 42.31359342378606,24.08610142288663 58.846787517317594,16.499999999999996 44.010433922646726,27.025115379253833 55.18221983093764,25.788342917539502 44.88878319785954,30.303159501139326 63,31.999999999999996 44.88878319785954,33.696840498860674 55.18221983093764,38.2116570824605 44.010433922646726,36.97488462074617 58.8467875173176,47.49999999999999 42.31359342378606,39.91389857711337 48.97056274847714,48.970562748477136 39.91389857711337,42.31359342378606 47.5,58.8467875173176 36.97488462074617,44.010433922646726 38.211657082460505,55.18221983093764 33.696840498860674,44.88878319785954 32.00000000000001,63 30.303159501139326,44.88878319785954 25.788342917539502,55.18221983093764 27.025115379253833,44.010433922646726 16.500000000000007,58.84678751731761 24.08610142288663,42.31359342378606 15.029437251522868,48.97056274847715 21.686406576213948,39.91389857711337 5.1532124826824095,47.500000000000014 19.98956607735327,36.97488462074617 8.81778016906236,38.2116570824605 19.111216802140465,33.696840498860674 1,32.00000000000001 19.11121680214046,30.303159501139334 8.81778016906236,25.788342917539513 19.98956607735327,27.02511537925384 5.153212482682402,16.499999999999996 21.686406576213933,24.086101422886642 15.029437251522857,15.029437251522864 24.086101422886628,21.686406576213948 16.499999999999986,5.1532124826824095 27.025115379253837,19.98956607735327 25.78834291753948,8.817780169062367 30.303159501139326,19.111216802140465"></polygon></svg>Desregulación</a></header><main><small>Aviación · Publicación: Noviembre de 2026</small><h1>Operar vuelos sin renovar el certificado cada dos años</h1><p class="intro">Evita repetir el trámite de renovación, sin sacar los controles de seguridad.</p><section><h2>Antes</h2><p>El certificado duraba dos años y había que renovarlo.</p></section><section><h2>Qué cambió</h2><p>La Resolución 903/2026, publicada el 24 de noviembre de 2026, elimina ese vencimiento. La certificación continúa mientras se mantengan las condiciones técnicas, operativas y organizativas. La ANAC sigue haciendo inspecciones, auditorías y fiscalizaciones.</p></section><section><h2>A quién le sirve</h2><p>Empresas que operan o quieren operar servicios aéreos.</p></section><div class="ref"><a href="https://www.argentina.gob.ar/noticias/menos-burocracia-y-mas-competencia-la-desregulacion-aeronautica-impulsa-el-crecimiento-de">Resolución ANAC 903/2026 ↗</a><p>Revisión editorial: 20/12/2026</p></div><nav><button hidden id="share">Compartir este cambio</button><a class="start" href="../">Ver otros cambios</a></nav><section class="related"><h2>También te puede servir</h2><a href="../micros/">Más libertad para ofrecer viajes en micro</a><a href="../permiso-de-viaje/">Permiso de viaje y pasaporte en una sola visita</a></section></main><footer>Guía independiente hecha por <a href="https://x.com/gminoprio" rel="noopener noreferrer" target="_blank">G. Minoprio</a></footer><script>function openStoryShare({url, title, description, image, alt}) {
+  const trigger = document.activeElement;
+  const dialog = document.createElement('dialog');
+  dialog.id = 'friend-dialog';
+  dialog.setAttribute('aria-labelledby', 'friend-heading');
+  const get = id => dialog.querySelector('#friend-' + id);
+  const icon = path => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`;
+  // Static template and icon paths only. Story data goes through DOM properties below.
+  dialog.innerHTML = `
+    <div class="friend-head">
+      <button id="friend-back" type="button" aria-label="Volver al mensaje" hidden>${icon('M20 12H4m7-7-7 7 7 7')}</button>
+      <h2 id="friend-heading">¿A quién le puede servir?</h2>
+      <button id="friend-close" type="button" aria-label="Cerrar" autofocus>${icon('M6 6l12 12M6 18 18 6')}</button>
+    </div>
+    <div id="friend-main">
+      <a id="friend-link" target="_blank" rel="noopener noreferrer">
+        <img id="friend-preview" width="1200" height="630" alt="">
+        <strong id="friend-title"></strong><span id="friend-domain"></span>
+      </a>
+      <label for="friend-message">Tu mensaje</label>
+      <textarea id="friend-message" rows="4" autocomplete="off" aria-describedby="friend-note"></textarea>
+      <p id="friend-note">El enlace se agrega al final.</p>
+      <button type="button" class="friend-primary" id="friend-whatsapp">Abrir WhatsApp ${icon('M6 18 18 6M7 6h11v11')}</button>
+      <div class="friend-actions">
+        <button type="button" id="friend-copy">${icon('M10 14a4.5 4.5 0 0 0 6.4 0l4-4a4.5 4.5 0 0 0-6.4-6.4L12 5.5M14 10a4.5 4.5 0 0 0-6.4 0l-4 4a4.5 4.5 0 0 0 6.4 6.4l2-1.9')}<span>Copiar enlace</span></button>
+        <button type="button" id="friend-native">${icon('M12 15V3m-5 5 5-5 5 5M6 11H4v10h16V11h-2')}Más opciones</button>
+      </div>
+      <p id="friend-status" role="status"></p>
+      <input id="friend-manual" aria-label="Enlace para copiar" readonly hidden>
+      <button type="button" id="friend-story">${icon('M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2ZM10 18h4')}Ver historia para Instagram ${icon('M9 6l6 6-6 6')}</button>
+    </div>
+    <div id="friend-portrait" hidden>
+      <p id="friend-progress" role="status"></p>
+      <img id="friend-result" width="1080" height="1920" hidden alt="">
+      <a id="friend-download" class="friend-primary" hidden>${icon('M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5')}Descargar historia</a>
+    </div>`;
+  const cover = get('preview'), message = get('message'), status = get('status');
+  const domain = new URL(url).hostname;
+  cover.alt = alt;
+  cover.src = image;
+  get('link').href = url;
+  get('title').textContent = title;
+  get('domain').textContent = domain;
+  message.value = description;
+  get('whatsapp').onclick = () => {
+    const text = [message.value.trim(), url].filter(Boolean).join('\n\n');
+    window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+  };
+  get('native').hidden = typeof navigator.share !== 'function';
+  get('native').onclick = async () => {
+    try {
+      await navigator.share({title, text: message.value.trim(), url});
+    } catch (error) {
+      if (error.name !== 'AbortError') status.textContent = 'No se pudo compartir. Probá copiar el enlace.';
+    }
+  };
+  let timer, portraitURL;
+  get('copy').onclick = async () => {
+    const field = get('manual'), label = get('copy').querySelector('span');
+    clearTimeout(timer);
+    try {
+      await navigator.clipboard.writeText(url);
+      field.hidden = true;
+      status.textContent = label.textContent = 'Enlace copiado';
+      status.className = 'friend-quiet';
+      timer = setTimeout(() => {
+        label.textContent = 'Copiar enlace';
+        status.textContent = '';
+        status.className = '';
+      }, 1800);
+    } catch {
+      label.textContent = 'Copiar enlace';
+      status.className = '';
+      status.textContent = 'Copiá el enlace seleccionado:';
+      field.value = url;
+      field.hidden = false;
+      field.focus();
+      field.select();
+    }
+  };
+
+  // Only the reviewed public fields enter the image, never the editable message.
+  async function renderPortrait() {
+    await Promise.all([cover.decode(), document.fonts.ready]);
+    const canvas = document.createElement('canvas');
+    canvas.width = 1080;
+    canvas.height = 1920;
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#fbfaf6';
+    ctx.fillRect(0, 0, 1080, 1920);
+    ctx.drawImage(cover, 0, 205, 1080, 567);
+    ctx.textAlign = 'center';
+    function block(text, size, weight, leading, height) {
+      const words = text.trim().split(/\s+/);
+      for (; size >= 28; size -= 2) {
+        ctx.font = `${weight} ${size}px Instrument, Arial, sans-serif`;
+        ctx.letterSpacing = `${-size * (weight === 700 ? .035 : .012)}px`;
+        const wrap = width => {
+          const lines = [];
+          let line = '';
+          for (const word of words) {
+            const next = line ? line + ' ' + word : word;
+            if (line && ctx.measureText(next).width > width) {
+              lines.push(line);
+              line = word;
+            } else line = next;
+          }
+          return lines.concat(line);
+        };
+        let lines = wrap(920);
+        const step = Math.round(size * leading);
+        if (lines.length * step > height || lines.some(line => ctx.measureText(line).width > 920)) continue;
+        // Balance lines without adding a row or dropping a qualifying clause.
+        for (let width = 900; width >= 620; width -= 20) {
+          const balanced = wrap(width);
+          if (balanced.length > lines.length) break;
+          lines = balanced;
+        }
+        return {lines, step, font:ctx.font, spacing:ctx.letterSpacing, height:step * lines.length};
+      }
+      throw new Error('Texto demasiado largo');
+    }
+    const headline = block(title, 88, 700, 1.08, 305);
+    const body = block(description, 52, 500, 1.27, 660 - headline.height);
+    let y = 807 + (660 - headline.height - body.height) / 3;
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = '#102846';
+    for (const part of [headline, body]) {
+      ctx.font = part.font;
+      ctx.letterSpacing = part.spacing;
+      for (const line of part.lines) {
+        ctx.fillText(line, 540, y + part.step / 2);
+        y += part.step;
+      }
+      y += 44;
+    }
+    ctx.fillStyle = '#f7c452';
+    ctx.fillRect(470, 1562, 140, 9);
+    ctx.fillStyle = '#102846';
+    ctx.font = '650 45px Instrument, Arial, sans-serif';
+    ctx.fillText(domain, 540, 1635);
+    // Idle toBlob callbacks can stall behind the guide's animated canvas.
+    return canvas.toDataURL('image/jpeg', .94);
+  }
+  function showPortrait(show) {
+    get('main').hidden = show;
+    get('portrait').hidden = get('back').hidden = !show;
+    get('heading').textContent = show ? 'Historia para Instagram' : '¿A quién le puede servir?';
+    get(show ? 'back' : 'story').focus();
+    if (show) dialog.scrollTop = 0;
+  }
+  get('back').onclick = () => showPortrait(false);
+  get('story').onclick = async () => {
+    showPortrait(true);
+    const progress = get('progress');
+    if (portraitURL || progress.dataset.busy) return;
+    progress.dataset.busy = '1';
+    progress.textContent = 'Preparando imagen…';
+    try {
+      portraitURL = await renderPortrait();
+      if (!dialog.open) return;
+      const result = get('result'), download = get('download');
+      result.alt = `${alt} ${title}. ${description} ${domain}`;
+      result.src = download.href = portraitURL;
+      download.download = (new URL(url).pathname.split('/').filter(Boolean).pop() || 'historia') + '.jpg';
+      progress.textContent = '';
+      result.hidden = download.hidden = false;
+    } catch {
+      progress.textContent = 'No se pudo crear la imagen. Volvé al mensaje para compartir el enlace.';
+    } finally {
+      delete progress.dataset.busy;
+    }
+  };
+  get('close').onclick = () => dialog.close();
+  dialog.onclick = event => {
+    if (event.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+  };
+  dialog.onclose = () => {
+    clearTimeout(timer);
+    dialog.remove();
+    if (trigger.isConnected) trigger.focus({preventScroll:true});
+  };
+  document.body.append(dialog);
+  dialog.showModal();
+  message.style.height = `${message.scrollHeight + 2}px`;
+}
+</script><script>
+  document.querySelector('.start').href='../../#buscar';
+  const trigger=document.getElementById('share');trigger.hidden=false;
+  trigger.onclick=()=>openStoryShare({...{"url": "https://desregulacion.com/cambios/certificado-aereo/", "title": "Operar vuelos sin renovar el certificado cada dos años", "alt": "Un certificado con un símbolo de infinito delante de un avión que despega.", "description": "El certificado de explotador de servicios aéreos deja de vencer a los dos años y sigue vigente mientras la empresa cumpla las condiciones exigidas."},image:new URL('portada.jpg',location.href).href});
+  </script></body></html>

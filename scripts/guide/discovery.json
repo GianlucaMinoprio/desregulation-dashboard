@@ -1,0 +1,295 @@
+{
+  "topics": {
+    "Casa y alquiler": [
+      "alquileres",
+      "certificacion-gas"
+    ],
+    "Familia": [
+      "viajes-menores",
+      "auh-acreditacion",
+      "7"
+    ],
+    "Transporte": [
+      "pago-transporte",
+      "micros",
+      "8",
+      "3",
+      "4",
+      "embarcaciones-registro",
+      "certificado-aereo"
+    ],
+    "Salud": [
+      "medicamentos",
+      "receta-digital",
+      "oxigeno-medicinal",
+      "bioequivalencia-medicamentos",
+      "direccion-biomedicos"
+    ],
+    "Viajes": [
+      "viajes-menores",
+      "pago-transporte",
+      "micros",
+      "7",
+      "4",
+      "embarcaciones-registro",
+      "certificado-aereo"
+    ],
+    "Compras": [
+      "cosmeticos",
+      "medicamentos",
+      "2",
+      "senasa-calidad-comercial"
+    ],
+    "Mi negocio": [
+      "marcas",
+      "igj-digital",
+      "crowdfunding",
+      "correos",
+      "5",
+      "1",
+      "exporta-simple",
+      "6",
+      "certificacion-gas",
+      "senasa-circulares",
+      "senasa-calidad-comercial",
+      "direccion-biomedicos"
+    ],
+    "Comercio exterior": [
+      "1",
+      "insumos-exportar",
+      "cosmeticos",
+      "exporta-simple",
+      "2",
+      "3",
+      "6",
+      "minerales-exportacion",
+      "depositario-fiel"
+    ]
+  },
+  "stories": {
+    "viajes-menores": {
+      "message": "Al tramitar el pasaporte ordinario de tu hijo en una sede habilitada del RENAPER, podés pedir el permiso de viaje. El pasaporte solo no lo autoriza a viajar.",
+      "related": [
+        "7",
+        "auh-acreditacion"
+      ]
+    },
+    "alquileres": {
+      "message": "Si vas a firmar un alquiler nuevo, podés acordar el plazo, la moneda y los ajustes con el dueño. Si ya firmaste, sigue lo pactado.",
+      "related": [
+        "certificacion-gas",
+        "auh-acreditacion"
+      ]
+    },
+    "pago-transporte": {
+      "message": "¿Te olvidaste la SUBE? En colectivos habilitados podés pagar con Visa o Mastercard sin contacto. Con tarjeta bancaria no se aplican la Tarifa Social ni el boleto estudiantil.",
+      "related": [
+        "micros",
+        "8"
+      ]
+    },
+    "marcas": {
+      "message": "El INPI revisa tu marca antes de publicarla. Los 30 días después de la publicación son para oposiciones, no una garantía de registro.",
+      "related": [
+        "igj-digital",
+        "crowdfunding"
+      ]
+    },
+    "igj-digital": {
+      "message": "Para los trámites que ya entraron al nuevo sistema de la IGJ, presentás el original y recibís la inscripción con firma digital.",
+      "related": [
+        "marcas",
+        "correos"
+      ]
+    },
+    "1": {
+      "message": "Si vendés al exterior por correo, hay un procedimiento simplificado para declarar los envíos alcanzados.",
+      "related": [
+        "exporta-simple",
+        "depositario-fiel"
+      ]
+    },
+    "receta-digital": {
+      "message": "La receta digital se emite en plataformas habilitadas. La implementación depende de la coordinación entre las autoridades de salud.",
+      "related": [
+        "medicamentos",
+        "bioequivalencia-medicamentos"
+      ]
+    },
+    "insumos-exportar": {
+      "message": "El certificado CTIT para producir y exportar pasó de cinco a diez años de vigencia. Un ingeniero matriculado puede hacer el dictamen técnico.",
+      "related": [
+        "exporta-simple",
+        "6"
+      ]
+    },
+    "correos": {
+      "message": "Las empresas de correo se pueden inscribir en forma gratuita y electrónica. También se habilitó la mensajería urbana para personas humanas.",
+      "related": [
+        "1",
+        "marcas"
+      ]
+    },
+    "medicamentos": {
+      "message": "En farmacias con góndolas habilitadas podés comparar medicamentos de venta libre. La compra es para mayores de 18 años.",
+      "related": [
+        "receta-digital",
+        "bioequivalencia-medicamentos"
+      ]
+    },
+    "micros": {
+      "message": "Las empresas de micros pueden definir recorridos, horarios y precios. Siguen vigentes los requisitos de seguridad.",
+      "related": [
+        "pago-transporte",
+        "certificado-aereo"
+      ]
+    },
+    "cosmeticos": {
+      "message": "Para traer productos de higiene del exterior para uso personal ya no hace falta esa autorización de la ANMAT. No los podés revender ni distribuir.",
+      "related": [
+        "2",
+        "1"
+      ]
+    },
+    "crowdfunding": {
+      "message": "Hay nuevas opciones de financiamiento colectivo para proyectos de menor escala. Se aplican límites de monto y por inversor.",
+      "related": [
+        "5",
+        "marcas"
+      ]
+    },
+    "exporta-simple": {
+      "message": "Exporta Simple eliminó los topes por operación y por año para productos sin derechos de exportación. Los demás conservan los límites.",
+      "related": [
+        "1",
+        "insumos-exportar"
+      ]
+    },
+    "7": {
+      "message": "Si terminaste el secundario en otro país, ya no tenés que rendir materias de Formación Nacional para convalidarlo en la Argentina.",
+      "related": [
+        "viajes-menores",
+        "auh-acreditacion"
+      ]
+    },
+    "2": {
+      "message": "Para los alimentos alcanzados, el reconocimiento de certificaciones internacionales evita trámites previos de registro.",
+      "related": [
+        "senasa-calidad-comercial",
+        "cosmeticos"
+      ]
+    },
+    "3": {
+      "message": "Se admiten nuevas configuraciones y mayores longitudes para cargas transportadas en unidades a GNC, eléctricas e híbridas.",
+      "related": [
+        "8",
+        "6"
+      ]
+    },
+    "6": {
+      "message": "Si importás maquinaria usada, podés hacer consultas sin intermediación profesional. El régimen ahora contempla más líneas de producción usadas.",
+      "related": [
+        "insumos-exportar",
+        "3"
+      ]
+    },
+    "4": {
+      "message": "La falta de pago ya no impide navegar automáticamente. Para algunos trámites se admiten declaraciones juradas.",
+      "related": [
+        "embarcaciones-registro",
+        "8"
+      ]
+    },
+    "5": {
+      "message": "La CNV amplió el régimen de autorización automática para ciertos instrumentos de financiamiento.",
+      "related": [
+        "crowdfunding",
+        "igj-digital"
+      ]
+    },
+    "8": {
+      "message": "Si vas a hacer un trámite del auto, revisá qué registro te corresponde. Los trámites de 14 oficinas cerradas pasaron a otros registros.",
+      "related": [
+        "pago-transporte",
+        "3"
+      ]
+    },
+    "minerales-exportacion": {
+      "message": "Si el mineral pasó por fundición y refinación en otra jurisdicción aduanera, la exportación puede registrarse en cualquier aduana habilitada.",
+      "related": [
+        "depositario-fiel",
+        "insumos-exportar"
+      ]
+    },
+    "embarcaciones-registro": {
+      "message": "Se actualiza el registro de embarcaciones: declaraciones juradas, matrícula digital y mayor intervención de organizaciones reconocidas.",
+      "related": [
+        "4",
+        "3"
+      ]
+    },
+    "depositario-fiel": {
+      "message": "Según el cronograma de ARCA, el declarante puede archivar los documentos aduaneros por su cuenta o elegir un prestador habilitado.",
+      "related": [
+        "1",
+        "minerales-exportacion"
+      ]
+    },
+    "auh-acreditacion": {
+      "message": "Si ANSES puede verificar salud y escolaridad, podés cobrar el 20 % retenido de la AUH sin presentar la Libreta. Si faltan datos, podés presentarla.",
+      "related": [
+        "viajes-menores",
+        "7"
+      ]
+    },
+    "senasa-circulares": {
+      "message": "El SENASA dejó sin efecto 4.346 circulares de la cadena productiva animal que estaban desactualizadas, reemplazadas o ya cumplidas.",
+      "related": [
+        "senasa-calidad-comercial",
+        "2"
+      ]
+    },
+    "oxigeno-medicinal": {
+      "message": "La Disposición 7203/2026 reconoce el oxígeno medicinal al 93%, entre el 90% y el 96%, en línea con los estándares internacionales y la Farmacopea Argentina.",
+      "related": [
+        "direccion-biomedicos",
+        "bioequivalencia-medicamentos"
+      ]
+    },
+    "bioequivalencia-medicamentos": {
+      "message": "La ANMAT unificó 36 normas de bioequivalencia. Para registros nuevos rige a los 120 días de la publicación del 11 de noviembre de 2026.",
+      "related": [
+        "medicamentos",
+        "receta-digital"
+      ]
+    },
+    "direccion-biomedicos": {
+      "message": "Desde el 28 de noviembre de 2026, la dirección técnica de una empresa de productos biomédicos puede estar a cargo de un profesional universitario con incumbencias acordes al producto.",
+      "related": [
+        "oxigeno-medicinal",
+        "bioequivalencia-medicamentos"
+      ]
+    },
+    "certificado-aereo": {
+      "message": "El certificado de explotador de servicios aéreos deja de vencer a los dos años y sigue vigente mientras la empresa cumpla las condiciones exigidas.",
+      "related": [
+        "micros",
+        "viajes-menores"
+      ]
+    },
+    "certificacion-gas": {
+      "message": "El ENReGE reemplazó el régimen de organismos que certifican productos e instalaciones de gas, y admite firma digital, normas internacionales y certificaciones extranjeras.",
+      "related": [
+        "alquileres",
+        "igj-digital"
+      ]
+    },
+    "senasa-calidad-comercial": {
+      "message": "El SENASA deja de usar el tamaño, el color o la forma para frenar un alimento que ya cumple las reglas sanitarias.",
+      "related": [
+        "2",
+        "senasa-circulares"
+      ]
+    }
+  }
+}
