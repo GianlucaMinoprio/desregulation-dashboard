@@ -10,7 +10,15 @@ python3 -m http.server 8766 --bind 127.0.0.1
 
 Open [the local dashboard](http://127.0.0.1:8766/). The website has no runtime libraries or package installation steps.
 
-## Features
+## Conversational guide
+
+`/` is the public guide. Choose an example, follow the monthly figures or describe a problem. `/proponer/` always starts with an empty composer. The destination is a public invitation, never a visitor’s complaint. The user copies a prompt to their chosen assistant and reviews any proposal before submitting it themselves. This is an independent educational project, not an official service or legal advice.
+
+`/tablero.html` retains the full dashboard, upcoming consultations, sources and downloads. Legacy bookmarks and filters open it directly. `/archivo/` and the offline dashboard remain available. For monthly updates, edit the dashboard fallback in `tablero.html`, not the generated chat page. `python3 scripts/build_single.py` refreshes both `index.single.html` and the guide’s `guide-report.js` from the reviewed data. The same `--check` verifies both.
+
+For editorial changes to guide stories, update the reviewed selection in `scripts/guide/guide.tmpl` with stable IDs from `data/citizen.json`. Run `uv run scripts/guide/build.py` with Chromium and `rsvg-convert` installed, then rebuild the portable dashboard. This regenerates the guide, the story pages and their cards, the invitation with `scripts/guide/chat.jpg`, `llms.txt` and the icons. Review the generated paths before publishing. Verify the blank invitation, clipboard fallback, exported artwork, monthly figures and legacy links on both desktop and mobile.
+
+## Full dashboard features
 
 - A shorter homepage with the navy-and-gold crest, centered mobile introductions and primary actions, and a compact strip of articles reached, norms reached, and deregulation measures—in that order.
 - “¿Qué cambia para vos?” covers December 2023–December 2026 with **32 plain-language explanations**, including **Producir, vender y emprender**. Three cards appear initially; each “Ver más cambios” adds six. Topics and accent-insensitive search remain visible; year and sorting are under “Más filtros”. Shared URLs with advanced filters open the disclosure automatically. Each card expands to its amber/green before-and-after comparison, affected audience, legal reference, and source.

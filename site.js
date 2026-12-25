@@ -71,5 +71,5 @@
     return Object.entries(rules).filter(([, pattern]) => pattern.test(text)).map(([key]) => key);
   }
 
-  window.Desregulacion = { byId, escapeHtml, normalize, interests, kindLabels, readData, params, setParams, archiveParams, redirectLegacy, downloadData, publicationTopics, portable, homeHref: hash => `${portable ? '' : base}${hash}` };
+  window.Desregulacion = { byId, escapeHtml, normalize, interests, kindLabels, readData, params, setParams, archiveParams, redirectLegacy, downloadData, publicationTopics, portable, homeHref: hash => `${portable ? '' : base + 'tablero.html'}${hash}` };
 })();

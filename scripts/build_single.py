@@ -8,7 +8,8 @@ root = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / 'scripts'))
 from report_lib import load_current_report  # noqa: E402
 
-html = (root / 'index.html').read_text()
+html = (root / 'tablero.html').read_text()
+html = html.replace('href="./" aria-label="Desregulación, inicio"', 'href="#inicio" aria-label="Desregulación, inicio"')
 archive = (root / 'archivo/index.html').read_text().split('<main id="archive-view">', 1)[1].split('</main>', 1)[0]
 archive = archive.replace('href="../data/', 'href="data/')
 html = html.replace('<html lang="es-AR">', '<html lang="es-AR" data-portable>')
@@ -20,6 +21,8 @@ for image_path in ('assets/desregulacion-emblem-web.png', 'assets/favicon.png'):
     html = html.replace(image_path, f'data:image/png;base64,{data}')
 html = html.replace('<link rel="stylesheet" href="styles.css" />', f'<style>\n{(root / "styles.css").read_text()}</style>')
 report_path, _report = load_current_report()
+from guide.metrics import sync
+sync(root, _report, '--check' in sys.argv)
 report_stem = report_path.stem
 embedded = []
 for name, filename in [
