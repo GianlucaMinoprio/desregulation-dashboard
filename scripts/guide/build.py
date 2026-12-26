@@ -8,6 +8,8 @@ import json
 import html
 import sys
 import shutil
+import io
+import subprocess
 import re
 from playwright.sync_api import sync_playwright
 from PIL import Image
@@ -243,6 +245,35 @@ with sync_playwright() as pw:
         (folder / "index.html").write_text(
             body.replace("</head>", links("../../") + "</head>")
         )
+    # A stable preview can circulate even after a new report replaces the latest one.
+    timeline = site / "avances"
+    timeline.mkdir(exist_ok=True)
+    title = "¿Cuánto avanzamos? Mes a mes"
+    meta = metadata(
+        "/avances/",
+        title,
+        "Compará mes a mes cuántos artículos y normas se modificaron o eliminaron en Argentina desde diciembre de 2023.",
+        "avances/portada.jpg",
+        "Un calendario con barras azules y doradas.",
+    )
+    png = subprocess.check_output(
+        ["rsvg-convert", "-z", "2", str(root / "avances.svg")]
+    )
+    Image.open(io.BytesIO(png)).convert("RGB").resize(
+        (1200, 630), Image.Resampling.LANCZOS
+    ).save(timeline / "portada.jpg", quality=94, optimize=True)
+    timeline_html = (
+        page("../")
+        .replace(
+            "<title>Desregulación · Una Argentina más libre</title>",
+            f'<title>{title} · Desregulación</title><link rel="canonical" href="{origin}/avances/">{meta}',
+        )
+        .replace(
+            'href="../tablero.html">Cifras y fuentes',
+            'href="../tablero.html#historial">Evolución mes a mes y fuentes',
+        )
+    )
+    (timeline / "index.html").write_text(timeline_html)
     dest = site / "proponer"
     dest.mkdir(exist_ok=True)
     url = origin + "/proponer/"
@@ -260,4 +291,9 @@ with sync_playwright() as pw:
     assert "og:image" in entry
     (dest / "index.html").write_text(entry)
     b.close()
-print("Generated", len(ids), "stories plus invitation, each with an image for", origin)
+print(
+    "Generated",
+    len(ids),
+    "stories, monthly chart and invitation with previews for",
+    origin,
+)
