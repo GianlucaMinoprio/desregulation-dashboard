@@ -283,6 +283,47 @@ with sync_playwright() as pw:
     p.keyboard.press("Escape")
     assert p.evaluate("document.activeElement.id") == "send"
     print("Argentina search and contextual sharing OK")
+    visit()
+    click("[data-next=numbers]")
+    click("#dock button:first-child")
+    assert p.locator("#share-month").is_visible()
+    p.locator("#month").press("ArrowLeft")
+    click("#share-month")
+    expected = p.evaluate("months.at(-2)")
+    link = p.get_attribute("#friend-link", "href")
+    assert link == "https://desregulacion.com/avances/?mes=" + expected["month"]
+    assert p.evaluate(
+        "$('friend-preview').decode().then(()=> $('friend-preview').naturalWidth===1200)"
+    )
+    assert p.inner_text("#count") in p.input_value("#friend-message")
+    assert p.url == base + "/avances/?mes=" + expected["month"]
+    p.keyboard.press("Escape")
+    assert p.evaluate("document.activeElement.id") == "share-month"
+    visit("/avances/?mes=" + expected["month"] + "&q=PRIVADO")
+    p.wait_for_selector("#report")
+    assert p.evaluate("months[+slider.value].month") == expected["month"]
+    fit()
+    p.locator("#month").press("Home")
+    assert p.url == base + "/avances/?mes=2023-12"
+    p.reload()
+    assert p.input_value("#month") == "0"
+    click("#share-month")
+    assert (
+        p.get_attribute("#friend-link", "href")
+        == "https://desregulacion.com/avances/?mes=2023-12"
+    )
+    p.keyboard.press("Escape")
+    click("#dock button:first-child")
+    p.go_back()
+    assert p.input_value("#month") == "0"
+    click("#back")
+    assert p.locator("#starts").is_visible()
+    for path in ("/avances/", "/avances/?mes=9999-99"):
+        visit(path)
+        assert p.evaluate("home.hidden && slider.value===slider.max")
+    assert not errors, errors
+    print("Monthly link, selected month, focus and navigation OK")
+
     p = b.new_page(java_script_enabled=False, viewport={"width": 320, "height": 620})
     p.goto(base + "/")
     assert p.locator('a[href*="cambios/"]:visible').count() >= 1
@@ -290,7 +331,14 @@ with sync_playwright() as pw:
     assert p.locator('main a[href$="/"]').count() >= 32
     print("Topics, related links, accessible fallback OK")
     seen = set()
-    for route in ["/", "/proponer/", "/cambios/", "/archivo/", "/tablero.html"] + [
+    for route in [
+        "/",
+        "/proponer/",
+        "/avances/",
+        "/cambios/",
+        "/archivo/",
+        "/tablero.html",
+    ] + [
         "/cambios/" + f.name + "/" for f in (root / "cambios").iterdir() if f.is_dir()
     ]:
         s = BeautifulSoup(get(route)[0], "html.parser")

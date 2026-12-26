@@ -12,6 +12,8 @@ Open [the local dashboard](http://127.0.0.1:8766/). The website has no runtime l
 
 ## Conversational guide
 
+`/avances/` opens the latest monthly chart. `/avances/?mes=YYYY-MM` selects a published month. Unknown months fall back to the latest. The link preview is evergreen; the editable message uses the selected month and cumulative figure. Regenerate `avances/` with the guide and check with `uv run scripts/guide/test_guide.py`.
+
 `/` is the public guide. Choose an example, follow the monthly figures or describe a problem. `/proponer/` always starts with an empty composer. The destination is a public invitation, never a visitor’s complaint. The user copies a prompt to their chosen assistant and reviews any proposal before submitting it themselves. This is an independent educational project, not an official service or legal advice.
 
 `/tablero.html` retains the full dashboard, upcoming consultations, sources and downloads. Legacy bookmarks and filters open it directly. `/archivo/` and the offline dashboard remain available. For monthly updates, edit the dashboard fallback in `tablero.html`, not the generated chat page. `python3 scripts/build_single.py` refreshes both `index.single.html` and the guide’s `guide-report.js` from the reviewed data. The same `--check` verifies both.
