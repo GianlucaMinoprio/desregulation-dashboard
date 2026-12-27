@@ -10,9 +10,9 @@ These are provider-specific web conventions, not a shared, versioned deep-link s
 
 | Provider | Website format | Evidence and scope |
 | --- | --- | --- |
-| ChatGPT | `https://chatgpt.com/?q=…` | The same query convention is used by [Daimo](https://daimo.com/) through its older `chat.openai.com` hostname. A stable consumer-web deep-link contract was not found in the official documentation reviewed. |
-| Claude | `https://claude.ai/new?q=…` | Matches the live [Daimo](https://daimo.com/) link. Anthropic separately documents [`claude://claude.ai/new?q=…` for desktop](https://support.claude.com/en/articles/14729294-open-claude-desktop-with-a-link), with a prefilled composer for review; the app-specific scheme is not the website default. |
-| Grok | `https://grok.com/?q=…` | Used in the maintained [Oh My Zsh web-search integration](https://github.com/ohmyzsh/ohmyzsh/blob/master/plugins/web-search/web-search.plugin.zsh). This replaces the older `https://x.com/i/grok?text=…` link copied from Daimo. A documented, versioned consumer deep-link contract was not found. |
+| ChatGPT | `https://chatgpt.com/?q=…` | A stable consumer-web deep-link contract was not found in the official documentation reviewed. |
+| Claude | `https://claude.ai/new?q=…` | Anthropic separately documents [`claude://claude.ai/new?q=…` for desktop](https://support.claude.com/en/articles/14729294-open-claude-desktop-with-a-link), with a prefilled composer for review; the app-specific scheme is not the website default. |
+| Grok | `https://grok.com/?q=…` | Used in the maintained [Oh My Zsh web-search integration](https://github.com/ohmyzsh/ohmyzsh/blob/master/plugins/web-search/web-search.plugin.zsh). This replaces the older `https://x.com/i/grok?text=…` link. A documented, versioned consumer deep-link contract was not found. |
 
 The copy and selectable-text fallbacks remain available because authentication redirects and provider changes can affect prefilling. Verification checks that the complete, correct prompt survives URL encoding for both official-form destinations. No signed-in AI conversation or government form was submitted during these checks.
 

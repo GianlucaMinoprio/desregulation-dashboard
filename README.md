@@ -1,6 +1,10 @@
 # desregulacion.com
 
-An independent citizen guide to Argentina’s deregulation process. The interface uses navy, gold, white, and green from the official report and explains measures in plain Argentine Spanish.
+[Desregulación](https://desregulacion.com) explains Argentine regulatory changes in plain Spanish. Explore a concrete example, compare the monthly figures or prepare a proposal for an official consultation.
+
+**Independent educational project.** Not a government service or legal advice. Verify the scope and effective date of a measure in the linked official sources before relying on it.
+
+Original software is available under the [MIT License](LICENSE). Instrument Sans is distributed under the [SIL Open Font License](assets/OFL.txt). Official publications, excerpts, data, third-party graphics and trademarks retain their own terms. Source references are included with the data. See [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md).
 
 ## Run locally
 
@@ -61,7 +65,7 @@ Legacy homepage `#archivo` links redirect to `/archivo/`, preserving archive fil
 
 ## Refresh public source data
 
-The planned fortnightly maintenance runs through the owner's Hermes agent cron. Use [the Hermes update prompt](prompts/hermes-fortnightly-update.md) every 14 days. It covers source discovery, monthly rollovers, citizen explanations, consultation deadlines, validation, and automatic publication of verified updates through Vercel. This repository does not create the Hermes schedule. The agent starts from production `main`, validates changes before pushing, and verifies the resulting deployment.
+Compare each new report to the official tables. Preserve prior editions and record source discrepancies instead of silently replacing historical values. Review effective dates, consultation deadlines and legal references before updating the guide.
 
 This optional maintenance script requires `curl` and Python's `beautifulsoup4`; neither is needed to serve the site.
 
@@ -96,11 +100,11 @@ python3 scripts/build_single.py --check
 
 Browser verification on September 10, 2026 covered 320, 390, 720, and 1440px layouts, 44px controls and 16px form inputs, all 99 month/metric values, slider-only selection, filters and resets, 26 archive pages, cross-page explanations, legacy redirects, browser Back, disclosure anchors, independent failure/retry recovery, and both portable views with the network disabled. With the IGJ deadline and AI help collapsed, at 390 × 844 the default homepage measures 6,063px tall (previously 15,310px), with the first explanation at approximately 1,200px (previously 1,883px). The two official form links remain available when the initiative data fails, and retry restores the proposal details. The deadline, AI prompt previews, copying fallback, and participation controls also work in the portable export offline; external AI services and forms require a connection. AI checks cover both distinct prompts, provider URL decoding, successful and denied clipboard access, logo hover/focus colors, reduced motion, lazy loading, retry recovery, 44px targets, and 16px readonly prompt fields. Signed-in provider conversations were not submitted during verification. The hosted homepage makes no archive-data request.
 
-## Production hosting
+## Static hosting and checks
 
-Vercel's native GitHub integration connects this repository to the **desregulacion** project in **Gianlu's projects** (`gianlus-projects`). Pushes to `main` create production deployments; other branches create previews. The site is static HTML/CSS/JavaScript with no framework or server dependencies. Cloudflare manages DNS for the canonical domain, **desregulacion.com**. Both the root and `www` point to Vercel with DNS-only CNAME records. `vercel.json` permanently redirects `www` to the root domain, retaining paths and query parameters.
+Serve the static files over HTTPS. The canonical links point to desregulacion.com. Change them before hosting a fork. No credentials or server-side application are required.
 
-`.github/workflows/validate.yml` checks data, generated prompts, the portable export, and JavaScript syntax on pushes and pull requests. It replaces the unused GitHub Pages deployment. Vercel deployment and GitHub validation run independently, so run the checks locally before pushing production changes, then verify both statuses and the live homepage and `/archivo/`. No Vercel deployment token is needed in GitHub Actions.
+The validation workflow checks data, prompts, the portable export and JavaScript syntax. For the interactive guide run `uv run scripts/guide/test_guide.py` with Chromium installed.
 
 ## Color changes in `styles.css`
 

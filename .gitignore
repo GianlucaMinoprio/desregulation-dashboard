@@ -5,3 +5,14 @@ assets/informe-ago-*.jpg
 __pycache__/
 *.pyc
 .DS_Store
+.env
+.env.*
+!.env.example
+.vercel/
+.wrangler/
+private/
+*.eml
+*.pem
+*.key
+*.log
+node_modules/
