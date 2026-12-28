@@ -34,6 +34,7 @@ function openStoryShare({url, title, description, image, alt}) {
       <img id="friend-result" width="1080" height="1920" hidden alt="">
       <a id="friend-download" class="friend-primary" hidden>${icon('M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5')}Descargar historia</a>
     </div>`;
+  language.bind(dialog);
   const cover = get('preview'), message = get('message'), status = get('status');
   const domain = new URL(url).hostname;
   cover.alt = alt;
@@ -51,7 +52,7 @@ function openStoryShare({url, title, description, image, alt}) {
     try {
       await navigator.share({title, text: message.value.trim(), url});
     } catch (error) {
-      if (error.name !== 'AbortError') status.textContent = 'No se pudo compartir. Probá copiar el enlace.';
+      if (error.name !== 'AbortError') status.textContent = t('No se pudo compartir. Probá copiar el enlace.');
     }
   };
   let timer, portraitURL;
@@ -61,17 +62,17 @@ function openStoryShare({url, title, description, image, alt}) {
     try {
       await navigator.clipboard.writeText(url);
       field.hidden = true;
-      status.textContent = label.textContent = 'Enlace copiado';
+      status.textContent = label.textContent = t('Enlace copiado');
       status.className = 'friend-quiet';
       timer = setTimeout(() => {
-        label.textContent = 'Copiar enlace';
+        label.textContent = t('Copiar enlace');
         status.textContent = '';
         status.className = '';
       }, 1800);
     } catch {
-      label.textContent = 'Copiar enlace';
+      label.textContent = t('Copiar enlace');
       status.className = '';
-      status.textContent = 'Copiá el enlace seleccionado:';
+      status.textContent = t('Copiá el enlace seleccionado:');
       field.value = url;
       field.hidden = false;
       field.focus();
@@ -145,7 +146,7 @@ function openStoryShare({url, title, description, image, alt}) {
   function showPortrait(show) {
     get('main').hidden = show;
     get('portrait').hidden = get('back').hidden = !show;
-    get('heading').textContent = show ? 'Historia para Instagram' : '¿A quién le puede servir?';
+    get('heading').textContent = show ? t('Historia para Instagram') : t('¿A quién le puede servir?');
     get(show ? 'back' : 'story').focus();
     if (show) dialog.scrollTop = 0;
   }
@@ -155,7 +156,7 @@ function openStoryShare({url, title, description, image, alt}) {
     const progress = get('progress');
     if (portraitURL || progress.dataset.busy) return;
     progress.dataset.busy = '1';
-    progress.textContent = 'Preparando imagen…';
+    progress.textContent = t('Preparando imagen…');
     try {
       portraitURL = await renderPortrait();
       if (!dialog.open) return;
@@ -166,7 +167,7 @@ function openStoryShare({url, title, description, image, alt}) {
       progress.textContent = '';
       result.hidden = download.hidden = false;
     } catch {
-      progress.textContent = 'No se pudo crear la imagen. Volvé al mensaje para compartir el enlace.';
+      progress.textContent = t('No se pudo crear la imagen. Volvé al mensaje para compartir el enlace.');
     } finally {
       delete progress.dataset.busy;
     }

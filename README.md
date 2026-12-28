@@ -14,6 +14,14 @@ python3 -m http.server 8766 --bind 127.0.0.1
 
 Abrí [la guía](http://127.0.0.1:8766/), [el tablero](http://127.0.0.1:8766/tablero.html) o [el archivo](http://127.0.0.1:8766/archivo/). Para consultar el tablero y el archivo sin conexión, descargá `index.single.html`.
 
+## Idiomas de la guía
+
+La guía se abre en español. Usá el selector ES/EN o `?lang=en` para leerla en inglés (`?lang=es` para volver). Por ejemplo: `/avances/?mes=2026-07&lang=en`, `/?lang=en#buscar` y `/proponer/?lang=en`. El cambio de idioma funciona en la página, sin guardar el relato ni incorporarlo al enlace. No hay servicios externos de traducción.
+
+Las explicaciones en inglés se editan en `scripts/guide/stories.en.json`, por ID estable. Para un ejemplo nuevo, agregá también sus palabras de búsqueda, el texto alternativo y, si corresponde, el ejemplo breve. Las etiquetas están en `scripts/guide/ui.en.json` y las frases dinámicas en `scripts/guide/guide.tmpl`. Conservá los identificadores, las fuentes, la diferencia entre publicación y vigencia y los límites de cada medida en ambos idiomas.
+
+El tablero, el archivo, el HTML sin conexión, las fuentes originales, las vistas sin JavaScript y las tarjetas de enlace para redes sociales se mantienen en español. Las explicaciones en inglés no son traducciones oficiales.
+
 ## Desarrollo
 
 El sitio es estático. Los datos están en `data/`. Editá `scripts/guide/guide.tmpl` para cambiar la guía y `tablero.html` para cambiar el tablero. Los textos de los asistentes de participación se generan desde `prompts/participacion.md`.
@@ -33,6 +41,7 @@ python3 scripts/check_data.py
 python3 scripts/build_prompts.py --check
 python3 scripts/build_single.py --check
 uv run scripts/guide/test_guide.py
+uv run scripts/guide/test_language.py
 uv run scripts/guide/test_intro.py
 ```
 

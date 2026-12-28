@@ -1,0 +1,24 @@
+header { display:flex; align-items:center; justify-content:space-between; gap:12px }
+header > a:first-child { margin-right:auto }
+.language {
+  display:flex; flex:0 0 64px; height:44px; align-items:center;
+  position:relative; isolation:isolate;
+}
+.language::before, .language button::before {
+  content:""; position:absolute; z-index:-1; inset:8px 0;
+  border-radius:999px; background:#e7edf2;
+}
+.language button {
+  position:relative; width:32px; height:44px; padding:0; border:0;
+  font:620 11.5px/1 Instrument,Arial,sans-serif; letter-spacing:0;
+  background:transparent; color:#52627a; cursor:pointer; touch-action:manipulation;
+}
+.language button::before { background:transparent }
+.language button[aria-pressed=true] { color:white }
+.language button[aria-pressed=true]::before { background:#102846 }
+.language button:focus-visible { outline:2px solid #11579c; outline-offset:1px; border-radius:8px }
+@media(max-width:365px) {
+  header { gap:6px }
+  header > a:first-child { font-size:20px; gap:4px }
+  header > a:first-child svg { width:23px }
+}
