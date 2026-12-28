@@ -1,0 +1,352 @@
+{
+  "viajes-menores": {
+    "categoria": "Family travel",
+    "titulo": "A passport and travel consent in one visit",
+    "beneficio": "If your child already has a valid ordinary passport, you can also apply for travel consent separately.",
+    "antes": "Travel consent required a separate procedure, for example through a notary.",
+    "ahora": "At participating RENAPER offices, you can request broad travel consent when applying for your child’s ordinary passport. A passport alone does not give permission to travel.",
+    "personas": "Children who are Argentine citizens by birth or by option. Both parents generally have to consent. The child can travel alone to any country with that passport until it expires or they turn 18, whichever comes first. For consent limited to one trip, use a different procedure.",
+    "alt": "Two passports of different sizes and a plane taking off.",
+    "keywords": "travelling traveling travel abroad kids child children minors baby daughter son permission authorization passports kid minor parental consent documents flying fly",
+    "extraLabel": "Check RENAPER requirements",
+    "example": [
+      "Travel with kids",
+      "When applying for your child’s ordinary passport at a participating RENAPER office, you can also request travel consent. A passport alone is not enough."
+    ]
+  },
+  "alquileres": {
+    "categoria": "Housing",
+    "titulo": "What you can negotiate in a new lease",
+    "beneficio": "You have more room to negotiate a new lease. The terms of a lease you have already signed still apply.",
+    "antes": "The law set rules for the length of a lease and how rent could change.",
+    "ahora": "For new leases, the tenant and landlord can agree on the term, payment currency and how to adjust the rent, within the law.",
+    "personas": "Tenants and landlords entering into new rental agreements.",
+    "alt": "A gold key with a house keychain in front of an apartment building.",
+    "keywords": "rent renting rents rentals apartment flat contract renewal increase housing tenant landlord renew sign signing renewing price increases",
+    "example": [
+      "Renting",
+      "You and your landlord can agree on the length, currency and rent adjustments in a new lease. If you already signed, the agreed terms still apply."
+    ]
+  },
+  "pago-transporte": {
+    "categoria": "Transport and payments",
+    "titulo": "No SUBE? You can pay by card",
+    "beneficio": "Forgot your SUBE transit card? Participating buses offer another way to pay.",
+    "antes": "You needed a SUBE card to pay electronically on the SUBE network.",
+    "ahora": "Participating buses accept contactless Visa and Mastercard payments. The federal social fare and student fare do not apply when you pay by bank card.",
+    "personas": "If you qualify for a special fare, pay with the physical or digital SUBE you selected as your primary card to keep it.",
+    "alt": "A contactless card in front of a bus.",
+    "keywords": "bus public transport transit buses pay payment fare ticket credit debit card sube contactless train subway ride riding metro public transportation",
+    "extraLabel": "Check SUBE payment options and benefits",
+    "example": [
+      "Transport",
+      "Forgot your SUBE? Participating buses accept contactless Visa and Mastercard payments. Federal social and student fares do not apply when paying by bank card."
+    ]
+  },
+  "marcas": {
+    "categoria": "Business and trademarks",
+    "titulo": "INPI reviews your trademark before publication",
+    "beneficio": "You can address objections from the industrial property office (INPI) before your application becomes public.",
+    "antes": "INPI assessed whether a trademark could be registered after publishing the application.",
+    "ahora": "Since March 2026, INPI reviews applications before publication. The 30 calendar days after publication are for objections, not a guaranteed time to registration.",
+    "personas": "Businesses and entrepreneurs applying for a trademark. INPI’s own review focuses on absolute grounds for refusal and public policy. Other trademark owners can file objections.",
+    "alt": "A magnifying glass over a registered trademark symbol beside a shop.",
+    "keywords": "brand brands trade mark trademarks register registration startup registering name business",
+    "example": [
+      "Trademarks",
+      "INPI now reviews trademark applications before publication. You can address any objections from the office before your application becomes public."
+    ]
+  },
+  "igj-digital": {
+    "categoria": "Business filings",
+    "titulo": "Fewer paper copies and office visits at IGJ",
+    "beneficio": "Companies, associations and foundations can handle some registration paperwork more easily.",
+    "antes": "The registry required paper copies and in-person collection of documents.",
+    "ahora": "For procedures already covered by the rollout, you submit the original document and receive a digitally signed registration. Implementation is gradual.",
+    "personas": "Companies and organizations handling eligible procedures with the Inspección General de Justicia (IGJ).",
+    "alt": "A laptop showing a verified registration in front of a building.",
+    "keywords": "corporate company registration paperwork digital filings"
+  },
+  "1": {
+    "categoria": "Postal exports",
+    "titulo": "Less paperwork to sell abroad by post",
+    "beneficio": "Small businesses may find it easier to reach customers in other countries.",
+    "antes": "The report identifies administrative burdens in declaring exports sent by post.",
+    "ahora": "A simplified declaration procedure has been approved for these shipments.",
+    "personas": "Entrepreneurs and companies that export goods by post.",
+    "alt": "A parcel with a shipping label and a plane in flight.",
+    "keywords": "mail mailing shipments shipping export postal parcels packages"
+  },
+  "receta-digital": {
+    "categoria": "Health",
+    "titulo": "Moving to electronic prescriptions",
+    "beneficio": "It is easier to manage prescriptions online.",
+    "antes": "The rules provided for both paper and electronic prescriptions.",
+    "ahora": "The new digital framework uses authorized platforms and requires coordination between the authorities involved.",
+    "personas": "Patients, healthcare professionals and pharmacies.",
+    "alt": "A phone displaying a prescription beside a stethoscope and mortar.",
+    "keywords": "prescription prescriptions digital online doctor pharmacy doctors"
+  },
+  "insumos-exportar": {
+    "categoria": "Export manufacturing",
+    "titulo": "Fewer certificate renewals for exporters",
+    "beneficio": "Companies that process imported materials for export will need to renew their certificate less often.",
+    "antes": "The CTIT certificate lasted five years. Only professionals from INTI could issue the technical opinion.",
+    "ahora": "The certificate now lasts ten years. A licensed engineer can also provide the technical opinion.",
+    "personas": "Companies that temporarily import materials to manufacture goods for export.",
+    "alt": "A roll of material with a ten-year label in front of a cargo ship.",
+    "keywords": "renewal imports imported inputs production exports engineer"
+  },
+  "correos": {
+    "categoria": "Postal services",
+    "titulo": "Fewer requirements to start a mail service",
+    "beneficio": "More providers can offer deliveries, giving businesses more choice over who ships their goods.",
+    "antes": "The rules restricted entry and reserved certain postal services for exclusive providers.",
+    "ahora": "Companies can register online for free by filing a declaration. Individuals can provide urban courier services.",
+    "personas": "New postal operators, couriers and businesses that ship goods.",
+    "alt": "An envelope in motion in front of a local shop.",
+    "keywords": "post courier city delivery deliveries messenger mail shipping"
+  },
+  "medicamentos": {
+    "categoria": "Health and shopping",
+    "titulo": "Compare over-the-counter medicines on the shelf",
+    "beneficio": "You can compare available products and prices before you buy.",
+    "antes": "You had to ask at the counter to see a product and its price.",
+    "ahora": "Pharmacies may display nonprescription medicines on marked shelves in sealed packages with a patient leaflet. Only adults aged 18 or over may buy them.",
+    "personas": "Adults buying over-the-counter medicines at a pharmacy.",
+    "alt": "Two medicine boxes with shelf prices and a mortar behind them.",
+    "keywords": "drug drugs medicine medication medications pharmacy pharmacies otc prices nonprescription over counter buy buying compare",
+    "example": [
+      "Medicines",
+      "Where pharmacies display over-the-counter medicines on marked shelves, you can compare prices without waiting at the counter. Buyers must be 18 or older."
+    ]
+  },
+  "micros": {
+    "categoria": "Long-distance travel",
+    "titulo": "More flexibility for intercity bus services",
+    "beneficio": "Operators can open new routes more easily, potentially giving passengers more travel options.",
+    "antes": "Services were subject to a system of permits and regulated conditions.",
+    "ahora": "Operators can set routes, schedules and prices and report services to the registry. Safety requirements still apply.",
+    "personas": "Passengers and companies providing intercity transport.",
+    "alt": "A ticket showing a route between two points in front of a coach.",
+    "keywords": "coach coaches intercity bus buses fares routes long distance"
+  },
+  "cosmeticos": {
+    "categoria": "Personal purchases",
+    "titulo": "Less paperwork to buy personal care products abroad",
+    "beneficio": "Personal orders from overseas require one less step.",
+    "antes": "ANMAT had to authorize these products to enter the country.",
+    "ahora": "Individuals no longer need that authorization for imports for personal use. This option excludes resale and distribution.",
+    "personas": "People buying cosmetics or hygiene products for their own use.",
+    "alt": "A pump bottle and a tube of cream in front of a plane.",
+    "keywords": "cosmetics toiletries hygiene imports overseas shopping skincare import buy buying abroad products"
+  },
+  "crowdfunding": {
+    "categoria": "Crowdfunding",
+    "titulo": "Fund a project with contributions from many people",
+    "beneficio": "Projects and companies have another way to raise money.",
+    "antes": "Crowdfunding had a separate framework with more approval steps.",
+    "ahora": "Small offerings can proceed without prior approval within the permitted amounts and subject to limits per investor.",
+    "personas": "Companies raising capital and people investing through crowdfunding.",
+    "alt": "Coins falling into a piggy bank in front of a shop.",
+    "keywords": "investors financing crowd funding startup investing"
+  },
+  "exporta-simple": {
+    "categoria": "Selling abroad",
+    "titulo": "Export more through Exporta Simple",
+    "beneficio": "Businesses can increase overseas sales without switching export schemes.",
+    "antes": "The limits were USD 15,000 per transaction and USD 600,000 per exporter per year.",
+    "ahora": "Those caps are removed for goods exempt from export duties. Goods subject to duties still have the same limits.",
+    "personas": "Small and medium-sized businesses and entrepreneurs using Exporta Simple operators.",
+    "alt": "Stacked containers and an upward arrow in front of a cargo ship.",
+    "keywords": "limits duties exports taxes abroad small businesses"
+  },
+  "7": {
+    "categoria": "Education abroad",
+    "titulo": "Fewer steps to have a foreign high school diploma recognized",
+    "beneficio": "Students moving or returning to Argentina may find it easier to continue their studies.",
+    "antes": "Students had to pass courses in Argentine national studies (Formación Nacional) to obtain recognition.",
+    "ahora": "That requirement has been removed. Secondary school recognition procedures now use a single platform.",
+    "personas": "People who completed secondary school abroad and need their qualifications recognized in Argentina.",
+    "alt": "A graduation cap and rolled diploma in front of a school.",
+    "keywords": "education high school secondary studies study studying diploma degree recognition foreign qualifications validate recognition school certificate",
+    "example": [
+      "Education",
+      "If you finished secondary school abroad, you no longer need to pass Argentine national studies courses to have your diploma recognized in Argentina."
+    ]
+  },
+  "2": {
+    "categoria": "Food and consumers",
+    "titulo": "Fewer preliminary steps for certified foods",
+    "beneficio": "The change could increase the range of foods available.",
+    "antes": "Products first had to be incorporated into the Argentine Food Code and go through registration procedures.",
+    "ahora": "Covered products are exempt from those preliminary steps when international certifications and standards are recognized.",
+    "personas": "Food, additive, ingredient and packaging companies, and potentially their customers.",
+    "alt": "A can of tomatoes with a verification mark in front of a ship.",
+    "keywords": "food imports imported products certification packaging"
+  },
+  "3": {
+    "categoria": "Freight transport",
+    "titulo": "More vehicle options for freight",
+    "beneficio": "The change could make logistics more efficient for carriers and producers.",
+    "antes": "Different weight and size limits applied to freight and passenger transport.",
+    "ahora": "New configurations and greater lengths are allowed for vehicles powered by compressed natural gas, electricity or hybrid systems.",
+    "personas": "Carriers, logistics operators and businesses moving goods.",
+    "alt": "A truck with two trailers and a container ship in the background.",
+    "keywords": "cargo trucks trucking freight transport weight dimensions hybrid electric"
+  },
+  "6": {
+    "categoria": "Manufacturing",
+    "titulo": "A simpler way to import used machinery",
+    "beneficio": "Domestic manufacturers may have more equipment options.",
+    "antes": "Inquiries had to go through a professional intermediary and fewer cases were eligible.",
+    "ahora": "Businesses can make inquiries directly. More types of used production lines qualify.",
+    "personas": "Companies, including small and medium-sized firms, looking to import used production lines.",
+    "alt": "Two machine gears in front of a cargo ship.",
+    "keywords": "machines factory manufacturing equipment imports production used machinery"
+  },
+  "4": {
+    "categoria": "Boating",
+    "titulo": "An unpaid debt no longer automatically stops a boat from sailing",
+    "beneficio": "Removing the automatic ban may help operators avoid interruptions.",
+    "antes": "Registry rules automatically prohibited sailing for nonpayment.",
+    "ahora": "The automatic ban has been removed. Sworn statements are also accepted in place of certain documents previously required.",
+    "personas": "Owners and operators of vessels covered by the measure.",
+    "alt": "A sailboat with a golden sail next to a cargo ship.",
+    "keywords": "boat boats ships sailing navigation debt ban payments"
+  },
+  "5": {
+    "categoria": "Financing",
+    "titulo": "Fewer prior approvals for project financing",
+    "beneficio": "Eligible instruments may give businesses easier access to capital markets.",
+    "antes": "The newly eligible cases required prior approval from the securities regulator (CNV).",
+    "ahora": "Automatic authorization now covers more financial instruments.",
+    "personas": "Organizers of financial trusts and participants in capital markets.",
+    "alt": "A bar chart and coin in front of a financial institution.",
+    "keywords": "finance investment securities capital market trusts funding"
+  },
+  "8": {
+    "categoria": "Vehicle registration",
+    "titulo": "Where to handle your car paperwork",
+    "beneficio": "Some registration procedures have moved to offices that remain open.",
+    "antes": "The registry network included fourteen offices that have since closed.",
+    "ahora": "The remaining registries now handle the procedures previously assigned to those offices.",
+    "personas": "People who used a vehicle registry affected by the reorganization.",
+    "alt": "A car and a location pin in front of a registry office.",
+    "keywords": "car cars vehicle vehicles paperwork registration registry auto automobile title register registering ownership transfer"
+  },
+  "minerales-exportacion": {
+    "categoria": "Mining and exports",
+    "titulo": "Export refined minerals without returning to the mine’s customs office",
+    "beneficio": "Exporters can use a different authorized customs office for minerals smelted and refined outside the mining area’s customs jurisdiction.",
+    "antes": "Certain mineral and concentrate exports had to be registered with the customs office responsible for the mine of origin.",
+    "ahora": "If smelting and refining take place at a facility in another customs jurisdiction, the export declaration can be registered at any authorized customs office. Sampling and proof of purchase and origin are still required.",
+    "personas": "Exporters of minerals and concentrates processed outside the mine’s customs jurisdiction.",
+    "alt": "Refined metal ingots in front of a ship.",
+    "keywords": "mining metals exports customs refinery minerals"
+  },
+  "embarcaciones-registro": {
+    "categoria": "Boating",
+    "titulo": "More ways to register a vessel with less paperwork",
+    "beneficio": "Owners have more options for registering boats and obtaining certificates.",
+    "antes": "Registration and recognized organization rules imposed more steps and uniform documentation for adding vessels to the register.",
+    "ahora": "Some procedures accept sworn statements. Recognized organizations or licensed professionals can assist under the simplified scheme. Vessels under three gross tons can be registered electronically at any office nationwide. A single digital registration certificate includes a QR code. Outboard motors must be registered at 85 kW or above; below that, registration is optional. Navigation safety standards still apply.",
+    "personas": "Owners and operators registering vessels or obtaining certificates from the Argentine Coast Guard (Prefectura).",
+    "alt": "A tablet showing a digital registration and anchor in front of a boat.",
+    "keywords": "boat boats ship ships vessel registration navigation motors marine"
+  },
+  "depositario-fiel": {
+    "categoria": "Foreign trade",
+    "titulo": "Fewer requirements for storing customs records",
+    "beneficio": "Customs operators face fewer formalities for keeping and disposing of records.",
+    "antes": "More rules, notices and formal checks applied to filing, scanning and destroying customs records.",
+    "ahora": "Declarants can keep records themselves or hire an ARCA-authorized filing and digitization provider (PSAD). Once the tax authority’s limitation period expires, they may destroy records without permission, notice or observers, unless administrative or court proceedings are pending. The rule took effect on publication. Implementation follows the schedule on ARCA’s Depositario Fiel site.",
+    "personas": "Importers, exporters and other operators responsible for safeguarding customs records.",
+    "alt": "Folders in an archive box in front of a ship.",
+    "keywords": "customs documents storage filing record keeping digital archive"
+  },
+  "auh-acreditacion": {
+    "categoria": "Family benefits",
+    "titulo": "Claim the withheld 20% of AUH without the booklet if records match",
+    "beneficio": "If health and school records confirm compliance, you can collect the withheld share of the child allowance without presenting the booklet in person.",
+    "antes": "Health and vaccination checks were already automatic for children aged four and under. In other cases, recipients still had to document health and school requirements with ANSES.",
+    "ahora": "Health and education authorities share information securely with ANSES for automatic checks. If records cannot be verified or you have a claim, you can still submit the Libreta Nacional de Seguridad Social, Salud y Educación. Under ANSES Resolution 290/2026, automatic school checks apply to withheld amounts released for payment from November 1, 2026.",
+    "personas": "Recipients of the Asignación Universal por Hijo (AUH) who must show health and school compliance to collect the remaining 20%.",
+    "alt": "An open school booklet with a heart and a check mark.",
+    "keywords": "child children allowance benefits anses school health auh family payment",
+    "example": [
+      "Benefits",
+      "If ANSES can verify health and school records, you can collect the withheld 20% of AUH without submitting your booklet. You can still submit it if information is missing."
+    ]
+  },
+  "senasa-circulares": {
+    "categoria": "Agriculture and food",
+    "titulo": "Fewer SENASA circulars for the livestock sector",
+    "beneficio": "The rules are easier to consult, and existing authorizations remain valid.",
+    "antes": "Thousands of circulars, some unpublished, gave instructions and operating criteria for the animal production chain under Resolution 4238.",
+    "ahora": "Disposición 2/2026, published on November 25, 2026, repeals those 4,346 circulars. It preserves prior decisions, approvals, permits, certifications and settled legal situations, as well as individual decisions based on those circulars.",
+    "personas": "Producers, facilities and inspection teams in the animal production chain.",
+    "alt": "A cow with a golden ear tag beside a shop.",
+    "keywords": "farms farming animals livestock meat cattle inspection regulations"
+  },
+  "oxigeno-medicinal": {
+    "categoria": "Health",
+    "titulo": "Producing 93% medical oxygen in hospitals",
+    "beneficio": "Hospitals and clinics can produce oxygen at about 93% purity instead of relying solely on purchases.",
+    "antes": "Since 2002, the rule required at least 98% purity. Pressure swing adsorption typically produces oxygen at about 93%.",
+    "ahora": "Disposición 7203/2026 recognizes 93% medical oxygen, with a range of 90% to 96%, in line with international standards and the Argentine Pharmacopoeia.",
+    "personas": "Hospitals, clinics and health centers supplying medical oxygen.",
+    "alt": "An oxygen cylinder with a pressure gauge beside a stethoscope.",
+    "keywords": "hospital medical oxygen purity clinics"
+  },
+  "bioequivalencia-medicamentos": {
+    "categoria": "Medicines",
+    "titulo": "A single framework for bioequivalence, with a delayed start",
+    "beneficio": "Once in force, the rules remove a separate request to identify the reference drug and align studies with international guidance.",
+    "antes": "Requirements were spread across 36 measures and circulars issued since 1999. An ANMAT committee had to identify the reference drug in a separate procedure.",
+    "ahora": "Disposición 7204/2026, published on November 11, 2026, identifies the reference drug. If the original is not marketed in Argentina, a reference approved abroad may be used. Lab studies without human testing are accepted where that method is used in the US and Europe. For new registrations the rule takes effect 120 days after publication. Pending and completed registrations have five years to demonstrate equivalence.",
+    "personas": "Laboratories registering chemically synthesized medicines or holding existing registrations.",
+    "alt": "Two capsules and an equals sign beside a mortar and stethoscope.",
+    "keywords": "generic drugs pharmaceutical lab studies medicine registration bioequivalence"
+  },
+  "direccion-biomedicos": {
+    "categoria": "Biomedical products",
+    "titulo": "Technical directors need not be pharmacists",
+    "beneficio": "For new permits, the role is no longer reserved for pharmacists.",
+    "antes": "A 1994 resolution required a pharmacist as technical director to manufacture, import or sell biomedical products, even though the medicines law and its implementing decree did not require that restriction.",
+    "ahora": "Resolution 1742/2026 applies to new permit applications from November 28, 2026. The director’s degree must match the product technology. The competent authority approves the appointment, and each professional may hold the position at only one company. Existing permits remain valid.",
+    "personas": "Manufacturers, importers and sellers of biomedical products, and professionals eligible to serve as technical directors.",
+    "alt": "A heart monitor beside a stethoscope and mortar.",
+    "keywords": "medical devices biomedical products pharmacist licensing director"
+  },
+  "certificado-aereo": {
+    "categoria": "Aviation",
+    "titulo": "Operating flights without renewing a certificate every two years",
+    "beneficio": "Air operators can avoid repeated renewals. Safety checks remain in place.",
+    "antes": "The certificate expired after two years and had to be renewed.",
+    "ahora": "Resolution 903/2026, published on November 24, 2026, removes that expiry date. Certification continues while technical, operational and organizational conditions are met. ANAC continues inspections, audits and oversight.",
+    "personas": "Companies operating or planning to operate air services.",
+    "alt": "A certificate with an infinity symbol in front of a plane taking off.",
+    "keywords": "airline airlines aircraft aviation flights planes certificate renewals"
+  },
+  "certificacion-gas": {
+    "categoria": "Energy",
+    "titulo": "Gas certification with digital signatures and foreign standards",
+    "beneficio": "Recognized product certifications can reduce repeat testing and paperwork.",
+    "antes": "ENARGAS Resolutions 138/1995 and 56/2019 governed certification of natural gas and liquefied gas products, appliances and installations.",
+    "ahora": "Resolution 998/2026 approves a new framework with digital signatures, recognition of foreign certificates, international standards and ISO 9001 for quality systems. It separates certification from regulatory permits and inspections. Registered certification bodies keep their registrations and have 12 months to adapt. The official announcement says products already certified abroad need no repeat testing in Argentina or checks on each imported shipment.",
+    "personas": "Manufacturers, importers and bodies that certify gas products, appliances or installations.",
+    "alt": "A gas flame on a signed document in front of a building.",
+    "keywords": "gas appliance energy certificates testing imports quality"
+  },
+  "senasa-calidad-comercial": {
+    "categoria": "Food",
+    "titulo": "Selling food without government size or color restrictions",
+    "beneficio": "A safe product that meets health requirements cannot be blocked because of a commercial attribute.",
+    "antes": "SENASA checks could include commercial characteristics such as size, caliber, shape, color or grade.",
+    "ahora": "Decree 1497/2026 took effect on publication, December 21, 2026. SENASA’s public checks are limited to health, safety and hygiene. Size, caliber, shape, color and grade cannot restrict production, transport, sale, import or export if those requirements are met. SENASA can still assess commercial attributes on request or when required by a trade agreement or destination country. ANMAT retains market surveillance of cosmetics and hygiene products for 180 calendar days from publication.",
+    "personas": "People and companies that produce, sell, import or export food and agricultural products.",
+    "alt": "Two pears of different sizes and colors in front of a produce shop.",
+    "keywords": "food farming fruit quality color colour size produce agriculture"
+  }
+}

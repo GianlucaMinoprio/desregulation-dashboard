@@ -5,6 +5,11 @@ function rankChanges(query, entries, tags, examples) {
   const ignore = new Set(words(`de del la las el lo los un una unos unas al con en para por y o a sin que se
     mi mis tu tus me te nos yo es son hay tengo como donde cuando cuanto cual puedo podés quiero
     necesito busco hago estoy soy voy vamos olvide olvidaste perdi`));
+  // Use the index language, including when retrying a query after a switch.
+  if (entries[0]?.keywords) {
+    for (const word of words(`the an a i we can do does did how what where when are is was my our to for
+      in on at by with and or of without from get have need want about you your forgot lost`)) ignore.add(word);
+  }
   const terms = [...new Set(words(query).filter(word => !ignore.has(word)))];
   if (!terms.length) return [];
 
@@ -30,7 +35,7 @@ function rankChanges(query, entries, tags, examples) {
     }
     add(1, entry.antes, entry.ahora, entry.personas, entry.norma, entry.beneficio, entry.resumen);
     add(3, entry.categoria, tags[entry.id]);
-    add(4, aliases[entry.slug]);
+    add(4, aliases[entry.slug], entry.keywords);
     add(5, entry.titulo, entry.question, topics.get(entry.id));
     return {entry, index};
   });

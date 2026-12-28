@@ -85,11 +85,107 @@
   #friend-dialog .friend-actions svg { width:17px }
   #friend-heading { font-size:18px }
 }
-</style><style> @font-face{font-family:Instrument;src:url(../../instrument.woff2) format('woff2');font-weight:400 700;font-display:swap}*{box-sizing:border-box}body{margin:0;background:#fbfaf6;color:#102846;font:500 17px/1.5 Instrument,Arial,sans-serif;letter-spacing:-.015em}a{color:inherit;text-underline-offset:4px}header,main,footer{width:min(100% - 40px,680px);margin:auto}header{padding:24px 0 36px}header a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:26px 'Times New Roman',serif;letter-spacing:-.04em}svg{width:30px}p,h1,h2{margin:0;text-wrap:pretty}h1{font:400 clamp(41px,6vw,65px)/1.02 'Times New Roman',serif;letter-spacing:-.05em;text-wrap:balance;margin:12px 0 18px}small,footer,.ref{font-size:14px;color:#52627a}.intro{font-size:20px;margin-bottom:26px}section{border-top:1px solid #10284628;padding:16px 0}h2{font-size:16px;margin:0 0 6px}.ref a{display:block;margin:6px 0}#share[hidden]{display:none}#share,.start{display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:11px 21px;font:600 16px Instrument,sans-serif;letter-spacing:-.02em;border:0;border-radius:30px;background:#facc64;color:inherit;text-decoration:none;cursor:pointer}.start{background:none;text-decoration:underline}nav{display:flex;flex-wrap:wrap;margin-top:26px;gap:10px}footer{text-align:center;padding:52px 0 30px}footer a{color:#102846;font-weight:700;text-decoration:none}:focus-visible{outline:3px solid #11579c;outline-offset:4px}header a,footer a,.ref a,.related a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}.ref a,.related a{display:flex;margin:0;padding:6px 0}.related{margin-top:28px}h1{overflow-wrap:anywhere}button,a{touch-action:manipulation}input{width:100%;font-size:16px;padding:8px}#note{font-size:14px}</style><link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48">
+</style><style> @font-face{font-family:Instrument;src:url(../../instrument.woff2) format('woff2');font-weight:400 700;font-display:swap}*{box-sizing:border-box}body{margin:0;background:#fbfaf6;color:#102846;font:500 17px/1.5 Instrument,Arial,sans-serif;letter-spacing:-.015em}a{color:inherit;text-underline-offset:4px}header,main,footer{width:min(100% - 40px,680px);margin:auto}header{padding:24px 0 36px}header a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:26px 'Times New Roman',serif;letter-spacing:-.04em}svg{width:30px}p,h1,h2{margin:0;text-wrap:pretty}h1{font:400 clamp(41px,6vw,65px)/1.02 'Times New Roman',serif;letter-spacing:-.05em;text-wrap:balance;margin:12px 0 18px}small,footer,.ref{font-size:14px;color:#52627a}.intro{font-size:20px;margin-bottom:26px}section{border-top:1px solid #10284628;padding:16px 0}h2{font-size:16px;margin:0 0 6px}.ref a{display:block;margin:6px 0}#share[hidden]{display:none}#share,.start{display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:11px 21px;font:600 16px Instrument,sans-serif;letter-spacing:-.02em;border:0;border-radius:30px;background:#facc64;color:inherit;text-decoration:none;cursor:pointer}.start{background:none;text-decoration:underline}nav{display:flex;flex-wrap:wrap;margin-top:26px;gap:10px}footer{text-align:center;padding:52px 0 30px}footer a{color:#102846;font-weight:700;text-decoration:none}:focus-visible{outline:3px solid #11579c;outline-offset:4px}header a,footer a,.ref a,.related a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}.ref a,.related a{display:flex;margin:0;padding:6px 0}.related{margin-top:28px}h1{overflow-wrap:anywhere}button,a{touch-action:manipulation}input{width:100%;font-size:16px;padding:8px}#note{font-size:14px}header { display:flex; align-items:center; justify-content:space-between; gap:12px }
+header > a:first-child { margin-right:auto }
+.language {
+  display:flex; flex:0 0 64px; height:44px; align-items:center;
+  position:relative; isolation:isolate;
+}
+.language::before, .language button::before {
+  content:""; position:absolute; z-index:-1; inset:8px 0;
+  border-radius:999px; background:#e7edf2;
+}
+.language button {
+  position:relative; width:32px; height:44px; padding:0; border:0;
+  font:620 11.5px/1 Instrument,Arial,sans-serif; letter-spacing:0;
+  background:transparent; color:#52627a; cursor:pointer; touch-action:manipulation;
+}
+.language button::before { background:transparent }
+.language button[aria-pressed=true] { color:white }
+.language button[aria-pressed=true]::before { background:#102846 }
+.language button:focus-visible { outline:2px solid #11579c; outline-offset:1px; border-radius:8px }
+@media(max-width:365px) {
+  header { gap:6px }
+  header > a:first-child { font-size:20px; gap:4px }
+  header > a:first-child svg { width:23px }
+}
+</style><link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png" sizes="180x180">
 <link rel="manifest" href="../../site.webmanifest"></head><body>
-<header><a href="../../"><svg aria-hidden="true" viewBox="0 0 64 64" id="sun"><polygon fill="#e9a921" points="32,1 33.696840498860674,19.111216802140465 38.2116570824605,8.81778016906236 36.97488462074617,19.989566077353274 47.5,5.153212482682399 39.91389857711337,21.68640657621394 48.970562748477136,15.029437251522857 42.31359342378606,24.08610142288663 58.846787517317594,16.499999999999996 44.010433922646726,27.025115379253833 55.18221983093764,25.788342917539502 44.88878319785954,30.303159501139326 63,31.999999999999996 44.88878319785954,33.696840498860674 55.18221983093764,38.2116570824605 44.010433922646726,36.97488462074617 58.8467875173176,47.49999999999999 42.31359342378606,39.91389857711337 48.97056274847714,48.970562748477136 39.91389857711337,42.31359342378606 47.5,58.8467875173176 36.97488462074617,44.010433922646726 38.211657082460505,55.18221983093764 33.696840498860674,44.88878319785954 32.00000000000001,63 30.303159501139326,44.88878319785954 25.788342917539502,55.18221983093764 27.025115379253833,44.010433922646726 16.500000000000007,58.84678751731761 24.08610142288663,42.31359342378606 15.029437251522868,48.97056274847715 21.686406576213948,39.91389857711337 5.1532124826824095,47.500000000000014 19.98956607735327,36.97488462074617 8.81778016906236,38.2116570824605 19.111216802140465,33.696840498860674 1,32.00000000000001 19.11121680214046,30.303159501139334 8.81778016906236,25.788342917539513 19.98956607735327,27.02511537925384 5.153212482682402,16.499999999999996 21.686406576213933,24.086101422886642 15.029437251522857,15.029437251522864 24.086101422886628,21.686406576213948 16.499999999999986,5.1532124826824095 27.025115379253837,19.98956607735327 25.78834291753948,8.817780169062367 30.303159501139326,19.111216802140465"></polygon></svg>Desregulación</a></header><main><small>Transporte de cargas · Publicación: Agosto de 2026</small><h1>Nuevas posibilidades para transportar cargas</h1><p class="intro">Puede permitir una logística más eficiente para transportistas y productores.</p><section><h2>Antes</h2><p>Regían otros límites de pesos y dimensiones para el transporte de cargas y pasajeros.</p></section><section><h2>Qué cambió</h2><p>Se admiten nuevas configuraciones y mayores longitudes para unidades a GNC, eléctricas e híbridas.</p></section><section><h2>A quién le sirve</h2><p>Transportistas, operadores logísticos y empresas que trasladan mercadería.</p></section><div class="ref"><a href="https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_agosto.pdf#page=3">Decreto 689/2026 ↗</a><p>Revisión editorial: 10/09/2026</p></div><nav><button hidden id="share">Compartir este cambio</button><a class="start" href="../">Ver otros cambios</a></nav><section class="related"><h2>También te puede servir</h2><a href="../registro-automotor/">Cambia dónde se hacen algunos trámites del auto</a><a href="../maquinaria-usada/">Traer maquinaria usada con un trámite más simple</a></section></main><footer>Guía independiente hecha por <a href="https://x.com/gminoprio" rel="noopener noreferrer" target="_blank">G. Minoprio</a></footer><script>function openStoryShare({url, title, description, image, alt}) {
+<header><a data-guide href="../../"><svg aria-hidden="true" viewBox="0 0 64 64" id="sun"><polygon fill="#e9a921" points="32,1 33.696840498860674,19.111216802140465 38.2116570824605,8.81778016906236 36.97488462074617,19.989566077353274 47.5,5.153212482682399 39.91389857711337,21.68640657621394 48.970562748477136,15.029437251522857 42.31359342378606,24.08610142288663 58.846787517317594,16.499999999999996 44.010433922646726,27.025115379253833 55.18221983093764,25.788342917539502 44.88878319785954,30.303159501139326 63,31.999999999999996 44.88878319785954,33.696840498860674 55.18221983093764,38.2116570824605 44.010433922646726,36.97488462074617 58.8467875173176,47.49999999999999 42.31359342378606,39.91389857711337 48.97056274847714,48.970562748477136 39.91389857711337,42.31359342378606 47.5,58.8467875173176 36.97488462074617,44.010433922646726 38.211657082460505,55.18221983093764 33.696840498860674,44.88878319785954 32.00000000000001,63 30.303159501139326,44.88878319785954 25.788342917539502,55.18221983093764 27.025115379253833,44.010433922646726 16.500000000000007,58.84678751731761 24.08610142288663,42.31359342378606 15.029437251522868,48.97056274847715 21.686406576213948,39.91389857711337 5.1532124826824095,47.500000000000014 19.98956607735327,36.97488462074617 8.81778016906236,38.2116570824605 19.111216802140465,33.696840498860674 1,32.00000000000001 19.11121680214046,30.303159501139334 8.81778016906236,25.788342917539513 19.98956607735327,27.02511537925384 5.153212482682402,16.499999999999996 21.686406576213933,24.086101422886642 15.029437251522857,15.029437251522864 24.086101422886628,21.686406576213948 16.499999999999986,5.1532124826824095 27.025115379253837,19.98956607735327 25.78834291753948,8.817780169062367 30.303159501139326,19.111216802140465"></polygon></svg>Desregulación</a></header><main><small>Transporte de cargas · Publicación: Agosto de 2026</small><h1>Nuevas posibilidades para transportar cargas</h1><p class="intro">Puede permitir una logística más eficiente para transportistas y productores.</p><section><h2>Antes</h2><p>Regían otros límites de pesos y dimensiones para el transporte de cargas y pasajeros.</p></section><section><h2>Qué cambió</h2><p>Se admiten nuevas configuraciones y mayores longitudes para unidades a GNC, eléctricas e híbridas.</p></section><section><h2>A quién le sirve</h2><p>Transportistas, operadores logísticos y empresas que trasladan mercadería.</p></section><div class="ref"><a data-source lang="es" href="https://www.argentina.gob.ar/sites/default/files/2025/06/informe_analisis_de_la_desregulacion_implementada_agosto.pdf#page=3">Decreto 689/2026 ↗</a><p>Revisión editorial: 10/09/2026</p></div><nav><button hidden id="share">Compartir este cambio</button><a class="start" data-guide href="../">Ver otros cambios</a></nav><section class="related"><h2>También te puede servir</h2><a data-guide href="../registro-automotor/">Cambia dónde se hacen algunos trámites del auto</a><a data-guide href="../maquinaria-usada/">Traer maquinaria usada con un trámite más simple</a></section></main><footer>Guía independiente hecha por <a href="https://x.com/gminoprio" rel="noopener noreferrer" target="_blank">G. Minoprio</a></footer><script>document.querySelector('.start').href='../../#buscar';</script>
+  <script>// Only bind authored markup, before rendering any conversation or editable text.
+// Keep the original nodes, so changing languages never reloads or stores a draft.
+const language = (() => {
+  const requested = new URL(location.href).searchParams.get('lang');
+  let selected = ['es', 'en'].includes(requested) ? requested : '';
+  const labels = {"Desregulación · Una Argentina más libre": "Desregulación · A freer Argentina", "Desregulación, inicio": "Desregulación, home", "Volver": "Back", "El viento se lleva los trámites, se consumen los reglamentos y se desarma la oficina de permisos. Aparecen una familia, un tren, un satélite y una panadería.": "Paperwork blows away, rulebooks burn and the permit office falls apart. A family, train, satellite and bakery appear.", "Repetir animación": "Replay animation", "Repetir": "Replay", "Una Argentina": "A freer", "más libre": "Argentina", "¿Por dónde querés empezar?": "Where would you like to start?", "¿Qué cambia para mí?": "What changes for me?", "¿Cuánto avanzamos?": "How far have we come?", "Proponer un cambio": "Suggest a change", "Guía paso a paso": "Step-by-step guide", "Conversación": "Conversation", "Guía independiente hecha por": "Independent guide by", "artículos modificados o eliminados": "articles amended or repealed", "Mes del informe acumulado": "Month for cumulative totals", "Dic. 2023": "Dec. 2023", "normas modificadas o eliminadas": "rules amended or repealed", "normas de desregulación": "deregulatory measures", "Compartir este mes": "Share this month", "Por qué difieren algunas cifras": "Why some figures differ", "Usamos la serie mensual del Ministerio. Para julio de 2026, la serie y el": "We use the Ministry’s monthly series. For July 2026, both the series and the", "informe de julio": "July report", "indican 16.771 artículos. El": "show 16,771 articles. The", "informe de agosto": "August report", "muestra 16.848 para julio. Ambos recuentos llegan a 17.115 en agosto, pero el aumento es de 344 en la serie y de 267 en ese informe. No conocemos el motivo de la diferencia.": "shows 16,848 for July. Both reach 17,115 in August, but the increase is 344 in the series and 267 in that report. We do not know why the figures differ.", "Acumulado desde el 10 de diciembre de 2023. Son tres formas de contar los cambios. No se suman ni miden trámites eliminados o ahorros personales.": "Totals since December 10, 2023. These are three ways of counting changes. Do not add them together. They do not measure procedures eliminated or individual savings.", "Fuentes y desglose por sector": "Sources and sector breakdown", ", independientemente del mes seleccionado.": ", regardless of the month selected.", "Fuente: Unidad de Evaluación de Impacto del Ministerio de Desregulación y Transformación del Estado. La serie puede incluir revisiones de meses anteriores.": "Source: Impact Evaluation Unit, Ministry of Deregulation and State Transformation. The series may include revisions to previous months.", "Informe mensual": "Monthly report", "Serie mensual": "Monthly series (Spanish)", "Archivo de normas": "Archive of regulations (Spanish)", "Tu experiencia": "Your experience", "Me piden el mismo certificado dos veces…": "They ask me for the same certificate twice…", "Copiar prompt": "Copy prompt", "Ver el prompt": "View prompt", "Prompt para tu asistente": "Prompt for your assistant", "Copiar texto": "Copy text", "Descargar llms.txt": "Download llms.txt", "Compartir este cambio": "Share this change", "Compartí este cambio": "Share this change", "Cerrar": "Close", "Copiar enlace": "Copy link", "Compartir enlace": "Share link", "Guardar imagen": "Save image", "Probar como invitado": "Try as a guest", "Enlace para copiar": "Link to copy", "Volver al mensaje": "Back to message", "¿A quién le puede servir?": "Who might find this useful?", "Tu mensaje": "Your message", "El enlace se agrega al final.": "The link will be added at the end.", "Abrir WhatsApp": "Open WhatsApp", "Más opciones": "More options", "Ver historia para Instagram": "Preview Instagram story", "Descargar historia": "Download story", "Historia para Instagram": "Instagram story", "No se pudo compartir. Probá copiar el enlace.": "Could not share. Try copying the link.", "Enlace copiado": "Link copied", "Copiá el enlace seleccionado:": "Copy the selected link:", "Preparando imagen…": "Preparing image…", "No se pudo crear la imagen. Volvé al mensaje para compartir el enlace.": "Could not create the image. Return to the message to share the link.", "Enlace copiado.": "Link copied.", "Copiá el enlace para compartirlo.": "Copy the link to share it.", "Casa y alquiler": "Housing and rent", "Familia": "Family", "Transporte": "Transport", "Salud": "Health", "Viajes": "Travel", "Compras": "Shopping", "Mi negocio": "My business", "Comercio exterior": "Foreign trade", "Todos": "All", "Otro": "Other", "Buscar un cambio": "Search for a change", "Buscá un tema, por ejemplo: alquiler": "Search by topic, e.g. rent", "Filtrar por tema": "Filter by topic", "Anterior": "Previous", "Siguiente": "Next", "1 cambio": "1 change", "No encontré resultados. Probá con otra palabra o elegí «Todos».": "No results. Try another word or choose “All”.", "Cómo era antes y a quién le sirve": "How it worked before and who benefits", "Antes": "Before", "A quién le sirve": "Who benefits", "Qué cambió": "What changed", "Invitar a alguien a proponer": "Invite someone to suggest a change", "Ver detalles y fuente": "See details and source", "Ver todos los cambios": "Browse all changes", "Dame otro ejemplo": "Show another example", "Ver otro cambio": "Browse other changes", "Proponer una mejora": "Suggest an improvement", "Tablero completo y fuentes ↗": "Full dashboard and sources (Spanish) ↗", "Ver la evolución mes a mes": "Compare months", "Ver los cambios por sector": "See changes by sector", "¿Qué significan las cifras?": "What do the numbers mean?", "Ver ejemplos concretos": "See examples", "Consultar la serie del Ministerio ↗": "View the Ministry’s data (Spanish) ↗", "No incluyas datos personales. Tu texto no se guarda ni se comparte en el enlace.": "Leave out personal details. Your text is not saved or included in the link.", "Continuar": "Continue", "Seguir sin escribir": "Continue without writing", "Formulario oficial ↗": "Official form (Spanish) ↗", "Prefiero contarlo en el chat.": "I’d rather explain in the chat.", "Copiá el texto seleccionado y pegalo en tu chat.": "Copy the selected text and paste it into your chat.", "Copiado. Pegalo en tu chat.": "Copied. Paste it into your chat.", "Seleccionamos el texto. Usá Copiar en tu dispositivo.": "Text selected. Use Copy on your device.", "Guía": "Guide", "Qué cambia para mí": "What changes for me", "Buscar cambios": "Search changes", "Elegí tu asistente": "Choose your assistant", "Prepará tu propuesta": "Prepare your proposal", "Avances": "Progress", "Evolución mensual": "Monthly progress", "Sectores": "Sectors", "Cómo leer las cifras": "Reading the figures", "Proponé un cambio con IA · Desregulación": "Suggest a change with AI · Desregulación", "Proponé un cambio al Ministerio con IA": "Suggest a change to the Ministry with AI", "Dos mensajes: «Vos lo contás» y «Tu IA lo redacta».": "Two messages in Spanish: “You explain it” and “Your AI drafts it”.", "Invitá a alguien a proponer un cambio": "Invite someone to suggest a change", "En esta prueba podés ver cómo empieza otra persona. No se incluye tu relato.": "Preview how the guide starts for someone else. Your account is not included.", "Enlace local de prueba. Abre en blanco, sin tu relato.": "Local test link. It opens a blank guide without your text.", "El enlace abre una guía en blanco. Tu relato queda afuera.": "This link opens a blank guide. It does not include your text.", "¿Cuánto avanzamos? Mes a mes · Desregulación": "Monthly progress · Desregulación", "Un calendario con barras azules y doradas.": "A calendar with blue and gold bars.", "Finanzas y Mercado de Capitales": "Finance and capital markets", "Agroindustria": "Agribusiness", "Comercio Exterior": "Foreign trade", "Producción Nacional": "Domestic production", "Bienestar Ciudadano": "Public welfare", "Energía": "Energy", "Cultura, Turismo y Deporte": "Culture, tourism and sport", "Empleo y Regulación Laboral": "Employment and labor regulation", "Sector Inmobiliario": "Real estate", "Desregulación · Inicio": "Desregulación · Home", "Cambios por tema": "Changes by topic", "Cambios por tema · Desregulación": "Changes by topic · Desregulación", "Ver otros cambios": "Browse other changes", "También te puede servir": "You might also find these useful", "Cambia dónde se hacen algunos trámites del auto": "Where to handle your car paperwork", "Traer maquinaria usada con un trámite más simple": "A simpler way to import used machinery", "Nuevas posibilidades para transportar cargas": "More vehicle options for freight", "Regían otros límites de pesos y dimensiones para el transporte de cargas y pasajeros.": "Different weight and size limits applied to freight and passenger transport.", "Se admiten nuevas configuraciones y mayores longitudes para unidades a GNC, eléctricas e híbridas.": "New configurations and greater lengths are allowed for vehicles powered by compressed natural gas, electricity or hybrid systems.", "Transportistas, operadores logísticos y empresas que trasladan mercadería.": "Carriers, logistics operators and businesses moving goods.", "Puede permitir una logística más eficiente para transportistas y productores.": "The change could make logistics more efficient for carriers and producers.", "Nuevas posibilidades para transportar cargas · Desregulación": "More vehicle options for freight · Desregulación", "Transporte de cargas · Publicación: Agosto de 2026": "Freight transport · Published: August 2026", "Revisión editorial: 10/09/2026": "Editorial review (DD/MM/YYYY): 10/09/2026"};
+  const t = text => selected === 'en' && Object.hasOwn(labels, text) ? labels[text] : text;
+  const url = input => {
+    const link = new URL(input, location.href);
+    if (selected) link.searchParams.set('lang', selected);
+    return link;
+  };
+  function bind(root) {
+    const edits = [];
+    function capture(node, property) {
+      const original = node[property], key = original.trim();
+      if (Object.hasOwn(labels, key)) {
+        edits.push(() => { node[property] = original.replace(key, () => t(key)); });
+      }
+    }
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: node => node.parentElement.closest('script,style,noscript,textarea,[data-source]')
+        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    });
+    while (walker.nextNode()) capture(walker.currentNode, 'data');
+    for (const node of root.querySelectorAll('[aria-label],[placeholder],[title]')) {
+      for (const name of ['aria-label', 'placeholder', 'title']) {
+        if (node.hasAttribute(name)) capture(node.getAttributeNode(name), 'value');
+      }
+    }
+    const render = () => edits.forEach(edit => edit());
+    render();
+    return render;
+  }
+  const refresh = bind(document.body);
+  const title = document.title;
+  const header = document.querySelector('header');
+  const group = document.createElement('div');
+  group.className = 'language';
+  group.setAttribute('role', 'group');
+  for (const [code, name] of [['es', 'Español'], ['en', 'English']]) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.lang = code;
+    button.textContent = code.toUpperCase();
+    button.setAttribute('aria-label', name);
+    button.onclick = () => {
+      selected = code;
+      history.replaceState(history.state, '', url(location.href));
+      apply();
+      document.dispatchEvent(new Event('guide-language'));
+      button.focus({preventScroll:true});
+    };
+    group.append(button);
+  }
+  header.append(group);
+  const links = [...document.querySelectorAll('a[data-guide]')];
+  function apply() {
+    document.documentElement.lang = selected === 'en' ? 'en' : 'es-AR';
+    document.title = t(title);
+    group.setAttribute('aria-label', selected === 'en' ? 'Language' : 'Idioma');
+    for (const button of group.children) {
+      button.setAttribute('aria-pressed', String((selected || 'es') === button.lang));
+    }
+    refresh();
+    for (const link of links) link.href = url(link.href).href;
+  }
+  apply();
+  return {t, url, bind, get english() { return selected === 'en'; }};
+})();
+const {t} = language;
+</script><script>function openStoryShare({url, title, description, image, alt}) {
   const trigger = document.activeElement;
   const dialog = document.createElement('dialog');
   dialog.id = 'friend-dialog';
@@ -125,6 +221,7 @@
       <img id="friend-result" width="1080" height="1920" hidden alt="">
       <a id="friend-download" class="friend-primary" hidden>${icon('M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5')}Descargar historia</a>
     </div>`;
+  language.bind(dialog);
   const cover = get('preview'), message = get('message'), status = get('status');
   const domain = new URL(url).hostname;
   cover.alt = alt;
@@ -142,7 +239,7 @@
     try {
       await navigator.share({title, text: message.value.trim(), url});
     } catch (error) {
-      if (error.name !== 'AbortError') status.textContent = 'No se pudo compartir. Probá copiar el enlace.';
+      if (error.name !== 'AbortError') status.textContent = t('No se pudo compartir. Probá copiar el enlace.');
     }
   };
   let timer, portraitURL;
@@ -152,17 +249,17 @@
     try {
       await navigator.clipboard.writeText(url);
       field.hidden = true;
-      status.textContent = label.textContent = 'Enlace copiado';
+      status.textContent = label.textContent = t('Enlace copiado');
       status.className = 'friend-quiet';
       timer = setTimeout(() => {
-        label.textContent = 'Copiar enlace';
+        label.textContent = t('Copiar enlace');
         status.textContent = '';
         status.className = '';
       }, 1800);
     } catch {
-      label.textContent = 'Copiar enlace';
+      label.textContent = t('Copiar enlace');
       status.className = '';
-      status.textContent = 'Copiá el enlace seleccionado:';
+      status.textContent = t('Copiá el enlace seleccionado:');
       field.value = url;
       field.hidden = false;
       field.focus();
@@ -236,7 +333,7 @@
   function showPortrait(show) {
     get('main').hidden = show;
     get('portrait').hidden = get('back').hidden = !show;
-    get('heading').textContent = show ? 'Historia para Instagram' : '¿A quién le puede servir?';
+    get('heading').textContent = show ? t('Historia para Instagram') : t('¿A quién le puede servir?');
     get(show ? 'back' : 'story').focus();
     if (show) dialog.scrollTop = 0;
   }
@@ -246,7 +343,7 @@
     const progress = get('progress');
     if (portraitURL || progress.dataset.busy) return;
     progress.dataset.busy = '1';
-    progress.textContent = 'Preparando imagen…';
+    progress.textContent = t('Preparando imagen…');
     try {
       portraitURL = await renderPortrait();
       if (!dialog.open) return;
@@ -257,7 +354,7 @@
       progress.textContent = '';
       result.hidden = download.hidden = false;
     } catch {
-      progress.textContent = 'No se pudo crear la imagen. Volvé al mensaje para compartir el enlace.';
+      progress.textContent = t('No se pudo crear la imagen. Volvé al mensaje para compartir el enlace.');
     } finally {
       delete progress.dataset.busy;
     }
@@ -276,9 +373,8 @@
   document.body.append(dialog);
   dialog.showModal();
   message.style.height = `${message.scrollHeight + 2}px`;
-}
-</script><script>
-  document.querySelector('.start').href='../../#buscar';
+}</script><script>
   const trigger=document.getElementById('share');trigger.hidden=false;
-  trigger.onclick=()=>openStoryShare({...{"url": "https://desregulacion.com/cambios/transporte-de-cargas/", "title": "Nuevas posibilidades para transportar cargas", "alt": "Un camión con dos remolques y un barco portacontenedores al fondo.", "description": "Se admiten nuevas configuraciones y mayores longitudes para cargas transportadas en unidades a GNC, eléctricas e híbridas."},image:new URL('portada.jpg',location.href).href});
+  trigger.onclick=()=>openStoryShare({...{"url": "https://desregulacion.com/cambios/transporte-de-cargas/", "title": "Nuevas posibilidades para transportar cargas", "alt": "Un camión con dos remolques y un barco portacontenedores al fondo.", "description": "Se admiten nuevas configuraciones y mayores longitudes para cargas transportadas en unidades a GNC, eléctricas e híbridas."}, ...(language.english ? {"title": "More vehicle options for freight", "alt": "A truck with two trailers and a container ship in the background.", "description": "The change could make logistics more efficient for carriers and producers."} : {}),
+    url:language.url("https://desregulacion.com/cambios/transporte-de-cargas/").href, image:new URL('portada.jpg',location.href).href});
   </script></body></html>
