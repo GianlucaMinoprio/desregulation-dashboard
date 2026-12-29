@@ -500,6 +500,13 @@ function storyPlate(e, ctx) {
       engraving(shop,399,-13,638);
       pear(430,349,.16,1.32,navy);
       pear(640,447,-.27,.85,gold);
+    }],
+    'distribucion-productos-medicos': ['Una declaración jurada con una tilde delante de un estetoscopio.', () => {
+      engraving(health,118,-8,650);
+      at(705,372,-.12,() => {
+        certificate();
+        tick(168,148,72);
+      });
     }]
   };
   if (!Object.hasOwn(plates,e.slug)) throw Error(`Missing illustration: ${e.slug}`);

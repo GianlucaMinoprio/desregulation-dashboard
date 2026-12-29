@@ -348,5 +348,15 @@
     "personas": "People and companies that produce, sell, import or export food and agricultural products.",
     "alt": "Two pears of different sizes and colors in front of a produce shop.",
     "keywords": "food farming fruit quality color colour size produce agriculture"
+  },
+  "distribucion-productos-medicos": {
+    "categoria": "Medical devices",
+    "titulo": "A sworn statement can authorize medical-device distribution",
+    "beneficio": "If you already distribute medicines across provinces, you can add medical devices with a sworn statement. If you only distribute medical devices, that statement authorizes you to operate, subject to later inspection.",
+    "antes": "A warehouse distributing both medicines and medical devices across provinces needed separate authorizations, with repeated paperwork and inspections of the same premises.",
+    "ahora": "ANMAT Disposición 8165/2026 was published on December 28, 2026 and took effect the next day. It repeals Disposiciones 7439/99, 5037/09, 6052/13, 7038/15 and 2069/18. Two procedures remain: medicines through the Trámites a Distancia platform, and medical devices by sworn statement. A business that only distributes medical devices or in vitro diagnostics is authorized when it files that statement, for five years, if it meets good-practice rules and accepts inspections. The authorization renews for another five years if the statement is filed again before it expires. If it is not, the authorization is suspended until the statement is filed. A business already authorized as a medicines wholesaler, distributor or logistics operator can add medical devices and diagnostics of any risk class with a sworn statement. That addition lasts as long as the medicines authorization and renews with it. A medicines authorization renews automatically for five years if, before it expires, the firm files the sworn statement and pays the fee, with no prior inspection. Continuing to operate does not depend on ANMAT issuing or renewing a good-distribution-practice certificate. If the medicines renewal statement is late, that authorization lapses and the firm must apply again. Existing authorizations and certificates remain valid without a new registration. Authorizations with no expiry are treated as valid for five years from December 29, 2026. If a medical-device certificate had expired but renewal was started on time, the firm must file an enrollment statement within 180 business days, with no fee, or before making a listed change. If renewal was started after the certificate had already expired, that application is void. Sanitary requirements are not reduced. The rule does not cover over-the-counter sales or distribution of a manufacturer’s or importer’s own products.",
+    "personas": "Medicines wholesalers, distributors and logistics operators, and distributors of medical devices or in vitro diagnostics, when trade crosses provinces.",
+    "alt": "A sworn statement with a check mark in front of a stethoscope.",
+    "keywords": "wholesale warehouse logistics medical devices diagnostics authorization sworn statement inspection distribution"
   }
 }

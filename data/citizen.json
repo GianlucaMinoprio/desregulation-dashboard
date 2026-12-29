@@ -692,6 +692,28 @@
       "ahora": "El Decreto 1497/2026 se publicó el 21 de diciembre de 2026 y rige desde esa fecha. El control público del SENASA se limita a la sanidad, la inocuidad y la calidad higiénico-sanitaria. El tamaño, el calibre, la forma, el color y el grado de selección no pueden usarse para restringir la producción, el tránsito, la venta, la importación o la exportación de un producto que cumple esas exigencias. El SENASA igual puede evaluarlos si el interesado lo pide, o si lo exige un acuerdo comercial o el país de destino. La vigilancia de mercado de cosméticos y productos de higiene sigue a cargo de la ANMAT durante 180 días corridos desde la publicación.",
       "personas": "Quienes producen, comercializan, importan o exportan alimentos y productos agroalimentarios.",
       "source_title": "El Gobierno reorganiza los organismos de control sanitario y amplía las competencias de la ANMAT"
+    },
+    {
+      "id": "distribucion-productos-medicos",
+      "reviewed_at": "2026-12-29",
+      "date": "2026-12-28",
+      "date_precision": "day",
+      "norma": "Disposición ANMAT 8165/2026",
+      "source_url": "https://www.argentina.gob.ar/noticias/el-gobierno-unifica-y-simplifica-los-tramites-de-habilitacion-para-distribuidoras-de",
+      "source_label": "Publicación oficial",
+      "archive_id": "comunicado-13a04ff55d00",
+      "titulo": "Habilitar la distribución de productos médicos con una declaración jurada",
+      "categoria": "Productos médicos",
+      "icono": "package",
+      "intereses": [
+        "producir"
+      ],
+      "resumen": "Desde el 29 de diciembre de 2026, la declaración jurada habilita a quien distribuye productos médicos entre provincias y permite sumar ese rubro a quien ya distribuye medicamentos.",
+      "beneficio": "Si ya distribuís medicamentos entre provincias, podés sumar productos médicos con una declaración jurada. Si solo distribuís productos médicos, esa declaración te habilita a trabajar, con control posterior.",
+      "antes": "Un mismo establecimiento que distribuía medicamentos y productos médicos entre provincias tramitaba habilitaciones distintas, con documentación e inspecciones repetidas sobre el mismo local.",
+      "ahora": "La Disposición ANMAT 8165/2026 se publicó el 28 de diciembre de 2026 y rige desde el día siguiente. Deroga las disposiciones 7439/99, 5037/09, 6052/13, 7038/15 y 2069/18. Siguen existiendo dos trámites: medicamentos por Trámites a Distancia, y productos médicos por declaración jurada. Quien solo distribuye productos médicos o de diagnóstico in vitro queda habilitado al presentar esa declaración, por cinco años, si cumple las buenas prácticas y acepta inspecciones. Se renueva por otros cinco años si la presenta de nuevo antes del vencimiento. Si no lo hace, la habilitación se suspende hasta que la presente. Quien ya está habilitado como droguería, distribuidora u operador logístico de medicamentos puede sumar productos médicos y de diagnóstico de cualquier clase de riesgo con una declaración jurada: esa ampliación dura lo mismo que la habilitación de medicamentos y se renueva con ella. Para medicamentos, la renovación es automática por cinco años si, antes del vencimiento, se presenta la declaración jurada y se paga el arancel, sin inspección previa. Seguir trabajando no depende de que emitan o renueven un certificado de buenas prácticas. Si la declaración de renovación no se presenta a tiempo, la habilitación de medicamentos cae y hay que pedirla de nuevo. Las habilitaciones y los certificados anteriores siguen vigentes, sin una inscripción nueva. Las que no tenían plazo se consideran vigentes por cinco años desde el 29 de diciembre de 2026. Si el certificado de productos médicos estaba vencido pero la renovación se había iniciado en término, hay que presentar la declaración de empadronamiento dentro de los 180 días hábiles, sin arancel, o antes de una modificación. Si esa renovación se inició con el certificado ya vencido, ese trámite queda sin efecto. No baja las exigencias sanitarias. No alcanza a la venta en mostrador ni a la distribución de los productos propios de un fabricante o importador ya habilitado.",
+      "personas": "Droguerías, distribuidoras y operadores logísticos de medicamentos, y distribuidores de productos médicos o de diagnóstico de uso in vitro, cuando el tránsito cruza jurisdicciones.",
+      "source_title": "El Gobierno unifica y simplifica los trámites de habilitación para distribuidoras de medicamentos y productos médicos"
     }
   ]
 }

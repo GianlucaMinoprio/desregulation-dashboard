@@ -368,7 +368,8 @@ with sync_playwright() as pw:
         if route.startswith("/cambios/") and route != "/cambios/":
             assert len(s.select(".related a")) == 2
             seen.add(hashlib.sha256(jpg).hexdigest())
-    assert len(seen) == 32
+    story_dirs = [f for f in (root / "cambios").iterdir() if f.is_dir()]
+    assert len(seen) == len(story_dirs)
     print("Metadata, images and distinct story artwork OK")
     b.close()
 srv.shutdown()

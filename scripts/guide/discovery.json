@@ -23,7 +23,8 @@
       "receta-digital",
       "oxigeno-medicinal",
       "bioequivalencia-medicamentos",
-      "direccion-biomedicos"
+      "direccion-biomedicos",
+      "distribucion-productos-medicos"
     ],
     "Viajes": [
       "viajes-menores",
@@ -52,7 +53,8 @@
       "certificacion-gas",
       "senasa-circulares",
       "senasa-calidad-comercial",
-      "direccion-biomedicos"
+      "direccion-biomedicos",
+      "distribucion-productos-medicos"
     ],
     "Comercio exterior": [
       "1",
@@ -282,6 +284,13 @@
       "related": [
         "alquileres",
         "igj-digital"
+      ]
+    },
+    "distribucion-productos-medicos": {
+      "message": "Desde el 29 de diciembre de 2026, una declaración jurada habilita la distribución interprovincial de productos médicos. Si ya distribuís medicamentos, podés sumar ese rubro sin un segundo trámite completo.",
+      "related": [
+        "direccion-biomedicos",
+        "bioequivalencia-medicamentos"
       ]
     },
     "senasa-calidad-comercial": {
