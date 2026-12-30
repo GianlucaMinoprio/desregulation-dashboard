@@ -84,4 +84,5 @@ def links(prefix):
     return f'''<link rel="icon" href="{prefix}favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png" sizes="180x180">
-<link rel="manifest" href="{prefix}site.webmanifest">'''
+<link rel="manifest" href="{prefix}site.webmanifest">
+<script defer src="{prefix}counts.js" referrerpolicy="no-referrer"></script>'''

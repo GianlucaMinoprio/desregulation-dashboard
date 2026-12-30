@@ -45,6 +45,10 @@ uv run scripts/guide/test_language.py
 uv run scripts/guide/test_intro.py
 ```
 
+## Privacidad de las métricas
+
+Solo en `desregulacion.com` contamos cargas, clics en las tres opciones iniciales y en el botón para compartir una ficha. Guardamos totales diarios separados por país aproximado, tipo de dispositivo, canal de origen y acción. No usamos cookies ni identificadores para estas métricas. Cloudflare procesa la conexión; los contadores no guardan IP, URL, búsquedas, propuestas ni historiales individuales. Con GPC o Do Not Track no se envían métricas. La versión portátil no incluye el contador. La primera inserción de cada día descarta los totales de más de 90 días.
+
 ## Comunidad
 
 [Cómo colaborar](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Seguridad](SECURITY.md)
