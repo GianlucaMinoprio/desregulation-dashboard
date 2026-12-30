@@ -9,6 +9,7 @@ sys.path.insert(0, str(root / 'scripts'))
 from report_lib import load_current_report  # noqa: E402
 
 html = (root / 'tablero.html').read_text()
+html = html.replace('  <script defer src="counts.js" referrerpolicy="no-referrer"></script>\n', '')
 html = html.replace('href="./" aria-label="Desregulación, inicio"', 'href="#inicio" aria-label="Desregulación, inicio"')
 archive = (root / 'archivo/index.html').read_text().split('<main id="archive-view">', 1)[1].split('</main>', 1)[0]
 archive = archive.replace('href="../data/', 'href="data/')
