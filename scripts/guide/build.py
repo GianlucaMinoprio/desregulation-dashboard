@@ -119,6 +119,11 @@ def metadata(
         "twitter:image": origin + "/" + image,
         "twitter:image:alt": alt,
     }
+    if image == "guia.jpg":
+        video = origin + "/desregulacion.mp4"
+        props.update({"og:video": video, "og:video:secure_url": video,
+                      "og:video:type": "video/mp4", "og:video:width": "1200",
+                      "og:video:height": "630"})
     if include_description:
         props["description"] = description
     return "\n".join(

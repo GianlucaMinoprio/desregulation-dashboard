@@ -56,3 +56,9 @@ Solo en `desregulacion.com` contamos cargas, clics en las tres opciones iniciale
 ## Licencia
 
 El software original se distribuye bajo la [licencia MIT](LICENSE). Instrument Sans utiliza la [SIL Open Font License](assets/OFL.txt). Los documentos oficiales, datos, marcas y recursos de terceros conservan sus propios términos. Los íconos de los proveedores de IA identifican los servicios de sus respectivos titulares y no implican su respaldo.
+
+## Vista previa animada
+
+La portada y el índice de temas comparten el video. Cada historia conserva su propia imagen.
+
+Para volver a generar el video de seis segundos, ejecutá `uv run scripts/share_motion.py` con Chromium y FFmpeg instalados. Los clientes que no leen `og:video` pueden usar la imagen JPEG de `og:image`.
